@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:00+00:00",
+ "updated": "2026-11-29T13:25+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -887,95 +887,142 @@
      }
     ]
    }
+  },
+  "2026-11-30": {
+   "headline": "New Sensor May Help Monitor Blood Sugar",
+   "story": "Researchers have found a way to make a key part of an injectable glucose sensor much cheaper without losing performance. The sensor uses fluorescent light to measure glucose levels under the skin. This could lead to more affordable continuous glucose monitors. The new approach uses fluorescent molecules instead of enzymes to detect glucose.",
+   "why": "This could make it easier for people with diabetes to manage their condition by making glucose monitoring technology more accessible. It could help people keep track of their glucose levels and make informed decisions about their medications and daily activities.",
+   "topic": "AI & Tech",
+   "src_title": "A tiny injectable sensor could change how millions of people monitor blood sugar",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261125045256.htm",
+   "published": "2026-11-25",
+   "written_by": "ai",
+   "word": {
+    "word": "Care",
+    "meaning": "Like monitoring glucose, small checks show we care. What self-care can you practice today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "11-30",
+    "events": [
+     {
+      "year": 2021,
+      "text": "Barbados, a Commonwealth realm for 55 years since gaining independence on this day in 1966, became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.",
+      "link": "https://en.wikipedia.org/wiki/Barbados"
+     },
+     {
+      "year": 1979,
+      "text": "The Wall, a rock opera and concept album by the English band Pink Floyd, was first released.",
+      "link": "https://en.wikipedia.org/wiki/The_Wall"
+     },
+     {
+      "year": 1936,
+      "text": "English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.",
+      "link": "https://en.wikipedia.org/wiki/Alan_Turing"
+     },
+     {
+      "year": 1935,
+      "text": "A college football game between the SMU Mustangs and the TCU Horned Frogs became the first game in Texas to be broadcast nationally on radio.",
+      "link": "https://en.wikipedia.org/wiki/1935_SMU_vs._TCU_football_game"
+     },
+     {
+      "year": 1934,
+      "text": "Flying Scotsman became the first steam locomotive officially to exceed 100 miles per hour (161 km/h).",
+      "link": "https://en.wikipedia.org/wiki/LNER_Class_A3_4472_Flying_Scotsman"
+     },
+     {
+      "year": 1872,
+      "text": "The first international football match (pictured) took place at Hamilton Crescent, Glasgow, between Scotland and England.",
+      "link": "https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match"
+     },
+     {
+      "year": 1803,
+      "text": "An expedition led by Francisco Javier de Balmis departed A Coruña, Spain, with the aim of vaccinating millions in South America and Asia against smallpox.",
+      "link": "https://en.wikipedia.org/wiki/Balmis_Expedition"
+     },
+     {
+      "year": 883,
+      "text": "Abu al-'Abbas celebrated the Abbasid victory over the Zanj Rebellion with a parade in Baghdad.",
+      "link": "https://en.wikipedia.org/wiki/Al-Mu'tadid"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "11-29",
+  "date": "11-30",
   "events": [
    {
-    "year": 2012,
-    "text": "In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.",
-    "link": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19"
-   },
-   {
-    "year": 2007,
-    "text": "During their trial for the 2003 Oakwood mutiny, Philippine soldiers led by Senator Antonio Trillanes mutinied and seized a conference room at The Peninsula Manila in Makati.",
-    "link": "https://en.wikipedia.org/wiki/Oakwood_mutiny"
-   },
-   {
-    "year": 1982,
-    "text": "Michael Jackson's Thriller, the best-selling album of all time, was released.",
-    "link": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    "year": 2021,
+    "text": "Barbados, a Commonwealth realm for 55 years since gaining independence on this day in 1966, became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.",
+    "link": "https://en.wikipedia.org/wiki/Barbados"
    },
    {
     "year": 1979,
-    "text": "The Tellico Dam project was completed by the Tennessee Valley Authority despite being ordered to shut down from the Supreme Court of the United States' decision in Tennessee Valley Authority v. Hill.",
-    "link": "https://en.wikipedia.org/wiki/Tellico_Dam"
+    "text": "The Wall, a rock opera and concept album by the English band Pink Floyd, was first released.",
+    "link": "https://en.wikipedia.org/wiki/The_Wall"
    },
    {
-    "year": 1972,
-    "text": "Atari announced the release of Pong (screenshot pictured), one of the first video games to achieve widespread popularity in both the arcade and home-console markets.",
-    "link": "https://en.wikipedia.org/wiki/Atari%2C_Inc."
+    "year": 1936,
+    "text": "English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.",
+    "link": "https://en.wikipedia.org/wiki/Alan_Turing"
    },
    {
-    "year": 1961,
-    "text": "Aboard Mercury-Atlas 5, Enos (pictured) became the first chimpanzee to orbit Earth.",
-    "link": "https://en.wikipedia.org/wiki/Mercury-Atlas_5"
+    "year": 1935,
+    "text": "A college football game between the SMU Mustangs and the TCU Horned Frogs became the first game in Texas to be broadcast nationally on radio.",
+    "link": "https://en.wikipedia.org/wiki/1935_SMU_vs._TCU_football_game"
    },
    {
-    "year": 1947,
-    "text": "The United Nations General Assembly voted to approve the Partition Plan for Palestine, a plan to resolve the Arab–Israeli conflict in Mandatory Palestine by separating the territory into Jewish and Arab states.",
-    "link": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly"
+    "year": 1934,
+    "text": "Flying Scotsman became the first steam locomotive officially to exceed 100 miles per hour (161 km/h).",
+    "link": "https://en.wikipedia.org/wiki/LNER_Class_A3_4472_Flying_Scotsman"
    },
    {
-    "year": 1924,
-    "text": "The Bronx County Bird Club was formed and would go on to lead the Audubon Society's Christmas Bird Count in the eastern US for three years in a row.",
-    "link": "https://en.wikipedia.org/wiki/Bronx_County_Bird_Club"
+    "year": 1872,
+    "text": "The first international football match (pictured) took place at Hamilton Crescent, Glasgow, between Scotland and England.",
+    "link": "https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match"
    },
    {
-    "year": 1899,
-    "text": "FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper.",
-    "link": "https://en.wikipedia.org/wiki/FC_Barcelona"
+    "year": 1803,
+    "text": "An expedition led by Francisco Javier de Balmis departed A Coruña, Spain, with the aim of vaccinating millions in South America and Asia against smallpox.",
+    "link": "https://en.wikipedia.org/wiki/Balmis_Expedition"
    },
    {
-    "year": 1890,
-    "text": "The National Diet of Japan, a bicameral legislature modelled after both the German Reichstag and the British Westminster system, first met in Tokyo.",
-    "link": "https://en.wikipedia.org/wiki/National_Diet"
-   },
-   {
-    "year": 1854,
-    "text": "An estimated crowd of more than 10,000 demonstrators swore allegiance to the Eureka Flag (pictured) as a symbol of defiance in advance of the Eureka Rebellion in Ballarat, Australia.",
-    "link": "https://en.wikipedia.org/wiki/Eureka_Flag"
+    "year": 883,
+    "text": "Abu al-'Abbas celebrated the Abbasid victory over the Zanj Rebellion with a parade in Baghdad.",
+    "link": "https://en.wikipedia.org/wiki/Al-Mu'tadid"
    }
   ]
  },
- "prepared_for": "2026-11-29",
- "candidates_today": 192,
+ "prepared_for": "2026-11-30",
+ "candidates_today": 190,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 1,
-  "https://www.goodgoodgood.co/articles/rss.xml": 9,
-  "https://www.sciencedaily.com/rss/top/science.xml": 22,
-  "https://www.sciencedaily.com/rss/top/health.xml": 22,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 16,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 4,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 0,
+  "https://www.goodgoodgood.co/articles/rss.xml": 8,
+  "https://www.sciencedaily.com/rss/top/science.xml": 25,
+  "https://www.sciencedaily.com/rss/top/health.xml": 30,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 13,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 7,
+  "https://news.mit.edu/rss/research": 5,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 7,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 5,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 5,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 52,
+  "https://www.pewresearch.org/feed/": 50,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 11,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 10,
   "https://www.sciencedaily.com/rss/space_time.xml": 8,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
