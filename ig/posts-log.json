@@ -60,6 +60,16 @@
       "hook": "A message from you, ten years from now",
       "cta": "answer in 3 words in the comments + save",
       "status": "prepared, NOT posted (no browser tools in this run)"
+    },
+    {
+      "date": "2026-11-29",
+      "format": "carousel (good news)",
+      "topic": "Good news week of 22-25 Nov: Milky Way star-by-star simulation, nose drops for memory (mice), gut antibody vs colon tumours (mice), spare solar/wind power, cheaper glucose sensors",
+      "files": "ig/goodnews-2026-11-29-*.jpg",
+      "caption": "ig/specs/goodnews-2026-11-29.caption.txt",
+      "hook": "5 hopeful things science found this week",
+      "cta": "comment the number 1-5 + save",
+      "status": "prepared, NOT posted (no browser tools in this run)"
     }
   ]
 }

@@ -1,0 +1,9 @@
+{"name": "goodnews-2026-11-29", "slides": [
+ {"type":"cover","tag":"THIS WEEK'S GOOD NEWS","title":"5 hopeful things science found this week","size":104,"body":"From a galaxy in a computer to cheaper sugar sensors. Small, quiet progress.","emoji":"🌱"},
+ {"type":"item","num":"1","title":"The Milky Way, star by star","body":"Researchers linked several supercomputers with an AI model to simulate our whole galaxy, down to individual stars. It should help explain how galaxies change over time.","emoji":"🌌","source":"Phys.org, 22 Nov 2026"},
+ {"type":"item","num":"2","title":"Nose drops for memory","body":"Nose drops restored learning and memory in older mice to younger levels, by boosting a brain-protecting protein. Very early research, in mice only.","emoji":"👃","source":"ScienceDaily, 24 Nov 2026"},
+ {"type":"item","num":"3","title":"A guardian in the gut","body":"A common gut antibody seems to help keep colon cell growth in check. Mice without it grew more tumours; restoring it removed the extra risk.","emoji":"🦠","source":"ScienceDaily, 24 Nov 2026"},
+ {"type":"item","num":"4","title":"Using spare sunshine","body":"Solar and wind farms often make more power than the grid can use, especially in spring and autumn. Scientists are exploring putting it to work, for example in making materials.","emoji":"☀️","source":"MIT News, 24 Nov 2026"},
+ {"type":"item","num":"5","title":"Cheaper sugar sensors","body":"A new approach makes a key part of an injectable glucose sensor much cheaper without losing performance. It could mean more affordable continuous glucose monitors.","emoji":"🩸","source":"ScienceDaily, 25 Nov 2026"},
+ {"type":"cta","tag":"YOUR TURN","title":"Which one made your day?","body":"Comment the number 1–5. And save this for a gloomy morning.","box":"One mystery, one piece of good news and a quiet page to write. Every day, free. pauskit.com · link in bio"}
+]}
