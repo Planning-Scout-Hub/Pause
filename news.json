@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:29+00:00",
+ "updated": "2026-12-01T22:40+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1026,96 +1026,133 @@
      }
     ]
    }
+  },
+  "2026-12-02": {
+   "headline": "Brain Cells Used in New Computer",
+   "story": "Scientists have created a computer using living brain cells and tiny electronics. The system learned to recognize different patterns of electrical signals. This was done by combining tens of thousands of brain cells with a 3D mesh of microscopic metal wires. The system successfully distinguished between different patterns in tests.",
+   "why": "This technology could help develop more sustainable AI systems by using the brain's energy efficiency. It may lead to new ways of creating computers that can perform complex tasks while using less energy.",
+   "topic": "Mind & Brain",
+   "src_title": "Princeton scientists build a computer with living brain cells that could transform AI",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "published": "2026-11-30",
+   "written_by": "ai",
+   "word": {
+    "word": "Grow",
+    "meaning": "Like brain cells in new tech, ideas can grow and adapt, what will you nurture today?",
+    "theme": "Nature",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-02",
+    "events": [
+     {
+      "year": 1989,
+      "text": "The Malayan Communist Party and the Malaysian government signed a peace accord to end a 21-year communist insurgency.",
+      "link": "https://en.wikipedia.org/wiki/Malayan_Communist_Party"
+     },
+     {
+      "year": 1971,
+      "text": "The union and independence of the United Arab Emirates was formally proclaimed at Union House in Dubai, with Sheikh Zayed Al Nahyan (pictured) taking office as the inaugural president.",
+      "link": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+     },
+     {
+      "year": 1956,
+      "text": "Cuban Revolution: With Fidel Castro, Che Guevara and 80 other members of the 26th of July Movement on board, the yacht Granma reached the shores of Cuba.",
+      "link": "https://en.wikipedia.org/wiki/Cuban_Revolution"
+     },
+     {
+      "year": 1942,
+      "text": "Manhattan Project scientists led by Enrico Fermi initiated the first self-sustaining chain reaction in the experimental nuclear reactor Chicago Pile-1.",
+      "link": "https://en.wikipedia.org/wiki/Manhattan_Project"
+     },
+     {
+      "year": 1927,
+      "text": "The Ford Motor Company introduced the second version of the Model A (pictured), its first new model in 18 years.",
+      "link": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
+     },
+     {
+      "year": 1823,
+      "text": "U.S. president James Monroe issued the Monroe Doctrine, a proclamation of opposition to European colonialism in the New World.",
+      "link": "https://en.wikipedia.org/wiki/James_Monroe"
+     },
+     {
+      "year": 1766,
+      "text": "The Swedish Freedom of the Press Act, the world's first law supporting the freedom of the press and freedom of information, took effect.",
+      "link": "https://en.wikipedia.org/wiki/Swedish_Freedom_of_the_Press_Act"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-01",
+  "date": "12-02",
   "events": [
    {
-    "year": 2019,
-    "text": "Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.",
-    "link": "https://en.wikipedia.org/wiki/Vivianne_Miedema"
-   },
-   {
-    "year": 1991,
-    "text": "A referendum held to ratify the Act of Declaration of Independence of Ukraine passed with more than 92 percent of the vote.",
-    "link": "https://en.wikipedia.org/wiki/1991_Ukrainian_independence_referendum"
+    "year": 1989,
+    "text": "The Malayan Communist Party and the Malaysian government signed a peace accord to end a 21-year communist insurgency.",
+    "link": "https://en.wikipedia.org/wiki/Malayan_Communist_Party"
    },
    {
     "year": 1971,
-    "text": "A period of political and economic reforms in the Socialist Republic of Croatia came to an end as the League of Communists of Yugoslavia decided to purge the state's reformist leadership.",
-    "link": "https://en.wikipedia.org/wiki/Croatian_Spring"
+    "text": "The union and independence of the United Arab Emirates was formally proclaimed at Union House in Dubai, with Sheikh Zayed Al Nahyan (pictured) taking office as the inaugural president.",
+    "link": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
    },
    {
-    "year": 1966,
-    "text": "The Pit, now one of U.S. college basketball's premier arenas, officially opened on the campus of the University of New Mexico.",
-    "link": "https://en.wikipedia.org/wiki/The_Pit_(arena)"
+    "year": 1956,
+    "text": "Cuban Revolution: With Fidel Castro, Che Guevara and 80 other members of the 26th of July Movement on board, the yacht Granma reached the shores of Cuba.",
+    "link": "https://en.wikipedia.org/wiki/Cuban_Revolution"
    },
    {
-    "year": 1958,
-    "text": "The musical Flower Drum Song by Rodgers and Hammerstein premiered on Broadway.",
-    "link": "https://en.wikipedia.org/wiki/Flower_Drum_Song"
+    "year": 1942,
+    "text": "Manhattan Project scientists led by Enrico Fermi initiated the first self-sustaining chain reaction in the experimental nuclear reactor Chicago Pile-1.",
+    "link": "https://en.wikipedia.org/wiki/Manhattan_Project"
    },
    {
-    "year": 1955,
-    "text": "Rosa Parks was arrested for refusing to give up her seat on a public bus to a white man in Montgomery, Alabama, United States, sparking the Montgomery bus boycott.",
-    "link": "https://en.wikipedia.org/wiki/Rosa_Parks"
+    "year": 1927,
+    "text": "The Ford Motor Company introduced the second version of the Model A (pictured), its first new model in 18 years.",
+    "link": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
    },
    {
-    "year": 1953,
-    "text": "American men's magazine Playboy was founded in Chicago by Hugh Hefner and his associates.",
-    "link": "https://en.wikipedia.org/wiki/Playboy"
+    "year": 1823,
+    "text": "U.S. president James Monroe issued the Monroe Doctrine, a proclamation of opposition to European colonialism in the New World.",
+    "link": "https://en.wikipedia.org/wiki/James_Monroe"
    },
    {
-    "year": 1948,
-    "text": "In \"one of Australia's most profound mysteries\", the body of an unidentified man was found on Somerton beach in Adelaide, a case which remains unsolved.",
-    "link": "https://en.wikipedia.org/wiki/Somerton_Man"
-   },
-   {
-    "year": 1918,
-    "text": "With the signing of the Act of Union, Denmark recognized the Kingdom of Iceland as a fully sovereign state in personal union through a common monarch.",
-    "link": "https://en.wikipedia.org/wiki/Danish%E2%80%93Icelandic_Act_of_Union"
-   },
-   {
-    "year": 1822,
-    "text": "Pedro I was crowned the first emperor of Brazil, seven weeks after his reign began on his 24th birthday.",
-    "link": "https://en.wikipedia.org/wiki/Pedro_I_of_Brazil"
-   },
-   {
-    "year": 1821,
-    "text": "Dominican separatists in Santo Domingo led by José Núñez de Cáceres proclaimed the establishment of the Republic of Spanish Haiti.",
-    "link": "https://en.wikipedia.org/wiki/People_of_the_Dominican_Republic"
+    "year": 1766,
+    "text": "The Swedish Freedom of the Press Act, the world's first law supporting the freedom of the press and freedom of information, took effect.",
+    "link": "https://en.wikipedia.org/wiki/Swedish_Freedom_of_the_Press_Act"
    }
   ]
  },
- "prepared_for": "2026-12-01",
- "candidates_today": 167,
+ "prepared_for": "2026-12-02",
+ "candidates_today": 174,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 3,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 3,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 0,
   "https://www.goodgoodgood.co/articles/rss.xml": 4,
-  "https://www.sciencedaily.com/rss/top/science.xml": 26,
-  "https://www.sciencedaily.com/rss/top/health.xml": 33,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 12,
+  "https://www.sciencedaily.com/rss/top/science.xml": 25,
+  "https://www.sciencedaily.com/rss/top/health.xml": 37,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 14,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": 25,
-  "https://news.mit.edu/rss/research": 3,
+  "https://techxplore.com/rss-feed/breaking/": 30,
+  "https://news.mit.edu/rss/research": 6,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 3,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 5,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 1,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 5,
+  "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 27,
-  "https://phys.org/rss-feed/science-news/social-sciences/": 22,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 10,
-  "https://www.sciencedaily.com/rss/space_time.xml": 5,
+  "https://www.pewresearch.org/feed/": 15,
+  "https://phys.org/rss-feed/science-news/social-sciences/": 30,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 11,
+  "https://www.sciencedaily.com/rss/space_time.xml": 4,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
