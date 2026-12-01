@@ -70,6 +70,16 @@
       "hook": "5 hopeful things science found this week",
       "cta": "comment the number 1-5 + save",
       "status": "prepared, NOT posted (no browser tools in this run)"
+    },
+    {
+      "date": "2026-12-01",
+      "format": "carousel (food for thought: science mysteries)",
+      "topic": "4 ways your brain edits reality: invisible gorilla (Simons & Chabris 1999), memory reconsolidation/false memories (Nader 2000; Loftus & Pickrell 1995), perception lag/postdiction (Eagleman & Sejnowski 2000), blindsight (Weiskrantz 1974)",
+      "files": "ig/brain-2026-12-01-*.jpg",
+      "caption": "ig/specs/brain-2026-12-01.caption.txt",
+      "hook": "4 ways your brain quietly edits reality",
+      "cta": "comment the number 1-4 + save",
+      "status": "prepared, NOT posted (no browser tools in this run)"
     }
   ]
 }
