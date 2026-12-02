@@ -1,7 +1,10 @@
-// PausKIT service worker: makes the app installable and lets the page open even on a bad connection.
-// Journal data is NOT stored here; it lives in your account (Supabase) and in drafts on the device.
-const CACHE = "pauskit-v20";
+// PausKIT service worker: makes the app installable and lets it work fully offline: every day's
+// content (mysteries, prompts, facts) ships with the app, and news.json is kept from the last visit.
+// Journal data is NOT stored here; it lives in your account (Supabase), and drafts / pages saved
+// offline live on the device (localStorage + IndexedDB, see localdb.js) until they reach the account.
+const CACHE = "pauskit-v21";
 const SHELL = ["./", "index.html", "styles.css", "fonts.css", "app.js", "astro.js", "content.js", "mysteries.js", "daily.js", "config.js", "manifest.webmanifest", "news.json",
+  "notebook.js", "localdb.js",
   "vendor/supabase.js", "vendor/astronomy.min.js", "fonts/shadows.woff2", "fonts/kalam-400.woff2", "fonts/kalam-700.woff2",
   "fonts/nunito-400.woff2", "fonts/nunito-600.woff2", "fonts/nunito-800.woff2", "icons/icon-192.png", "icons/icon-512.png"];
 

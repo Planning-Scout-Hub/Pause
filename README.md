@@ -21,13 +21,24 @@ Signed-in users also get **My chart** (Sun, Moon, Rising, every planet and house
 | `content.js` | Food for thought and journal ideas by theme, plus daily facts. **Add content here.** |
 | `config.js` | App name + Supabase connection |
 | `supabase-setup.sql` | Database tables and privacy rules (already run) |
-| `manifest.webmanifest`, `sw.js`, `icons/` | Makes it installable on phones and computers, and lets it open offline |
+| `notebook.js` | The "✍ By hand" notebook page: write with a finger, stylus/Apple Pencil or mouse (pressure, 3 inks, eraser, undo) |
+| `localdb.js` | On-device storage (IndexedDB) for handwritten drafts and for pages saved while offline (the "outbox") |
+| `manifest.webmanifest`, `sw.js`, `icons/` | Makes it installable on phones and computers, and lets it work fully offline |
 | `og-image.png` | Preview image shown when the link is shared |
 
 ## How data is kept safe
 
 - Saved entries, drafts, birth details and friends are stored in your Supabase database. Row Level Security means each account can only ever read its own rows.
 - While someone is writing, the draft is saved on the device on every keystroke and, when signed in, to their account about a second later. Shutting the laptop or closing the tab loses nothing; unsaved drafts from earlier days are offered back with a one-tap "Save it to my journal".
+
+## Writing by hand, offline use and the daily refresh
+
+- **Type or write by hand.** Above the writing area, "⌨ Type / ✍ By hand" switches between the keyboard and a lined notebook page. One entry can hold both. Handwriting is saved as pen strokes (usually 5–60 KB a page), so it stays sharp and looks the same on any screen. With a stylus, fingers scroll and a resting palm doesn't draw; without one, "☝ Finger writes / ✋ Finger scrolls" chooses.
+- **New page at the reader's own midnight.** The page changes at 00:00 in the reader's time zone, even if the app is left open. If they're writing at that moment, a note offers the new page instead of pulling the old one away.
+- **Works offline.** Every day's content (mysteries, prompts, facts) ships with the app, and the service worker keeps the last `news.json`. The daily job prepares tomorrow's story in the afternoon (Spain time), so it's usually on the device before midnight.
+- **Good news never repeats.** If the reader's date has no story on their device (offline, or their midnight comes before Spain's), they get a recent story *that device has never shown*: first a spare story the job writes for this (`extras`), then a story from a day they missed. The choice is remembered for the whole day.
+- **Saving offline.** A signed-in person can save without a connection: the entry goes to the outbox on the device and is sent automatically when the connection returns (each entry has its own id, so a flaky connection can't save it twice). "My journal" shows those pages marked "waiting to sync".
+- **Database step for handwriting:** run step 8 at the end of `supabase-setup.sql` once (Supabase → SQL Editor). Until then, handwritten pages wait safely on the writer's device and are sent automatically afterwards; typed entries are unaffected.
 
 ## Adding daily content
 

@@ -19,6 +19,9 @@ Each day gets ONE new story, never repeated:
    Accuracy guard: the model only sees the article's own text, and any number in its
    answer that doesn't appear in that text gets the answer rejected.
 4. Saves one story per day in news.json (keeps the last 60 days), plus "On this day".
+5. Also writes up to 2 spare stories ("extras") the same careful way. The app shows one only when a
+   reader's day has no story on their device yet (offline, or their midnight comes before Spain's),
+   choosing one that device has never shown. Extras are never reused as a later day's story.
 Only uses the Python standard library. If anything fails, the previous news.json is kept.
 """
 import json, re, html, os, sys, datetime as dt, urllib.request, urllib.error, email.utils
@@ -217,6 +220,7 @@ for source, url in FEEDS:
 
 # Never repeat: drop anything whose link or subject was used in the last 60 days...
 past = [d for k, d in days.items() if k != today]
+past += [x for d in list(past) for x in (d.get("extras") or []) if isinstance(x, dict)]  # spare stories count as used too
 used_links = {d.get("link") for d in past}
 used_titles = [t for d in past for t in (d.get("src_title"), d.get("headline")) if t]
 candidates = [c for c in candidates if c["link"] not in used_links and not any(similar(c["title"], t) for t in used_titles)]
@@ -368,9 +372,44 @@ if shortlist:
         story = {"headline": c["title"], "story": clean(c["summary"], 400), "why": "", "topic": c["cat"], "src_title": c["title"],
                  "source": c["source"], "link": c["link"], "published": c["date"], "written_by": "source"}
 
+
+
+def write_extras(story, max_n=2, max_tries=4):
+    """Up to max_n spare stories from other candidates, preferring other topics. Never fails the job."""
+    if not (story and story.get("written_by") == "ai" and CF_TOKEN):
+        return []
+    extras, tries, used_cats = [], 0, {story.get("topic")}
+    pool = [c for c in candidates if c["link"] != story["link"] and not similar(c["title"], story.get("src_title", ""))]
+    pool.sort(key=lambda c: (c["cat"] in used_cats, -c["score"]))
+    for c in pool:
+        if len(extras) >= max_n or tries >= max_tries:
+            break
+        if any(similar(c["title"], e["src_title"]) for e in extras):
+            continue
+        tries += 1
+        try:
+            written = write_story(c, article_text(c["link"]))
+        except Exception as e:
+            errors.append(f"extra write: {e}"[:200])
+            continue
+        if written:
+            extras.append({**written, "topic": c["cat"], "src_title": c["title"], "source": c["source"],
+                           "link": c["link"], "published": c["date"], "written_by": "ai"})
+            used_cats.add(c["cat"])
+    return extras
+
+
 if story:
+    extras = write_extras(story)
+    if extras:
+        story["extras"] = extras
     days[today] = story
 days = dict(sorted(days.items())[-60:])
+# Spare stories are only offered for two weeks; after that keep just enough to never repeat them
+cut = (target - dt.timedelta(days=14)).isoformat()
+for k, d in days.items():
+    if k < cut and d.get("extras"):
+        d["extras"] = [{"link": x.get("link"), "src_title": x.get("src_title"), "headline": x.get("headline")} for x in d["extras"] if isinstance(x, dict)]
 
 # Word of the day: one word inspired by the day's good news (it also picks the day's theme for thoughts and prompts)
 THEMES = ["Time", "The Body", "Home", "Laughter", "Calm", "Change", "Small Wonders", "Stories", "Fear", "Kindness",
@@ -452,4 +491,4 @@ out = {
     "errors": errors,
 }
 json.dump(out, open(OUT, "w"), ensure_ascii=False, indent=1)
-print(f"today: {days.get(today, {}).get('headline')!r} ({days.get(today, {}).get('written_by')}) · {len(candidates)} candidates · errors: {errors}")
+print(f"today: {days.get(today, {}).get('headline')!r} ({days.get(today, {}).get('written_by')}) · {len(days.get(today, {}).get('extras') or [])} extras · {len(candidates)} candidates · errors: {errors}")

@@ -3,6 +3,8 @@ import { THOUGHTS, PROMPTS, FACTS } from "./content.js";
 import { MYSTERIES, MYSTERIES_START } from "./mysteries.js";
 import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START } from "./daily.js";
 import * as Astro from "./astro.js";
+import { InkPad, inkCanvas, hasInk } from "./notebook.js";
+import { kv, outbox } from "./localdb.js";
 
 const $ = (s) => document.querySelector(s);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
@@ -38,7 +40,9 @@ const store = {
 const K = {
   drafts: "pause_drafts", pending: "pause_pending", after: "pause_after_auth", invite: "pause_invite", knownFriends: "pause_known_friends",
   astro: "pause_astro", demoUser: "pause_demo_user", demoEntries: "pause_demo_entries", demoProfile: "pause_demo_profile",
+  lastUser: "pause_last_user", savedAt: "pause_saved_at", newsSeen: "pause_news_seen", newsUsed: "pause_news_used", writeMode: "pause_write_mode",
 };
+const inkKey = (date) => "ink:" + date; // handwritten page drafts live in IndexedDB (localdb.js), one per day
 try { navigator.storage?.persist?.(); } catch { /* ignore */ }
 
 // ── Dates ────────────────────────────────────────────────────
@@ -48,7 +52,7 @@ const parseISO = (s) => { const [y, m, d] = s.split("-").map(Number); return new
 const niceDate = (s, opts = { weekday: "long", day: "numeric", month: "long" }) => parseISO(s).toLocaleDateString("en-GB", opts);
 const addDays = (iso, n) => { const d = parseISO(iso); d.setDate(d.getDate() + n); return isoDate(d); };
 const dayNum = (iso) => { const d = parseISO(iso); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000); };
-const TODAY = isoDate();
+let TODAY = isoDate(); // the reader's own calendar day; moves on at their local midnight (see "New day" below)
 const ordinal = (n) => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
 
 // ── Backend ──────────────────────────────────────────────────
@@ -61,21 +65,54 @@ function withTimeout(p, ms) { return Promise.race([p, new Promise((_, rej) => se
 function loadScript(src, ms = 10000) {
   return withTimeout(new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = () => rej(new Error("load")); document.head.appendChild(s); }), ms);
 }
-function showNetbar(on) { const n = document.getElementById("netbar"); if (n) n.hidden = !on; }
+function showNetbar(on) {
+  const n = document.getElementById("netbar"); if (!n) return;
+  const offline = navigator.onLine === false;
+  const msg = document.getElementById("netMsg");
+  if (msg) msg.textContent = offline
+    ? "You're offline. PausKIT still works: read today's page and write as usual. Anything you save reaches your journal when you're back online."
+    : "Your connection can't reach PausKIT right now, so you're seeing the last saved page. Your drafts are safe on this device.";
+  n.hidden = !(on || offline);
+}
+// True when a request failed because there's no connection (rather than the server refusing it)
+function isNetErr(err) {
+  if (navigator.onLine === false) return true;
+  const m = String(err?.message || err || "");
+  return /failed to fetch|networkerror|network request failed|load failed|timeout|offline|fetch/i.test(m) || err?.status === 0 || err?.name === "AuthRetryableFetchError";
+}
+const isDuplicate = (err) => err?.code === "23505" || /duplicate key/i.test(err?.message || "");
+// Handwriting needs the "ink" column (supabase-setup.sql, step 8). Until it exists, handwritten pages wait safely on the device.
+const isInkMissing = (err) => /\bink\b/i.test(err?.message || "") && (err?.code === "PGRST204" || err?.code === "42703" || /column/i.test(err?.message || ""));
+const offlineError = () => Object.assign(new Error("offline"), { offline: true });
+const newId = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
+
+// The signed-in account is remembered on this device (id and email only), so someone who opens PausKIT
+// offline is still "signed in": what they save waits in the outbox and reaches their journal later.
+function rememberUser() { if (user && !user.offline && !DEMO) store.set(K.lastUser, { id: user.id, email: user.email, user_metadata: user.user_metadata || {} }); }
+function useRememberedUser() { const last = store.get(K.lastUser); if (last?.id && !user) user = { ...last, offline: true }; return !!user; }
 
 const api = {
   async init() {
     if (DEMO) { user = store.get(K.demoUser); return; }
     await loadScript("vendor/supabase.js"); // hosted with the app, no outside CDN
-    sb = window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_ANON_KEY);
-    const { data } = await withTimeout(sb.auth.getSession(), 8000);
-    user = data.session?.user ?? null;
-    sb.auth.onAuthStateChange((_e, session) => {
-      if (_e === "PASSWORD_RECOVERY") setTimeout(() => open("#newPassModal"), 0);
-      const changed = (session?.user?.id || null) !== (user?.id || null);
-      user = session?.user ?? null;
-      if (changed) setTimeout(onAuthChanged, 0);
-    });
+    if (!sb) {
+      sb = window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_ANON_KEY);
+      sb.auth.onAuthStateChange((_e, session) => {
+        if (_e === "PASSWORD_RECOVERY") setTimeout(() => open("#newPassModal"), 0);
+        // Offline, the sign-in can't be checked: keep the remembered account until the connection says otherwise
+        if (!session && user?.offline && _e !== "SIGNED_OUT") return;
+        const changed = (session?.user?.id || null) !== (user?.id || null) || (!!session && !!user?.offline);
+        user = session?.user ?? null;
+        rememberUser();
+        if (changed) setTimeout(onAuthChanged, 0);
+      });
+    }
+    let session = null, netProblem = false;
+    try { const { data, error } = await withTimeout(sb.auth.getSession(), 8000); session = data?.session ?? null; if (error && isNetErr(error)) netProblem = true; }
+    catch { netProblem = true; }
+    user = session?.user ?? null;
+    if (!user && (netProblem || navigator.onLine === false)) useRememberedUser();
+    rememberUser();
   },
   async signUp(email, password, astro = true) {
     store.set(K.astro, astro);
@@ -112,7 +149,7 @@ const api = {
     if (error) throw error;
     if (data?.user) user = data.user;
   },
-  async signOut() { if (DEMO) store.del(K.demoUser); else await sb.auth.signOut(); user = null; profile = null; friends = []; },
+  async signOut() { store.del(K.lastUser); if (DEMO) store.del(K.demoUser); else if (sb) await sb.auth.signOut().catch(() => {}); user = null; profile = null; friends = []; },
   async listEntries() {
     if (DEMO) return (store.get(K.demoEntries) || []).sort((a, b) => b.created_at.localeCompare(a.created_at));
     const { data, error } = await sb.from("entries").select("*").order("entry_date", { ascending: false }).order("created_at", { ascending: false });
@@ -120,6 +157,7 @@ const api = {
     return data;
   },
   async addEntry(entry) {
+    if (!DEMO && (!sb || user?.offline || navigator.onLine === false)) throw offlineError();
     if (DEMO) { const all = store.get(K.demoEntries) || []; const row = { ...entry, id: String(Date.now()), created_at: new Date().toISOString() }; all.push(row); store.set(K.demoEntries, all); return row; }
     const { data, error } = await sb.from("entries").insert(entry).select().single();
     if (error) throw error;
@@ -247,30 +285,73 @@ function renderPage() {
   if (DEMO) $("#demoBanner").hidden = false;
 }
 
-// ── Good news (refreshed every morning by a scheduled job → news.json) ──
+// ── Good news (prepared a day ahead by a scheduled job → news.json) ──
+// news.json is fetched when the page opens, when it comes back into view, when the connection
+// returns and every hour while open. The service worker keeps the last copy, and because the job
+// prepares tomorrow's story in the afternoon (Spain time), tomorrow's page is usually already on
+// the device before midnight, even if the reader is offline then.
+let newsFetchedAt = 0;
 async function loadNews() {
-  try { news = await withTimeout(fetch("news.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), 8000); showNetbar(false); }
-  catch { news = news || { days: {} }; showNetbar(true); }
-  renderPage();
+  let fresh = null;
+  try { fresh = await withTimeout(fetch("news.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), 8000); showNetbar(false); newsFetchedAt = Date.now(); }
+  catch { showNetbar(true); }
+  const changed = !news || (fresh && fresh.updated !== news.updated);
+  if (fresh) news = fresh; else news = news || { days: {} };
+  if (changed) renderPage();
 }
-// One story per day. Older news.json files (a list of stories) still work.
+function refreshNewsIfOld(minutes = 10) { if (Date.now() - newsFetchedAt > minutes * 60000) loadNews(); }
+
+// One story per day, picked by the reader's own date. If that date has no story on this device yet
+// (offline, or the reader's midnight came before Spain's), PausKIT shows a recent story this device
+// has never shown: first the spare stories the job keeps for this ("extras"), then earlier days'
+// stories the reader missed. The choice is remembered, so the page stays the same all day.
+const storyKey = (s) => s.link || s.headline;
+const FALLBACK_WORD = { Health: ["Healing", "The Body"], "AI & Tech": ["Ingenuity", "Curiosity"], Planet: ["Renewal", "Nature"], Community: ["Together", "Kindness"],
+  Science: ["Wonder", "Small Wonders"], Longevity: ["Vitality", "Time"], Climate: ["Renewal", "Nature"], Demographics: ["Belonging", "Home"],
+  "Mind & Brain": ["Awareness", "The Self"], Space: ["Wonder", "Curiosity"] };
+function recentStories(iso) {
+  const days = news?.days || {}, oldest = addDays(iso, -14), extras = [], missed = [];
+  for (const d of Object.keys(days).sort().reverse()) {
+    if (d > iso || d < oldest) continue;
+    for (const x of days[d].extras || []) if (x && x.headline && x.story && x.link) extras.push({ ...x, word: x.word || null });
+    if (d < iso && days[d].headline) missed.push(days[d]);
+  }
+  return [...extras, ...missed];
+}
 function newsFor(iso) {
   if (!news) return null;
   const days = news.days || {};
-  // Each day shows only its own story: never yesterday's again (new stories arrive at 00:00 Spain time)
-  return days[iso] || null;
+  if (days[iso]) return days[iso];
+  if (iso > TODAY) return null;
+  const seen = store.get(K.newsSeen) || {};
+  const pool = recentStories(iso);
+  const withWord = (s) => { if (s.word) return { ...s, fallback: true }; const [w, theme] = FALLBACK_WORD[s.topic] || ["Wonder", "Small Wonders"]; return { ...s, fallback: true, word: { word: w, meaning: `Inspired by today's good news: ${s.headline}`, theme } }; };
+  if (seen[iso]) { const s = pool.find((x) => storyKey(x) === seen[iso]); return s ? withWord(s) : null; }
+  if (iso !== TODAY) return null;
+  const used = new Set([...(store.get(K.newsUsed) || []), ...Object.values(seen)]);
+  const pick = pool.find((x) => !used.has(storyKey(x)));
+  if (!pick) return null;
+  seen[iso] = storyKey(pick);
+  store.set(K.newsSeen, Object.fromEntries(Object.entries(seen).sort().slice(-90)));
+  return withWord(pick);
+}
+// Remembers what this device has shown, so a story never comes back as "new" on a later day
+function markNewsShown(n) {
+  const used = store.get(K.newsUsed) || [], k = storyKey(n);
+  if (!used.includes(k)) { used.push(k); store.set(K.newsUsed, used.slice(-300)); }
 }
 function renderNews() {
   const n = newsFor(viewISO);
   const show = (on) => { $("#newsBody").hidden = !on; $("#newsMore").hidden = !on; };
   if (!n) {
     $("#newsTopic").textContent = "";
-    $("#newsLead").textContent = !news ? "Loading today's good news…" : viewISO > TODAY ? "This day's good news arrives at midnight (Spain time)." : viewISO === TODAY ? "Today's good news is on its way: check back in a little while." : "No good news was saved for this day.";
+    $("#newsLead").textContent = !news ? "Loading today's good news…" : viewISO > TODAY ? "This day's good news arrives at midnight." : viewISO === TODAY ? (navigator.onLine === false ? "You're offline. Today's good news will appear when you're back online." : "Today's good news is on its way: check back in a little while.") : "No good news was saved for this day.";
     show(false);
     return;
   }
+  if (viewISO === TODAY) markNewsShown(n);
   show(true);
-  $("#newsTopic").textContent = n.topic || "";
+  $("#newsTopic").textContent = (n.topic || "") + (n.fallback ? (n.topic ? " · " : "") + "a recent story you haven't seen" : "");
   $("#newsLead").textContent = n.headline;
   $("#newsStory").textContent = n.story || "";
   $("#newsWhy").textContent = n.why || "";
@@ -338,6 +419,7 @@ function renderPersonal() {
     return;
   }
   const chart = myChart();
+  if (!chart && user.offline) { box.append(el("p", { className: "fine", textContent: "Your personal reading will appear when you're back online." })); return; }
   if (!chart) {
     box.append(el("h3", { textContent: "Your personal reading" }),
       el("p", { textContent: "Add your birth details to make your daily reading personal." }),
@@ -355,91 +437,228 @@ function renderPersonal() {
 }
 
 // ── Writing area & drafts (kept for every date until saved) ──
+// Two ways to write the same page: typing, or by hand on lined paper (notebook.js).
+// Both are kept per day on this device until saved, and one entry can hold both.
 const ta = $("#entry");
 const drafts = () => store.get(K.drafts) || {};
 function setDraft(date, body) { const d = drafts(); if (body.trim()) d[date] = { body, t: Date.now() }; else delete d[date]; store.set(K.drafts, d); }
 function autosize() { ta.style.height = "auto"; ta.style.height = ta.scrollHeight + "px"; }
+let lastInputAt = 0;      // used to avoid flipping the page at midnight while someone is writing
+let writerDate = null;    // which day the writing area currently shows
+let writeMode = store.get(K.writeMode) === "hand" ? "hand" : "type";
+const inkPad = new InkPad($("#inkpad"), { onChange: (value) => onInk(value) });
+inkPad.date = null;
+
+function setWriteMode(mode, focus = false) {
+  writeMode = mode === "hand" ? "hand" : "type";
+  store.set(K.writeMode, writeMode);
+  document.querySelectorAll("#writeMode button").forEach((b) => { const on = b.dataset.mode === writeMode; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+  $(".lined").hidden = writeMode !== "type";
+  $("#inkpad").hidden = writeMode !== "hand";
+  if (writeMode === "hand") inkPad.resize(true);
+  else if (focus && !ta.disabled) ta.focus();
+  updateModeDots();
+}
+document.querySelectorAll("#writeMode button").forEach((b) => (b.onclick = () => setWriteMode(b.dataset.mode, true)));
+// A small dot on the other tab when that side of the page has something on it
+function updateModeDots() {
+  const typed = !!ta.value.trim(), drawn = !inkPad.isEmpty();
+  document.querySelector('#writeMode [data-mode="type"]').classList.toggle("has", typed && writeMode !== "type");
+  document.querySelector('#writeMode [data-mode="hand"]').classList.toggle("has", drawn && writeMode !== "hand");
+}
+
 function renderWriter() {
   const future = viewISO > TODAY;
   ta.disabled = future;
   $("#saveBtn").disabled = future;
-  ta.value = future ? "" : (drafts()[viewISO]?.body || "");
   ta.placeholder = future ? `This page opens on ${niceDate(viewISO)}. Come back then to write.` : `Start anywhere… or try: "${day.prompt.starters[0]}"`;
-  $("#draftNote").textContent = future ? "A sneak peek of a page that hasn't opened yet." : viewISO < TODAY ? `Writing for ${niceDate(viewISO)}.` : "Your words are kept safely as you type.";
+  inkPad.setEnabled(!future);
+  inkPad.setHint(future ? `This page opens on ${niceDate(viewISO)}.` : matchMedia("(pointer: coarse)").matches ? "Write here with your finger or a stylus ✎" : "Write here with your mouse or a pen ✎");
+  // Re-rendering the same day (new news, sign-in…) must not disturb someone mid-sentence
+  if (writerDate !== viewISO) {
+    writerDate = viewISO;
+    ta.value = future ? "" : (drafts()[viewISO]?.body || "");
+    $("#draftNote").textContent = future ? "A sneak peek of a page that hasn't opened yet." : viewISO < TODAY ? `Writing for ${niceDate(viewISO)}.` : "Your words are kept safely as you type.";
+    const date = viewISO;
+    inkPad.date = date; inkPad.load(null);
+    if (!future) kv.get(inkKey(date)).then((v) => { if (inkPad.date === date && inkPad.isEmpty() && v) { inkPad.load(v); updateModeDots(); } }).catch(() => {});
+  }
   autosize();
+  updateModeDots();
 }
 let cloudTimer;
 function onType() {
   autosize();
+  lastInputAt = Date.now();
   const date = viewISO;
   setDraft(date, ta.value);
-  $("#draftNote").textContent = user ? "Saving your draft…" : "Draft kept on this device.";
+  $("#draftNote").textContent = user && !user.offline && navigator.onLine !== false ? "Saving your draft…" : "Draft kept on this device.";
   clearTimeout(cloudTimer);
   cloudTimer = setTimeout(async () => {
-    try { await api.saveDraft(date, ta.value); if (user) $("#draftNote").textContent = "Draft saved to your account."; }
+    try { if (!user || user.offline || navigator.onLine === false) throw offlineError(); await api.saveDraft(date, ta.value); $("#draftNote").textContent = "Draft saved to your account."; }
     catch { $("#draftNote").textContent = "Draft kept on this device."; }
   }, 1200);
+  updateModeDots();
+}
+let inkTimer;
+function onInk(value) {
+  lastInputAt = Date.now();
+  const date = inkPad.date;
+  if (!date || date > TODAY) return;
+  clearTimeout(inkTimer);
+  inkTimer = setTimeout(() => {
+    (value ? kv.set(inkKey(date), value) : kv.del(inkKey(date)))
+      .then(() => { if (inkPad.date === date) $("#draftNote").textContent = "Your page is kept on this device until you save it."; })
+      .catch(() => toast("This device is out of storage space, so the page couldn't be kept. Please save it now."));
+  }, 300);
+  updateModeDots();
 }
 ta.addEventListener("input", onType);
 ta.addEventListener("keydown", (e) => { if ((e.metaKey || e.ctrlKey) && e.key === "Enter") save(); });
 function insertStarter(text) {
   if (ta.disabled) return;
+  if (writeMode !== "type") setWriteMode("type"); // starters are typed lines
   const sep = ta.value && !ta.value.endsWith("\n") ? "\n\n" : "";
   ta.value += sep + text + " ";
   onType(); ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length);
 }
-function showOldDrafts() {
-  const old = Object.entries(drafts()).filter(([date, v]) => date < addDays(TODAY, -5) && v.body.trim()).sort();
+async function showOldDrafts() {
+  const cutoff = addDays(TODAY, -5);
+  const typed = Object.entries(drafts()).filter(([date, v]) => date < cutoff && v.body.trim()).map(([date]) => date);
+  let inked = [];
+  try { inked = (await kv.keys("ink:")).map((k) => k.slice(4)).filter((date) => date < cutoff); } catch { /* ignore */ }
+  const dates = [...new Set([...typed, ...inked])].sort();
   const bar = $("#draftBanner");
-  if (!old.length) { bar.hidden = true; return; }
-  const [date, v] = old[0];
+  if (!dates.length) { bar.hidden = true; return; }
+  const date = dates[0];
   bar.innerHTML = "";
   bar.append(`You have unsaved writing from ${niceDate(date)}.`,
-    el("button", { className: "link", type: "button", textContent: "Save it to my journal", onclick: () => saveEntryFor(date, v.body, null) }));
+    el("button", { className: "link", type: "button", textContent: "Save it to my journal", onclick: async () => saveEntryFor(date, drafts()[date]?.body || "", null, await kv.get(inkKey(date)).catch(() => null)) }));
   bar.hidden = false;
 }
 async function mergeCloudDrafts() {
   try {
+    if (!user || user.offline || navigator.onLine === false) return showOldDrafts();
     const cloud = await api.listDrafts();
     const local = drafts();
-    for (const c of cloud) { const l = local[c.entry_date]; if (!l || new Date(c.updated_at).getTime() > l.t) local[c.entry_date] = { body: c.body, t: new Date(c.updated_at).getTime() }; }
+    const savedAt = store.get(K.savedAt) || {};
+    for (const c of cloud) {
+      const t = new Date(c.updated_at).getTime();
+      // A cloud draft older than an entry saved for that day (e.g. saved offline) is stale: don't bring it back
+      if (savedAt[c.entry_date] && t <= savedAt[c.entry_date]) { if (!local[c.entry_date]) api.deleteDraft(c.entry_date).catch(() => {}); continue; }
+      const l = local[c.entry_date]; if (!l || t > l.t) local[c.entry_date] = { body: c.body, t };
+    }
     store.set(K.drafts, local);
-    if (!ta.value.trim() && local[viewISO] && viewISO <= TODAY) { ta.value = local[viewISO].body; autosize(); }
+    if (!ta.value.trim() && local[viewISO] && viewISO <= TODAY) { ta.value = local[viewISO].body; autosize(); updateModeDots(); }
     showOldDrafts();
   } catch { /* offline is fine */ }
 }
 
+// Saving: straight to the journal when online; otherwise into the outbox on this device,
+// which is sent automatically when the connection comes back (see flushOutbox).
 let saving = false;
+async function clearSavedDraft(date) {
+  const savedAt = store.get(K.savedAt) || {}; savedAt[date] = Date.now();
+  store.set(K.savedAt, Object.fromEntries(Object.entries(savedAt).sort().slice(-60)));
+  setDraft(date, "");
+  await kv.del(inkKey(date)).catch(() => {});
+  api.deleteDraft(date).catch(() => {});
+  if (date === viewISO) { ta.value = ""; autosize(); }
+  if (inkPad.date === date) inkPad.load(null);
+  updateModeDots();
+}
 async function persist(entry) {
   if (saving) return;
   saving = true;
   $("#saveBtn").disabled = true;
   try {
-    await api.addEntry(entry);
+    entry = { ...entry };
+    if (entry.hasInk) { const ink = await kv.get(inkKey(entry.entry_date)).catch(() => null); if (ink) entry.ink = ink; }
+    delete entry.hasInk;
+    if (!entry.ink) delete entry.ink; // typed-only entries never need the newer "ink" column
+    if (!(entry.body || "").trim() && !entry.ink) { store.del(K.pending); return; }
+    entry.id = entry.id || newId(); // our own id, so an entry sent twice (flaky connection) is only stored once
+    let where = "journal";
+    try { await withTimeout(api.addEntry(entry), 12000); }
+    catch (err) {
+      if (isDuplicate(err)) { /* already there */ }
+      else if (isNetErr(err) || err.offline || isInkMissing(err)) {
+        if (DEMO || !user) throw err;
+        await outbox.put({ id: entry.id, user_id: user.id, entry, queued_at: new Date().toISOString() });
+        where = isInkMissing(err) ? "device-ink" : "device";
+      } else throw err;
+    }
     store.del(K.pending);
-    setDraft(entry.entry_date, "");
-    await api.deleteDraft(entry.entry_date).catch(() => {});
-    if (entry.entry_date === viewISO) { ta.value = ""; autosize(); }
-    $("#draftNote").textContent = "Saved to your journal.";
-    toast("Saved to your journal ✎"); track("entry_saved");
-    maybeOfferReminder();
+    await clearSavedDraft(entry.entry_date);
+    if (where === "journal") {
+      $("#draftNote").textContent = "Saved to your journal.";
+      toast("Saved to your journal ✎"); track("entry_saved", entry.ink ? "ink" : "");
+      maybeOfferReminder();
+    } else {
+      $("#draftNote").textContent = "Saved on this device.";
+      toast(where === "device-ink" ? "Saved on this device ✎ Handwritten pages reach your online journal after a small update on our side." : "Saved on this device ✎ It will reach your journal as soon as you're back online.");
+      track("entry_saved", "offline");
+    }
     showOldDrafts();
+    updateSyncNote();
   } catch (err) {
-    toast("Couldn't save: " + (err.message || "please try again. Your draft is still here."));
+    toast("Couldn't save: " + (err.message || "please try again.") + " Your draft is still here.");
   } finally { saving = false; $("#saveBtn").disabled = viewISO > TODAY; }
 }
-function saveEntryFor(date, body, prompt) {
-  const entry = { entry_date: date, theme: date === viewISO ? (day.word?.word || day.theme) : null, prompt, body: body.trim() };
+function saveEntryFor(date, body, prompt, ink = null) {
+  const entry = { entry_date: date, theme: date === viewISO ? (day.word?.word || day.theme) : null, prompt, body: (body || "").trim() };
+  if (ink) entry.ink = ink;
   if (user) return persist(entry);
-  store.set(K.pending, entry);
+  // Not signed in: the draft stays on this device; the handwriting itself stays in IndexedDB until the account exists
+  const pending = { ...entry, hasInk: !!ink }; delete pending.ink;
+  store.set(K.pending, pending);
+  if (navigator.onLine === false) { toast("You're offline. Your page is kept on this device: create your free account when you're back online to keep it in your journal."); return; }
   openAuth("signup", "save");
 }
-function save() {
+async function save() {
   if (viewISO > TODAY) return;
-  if (!ta.value.trim()) { ta.classList.add("shake"); ta.focus(); setTimeout(() => ta.classList.remove("shake"), 400); return; }
-  saveEntryFor(viewISO, ta.value, day.prompt.text);
+  const ink = inkPad.date === viewISO ? inkPad.value : null;
+  if (ink) { clearTimeout(inkTimer); await kv.set(inkKey(viewISO), ink).catch(() => {}); }
+  if (!ta.value.trim() && !ink) {
+    const box = writeMode === "hand" ? $("#inkpad") : ta;
+    box.classList.add("shake"); if (writeMode === "type") ta.focus(); setTimeout(() => box.classList.remove("shake"), 400); return;
+  }
+  saveEntryFor(viewISO, ta.value, day.prompt.text, ink);
 }
 $("#saveBtn").onclick = save;
+
+// ── Outbox: entries saved without a connection ───────────────
+let flushing = false, inkColumnMissing = false;
+async function flushOutbox() {
+  if (flushing || DEMO || !user || user.offline || !sb || navigator.onLine === false) return;
+  flushing = true;
+  let sent = 0;
+  try {
+    const items = (await outbox.all()).filter((x) => x.user_id === user.id).sort((a, b) => a.queued_at.localeCompare(b.queued_at));
+    for (const it of items) {
+      try { await withTimeout(api.addEntry(it.entry), 15000); inkColumnMissing = inkColumnMissing && !it.entry.ink; }
+      catch (err) {
+        if (!isDuplicate(err)) {
+          if (isInkMissing(err)) { inkColumnMissing = true; continue; } // typed entries behind it can still go
+          if (isNetErr(err)) break;
+          console.warn("PausKIT: entry kept on this device", err); continue;
+        }
+      }
+      await outbox.del(it.id);
+      sent++;
+    }
+  } catch (e) { console.warn(e); }
+  finally { flushing = false; }
+  if (sent) { toast(`${sent === 1 ? "A page" : sent + " pages"} you saved offline ${sent === 1 ? "is" : "are"} now in your journal ✎`); track("outbox_synced", String(sent)); }
+  updateSyncNote();
+}
+async function updateSyncNote() {
+  const note = $("#syncNote");
+  let n = 0;
+  try { n = user ? (await outbox.all()).filter((x) => x.user_id === user.id).length : 0; } catch { /* ignore */ }
+  note.hidden = !n;
+  if (n) note.textContent = `⟳ ${n === 1 ? "1 saved page" : n + " saved pages"} waiting to sync` + (inkColumnMissing ? " (handwriting: after a small update on our side)" : navigator.onLine === false ? " when you're online" : "");
+}
 
 // ── Sign up / log in ─────────────────────────────────────────
 let authMode = "signup";
@@ -522,11 +741,11 @@ async function onAuthChanged() {
   $("#authBtn").textContent = user ? "Sign out" : "Log in";
   $("#authBtn").title = user ? user.email : "";
   if (user) {
-    try { profile = await api.getProfile(); } catch { profile = null; }
-    await loadFriends();
+    if (!user.offline) { try { profile = await api.getProfile(); } catch { profile = null; } await loadFriends(); }
     const pending = store.get(K.pending);
     if (pending) await persist(pending);
     await mergeCloudDrafts();
+    flushOutbox();
     const after = store.get(K.after);
     store.del(K.after);
     if (store.get(K.invite)) { if (store.get(K.invite + "_ok")) continueInvite(); else showInvite(); }
@@ -535,6 +754,7 @@ async function onAuthChanged() {
   } else friends = [];
   renderPage();
   friendsDot();
+  updateSyncNote();
 }
 $("#authBtn").onclick = async () => { if (user) { await api.signOut(); onAuthChanged(); toast("Signed out"); } else openAuth("login"); };
 
@@ -715,7 +935,7 @@ function openChart() {
 
 // ── Friends: invite → they accept → you're friends ───────────
 async function loadFriends() {
-  try { friends = await api.listFriends(); } catch { friends = []; }
+  try { friends = await api.listFriends(); } catch { friends = []; return; } // offline: keep the remembered list as it is
   const known = store.get(K.knownFriends) || [];
   const fresh = friends.filter((f) => !known.includes(f.user_id));
   if (known.length && fresh.length) toast(`${fresh.map((f) => f.display_name || "A friend").join(", ")} joined you on PausKIT 🎉`);
@@ -832,9 +1052,24 @@ $("#journalBtn").onclick = async () => {
   open("#journalModal");
   $("#search").value = "";
   $("#entries").innerHTML = `<p class="empty">Opening your journal…</p>`;
-  try { entriesCache = await api.listEntries(); renderEntries(); }
-  catch (ex) { $("#entries").innerHTML = ""; $("#entries").append(el("p", { className: "empty", textContent: "Couldn't load entries: " + ex.message })); }
+  journalNote = "";
+  // Pages saved on this device that haven't reached the journal yet are shown too, marked as waiting
+  let waiting = [];
+  try { waiting = (await outbox.all()).filter((x) => x.user_id === user.id).map((x) => ({ ...x.entry, id: x.id, created_at: x.queued_at, _waiting: true })); } catch { /* ignore */ }
+  try {
+    if (!DEMO && (user.offline || navigator.onLine === false || !sb)) throw offlineError();
+    const rows = await withTimeout(api.listEntries(), 12000);
+    const ids = new Set(rows.map((r) => r.id));
+    entriesCache = [...waiting.filter((w) => !ids.has(w.id)), ...rows];
+  } catch (ex) {
+    if (!isNetErr(ex) && !ex.offline) { $("#entries").innerHTML = ""; $("#entries").append(el("p", { className: "empty", textContent: "Couldn't load entries: " + ex.message })); return; }
+    entriesCache = waiting;
+    journalNote = "You're offline, so your journal will open when you're back online." + (waiting.length ? " Pages you saved on this device are below." : "");
+  }
+  entriesCache.sort((a, b) => b.entry_date.localeCompare(a.entry_date) || String(b.created_at).localeCompare(String(a.created_at)));
+  renderEntries();
 };
+let journalNote = "";
 $("#search").addEventListener("input", renderEntries);
 function renderEntries() {
   const q = $("#search").value.trim().toLowerCase();
@@ -842,7 +1077,9 @@ function renderEntries() {
   const box = $("#entries");
   box.innerHTML = "";
   $("#journalMeta").textContent = `${entriesCache.length} entr${entriesCache.length === 1 ? "y" : "ies"} · ${user.email}`;
-  if (!list.length) { box.innerHTML = `<p class="empty">${entriesCache.length ? "No entries match that search." : "Your first page is waiting. Today's journal idea is a good place to start."}</p>`; return; }
+  if (journalNote) box.append(el("p", { className: "fine offline-note", textContent: journalNote }));
+  if (!list.length) { box.append(el("p", { className: "empty", textContent: entriesCache.length ? "No entries match that search." : journalNote ? "" : "Your first page is waiting. Today's journal idea is a good place to start." })); return; }
+  const inkW = Math.max(240, Math.min(560, (box.clientWidth || 340) - 32));
   let lastMonth = "";
   list.forEach((e) => {
     const month = parseISO(e.entry_date).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
@@ -850,14 +1087,19 @@ function renderEntries() {
     const card = el("article", { className: "entry" });
     const left = el("div", {}, el("span", { className: "entry-date", textContent: niceDate(e.entry_date) }));
     if (e.theme) left.append(el("span", { className: "entry-theme", textContent: e.theme }));
+    if (e._waiting) left.append(el("span", { className: "entry-waiting", textContent: "⟳ waiting to sync", title: "Saved on this device while offline. It moves to your journal automatically." }));
     const del = el("button", { className: "del", type: "button", textContent: "Delete" });
     del.onclick = async (ev) => {
       ev.stopPropagation();
       if (!del.classList.contains("confirm")) { del.classList.add("confirm"); del.textContent = "Tap again to delete"; return; }
-      try { await api.removeEntry(e.id); entriesCache = entriesCache.filter((x) => x.id !== e.id); renderEntries(); } catch (ex) { toast("Couldn't delete: " + ex.message); }
+      try {
+        if (e._waiting) await outbox.del(e.id); else await api.removeEntry(e.id);
+        entriesCache = entriesCache.filter((x) => x.id !== e.id); renderEntries(); updateSyncNote();
+      } catch (ex) { toast("Couldn't delete: " + (isNetErr(ex) ? "you're offline. Try again when you're back online." : ex.message)); }
     };
-    card.append(el("div", { className: "entry-head" }, left, del), el("p", { className: "entry-prompt", textContent: e.prompt || "" }),
-      el("p", { className: "entry-body", textContent: e.body, title: "Tap to read the whole entry", onclick: () => card.classList.toggle("expanded") }));
+    card.append(el("div", { className: "entry-head" }, left, del), el("p", { className: "entry-prompt", textContent: e.prompt || "" }));
+    if (e.body) card.append(el("p", { className: "entry-body", textContent: e.body, title: "Tap to read the whole entry", onclick: () => card.classList.toggle("expanded") }));
+    if (e.ink && hasInk(e.ink)) { try { card.append(el("div", { className: "entry-ink" }, inkCanvas(e.ink, inkW))); } catch { /* skip a page that can't be drawn */ } }
     box.append(card);
   });
 }
@@ -968,7 +1210,7 @@ window.addEventListener("appinstalled", () => { $("#installBtn").hidden = true; 
 function openGet() { showGetTab(device); syncInstall(); open("#installModal"); track("get_opened"); }
 document.querySelector('a[download]')?.addEventListener("click", () => track("chrome_addon_download"));
 $("#installBtn").onclick = openGet;
-if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 // ── Phone navigation, swiping and typing mode ────────────────
 function setNav(name) { document.querySelectorAll("#bottomNav button").forEach((b) => b.classList.toggle("on", b.dataset.nav === name)); }
@@ -991,7 +1233,7 @@ document.querySelectorAll("form input").forEach((i) => { i.addEventListener("foc
 // Swipe left/right on the page to move between days (within the 5-day window)
 let touch = null;
 $(".book").addEventListener("touchstart", (e) => {
-  if (e.target.closest("textarea, .day-strip, .planets, input")) { touch = null; return; }
+  if (e.target.closest("textarea, .day-strip, .planets, input, .inkpad")) { touch = null; return; }
   touch = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() };
 }, { passive: true });
 $(".book").addEventListener("touchend", (e) => {
@@ -1019,9 +1261,49 @@ document.getElementById("netRetry")?.addEventListener("click", () => location.re
   const other = location.hostname.endsWith("pages.dev") ? MAIN_URL : BACKUP_URL;
   alt.href = other + location.search; })();
 if (new URLSearchParams(location.search).has("get")) setTimeout(() => openGet(), 300);
+// ── New day at the reader's own midnight ──────────────────────
+// The page moves to the new date at 00:00 local time, even if the app stays open (or the phone
+// slept through midnight). If someone is in the middle of writing, we don't pull the page away:
+// a small note offers the new page instead.
+function isWriting() { return document.activeElement === ta || !!inkPad.active || Date.now() - lastInputAt < 90000; }
+function goToToday() { $("#newDayBanner").hidden = true; viewISO = TODAY; renderPage(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+function checkNewDay() {
+  const now = isoDate();
+  if (now === TODAY) return;
+  const wasViewingToday = viewISO === TODAY;
+  TODAY = now;
+  if (wasViewingToday && !isWriting()) { viewISO = TODAY; renderPage(); }
+  else { renderPage(); if (wasViewingToday) $("#newDayBanner").hidden = false; }
+  showOldDrafts();
+  loadNews();
+}
+$("#newDayOpen").onclick = goToToday;
+let midnightTimer;
+function scheduleMidnight() {
+  clearTimeout(midnightTimer);
+  const n = new Date(), next = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 2);
+  midnightTimer = setTimeout(() => { checkNewDay(); scheduleMidnight(); }, Math.min(next - n, 6 * 3600000));
+}
+scheduleMidnight();
+setInterval(() => { checkNewDay(); if (document.visibilityState === "visible") refreshNewsIfOld(60); }, 60000);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") return; checkNewDay(); scheduleMidnight(); refreshNewsIfOld(10); flushOutbox(); });
+addEventListener("pageshow", () => { checkNewDay(); scheduleMidnight(); });
+addEventListener("online", () => {
+  showNetbar(false); loadNews();
+  if (!DEMO && (!sb || user?.offline)) api.init().then(onAuthChanged).catch(() => {});
+  else flushOutbox();
+  updateSyncNote();
+});
+addEventListener("offline", () => { showNetbar(true); updateSyncNote(); renderNews(); });
+
+setWriteMode(writeMode);
 renderPage();
 showOldDrafts();
 loadNews();
+showNetbar(false);
 api.init()
   .then(async () => { await onAuthChanged(); if (store.get(K.invite) && !user) showInvite(); })
-  .catch(() => toast("Couldn't connect to the journal service. You can keep writing: your draft is kept on this device."));
+  .catch(() => {
+    if (useRememberedUser()) { onAuthChanged(); return; }
+    toast("Couldn't connect to the journal service. You can keep writing: your draft is kept on this device.");
+  });

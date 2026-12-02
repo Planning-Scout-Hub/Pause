@@ -31,9 +31,10 @@
   <script defer src="vendor/astronomy.min.js"></script>
 </head>
 <body>
-  <div class="netbar" id="netbar" hidden role="status">Your connection can't reach PausKIT right now, so you're seeing the last saved page. Your drafts are safe on this device. <button class="link" type="button" id="netRetry">Try again</button> · <a class="link" id="netAlt" href="https://pause-diary.pages.dev/">Open the backup address</a></div>
+  <div class="netbar" id="netbar" hidden role="status"><span id="netMsg">Your connection can't reach PausKIT right now, so you're seeing the last saved page. Your drafts are safe on this device.</span> <button class="link" type="button" id="netRetry">Try again</button> · <a class="link" id="netAlt" href="https://pause-diary.pages.dev/">Open the backup address</a></div>
   <div id="demoBanner" class="banner" hidden>Preview mode: entries are kept in this browser only.</div>
   <div id="draftBanner" class="banner soft" hidden></div>
+  <div id="newDayBanner" class="banner soft" hidden role="status">It's a new day ✦ A fresh page is ready. <button class="link" type="button" id="newDayOpen">Open today's page</button></div>
 
   <header class="topbar">
     <div class="brand"><span id="appName">PausKIT</span><small>a daily diary for your mind</small></div>
@@ -135,11 +136,19 @@
         </div>
       </details>
 
+      <div class="write-mode" id="writeMode" role="group" aria-label="How do you want to write?">
+        <button type="button" data-mode="type" aria-pressed="true">⌨ Type</button>
+        <button type="button" data-mode="hand" aria-pressed="false">✍ By hand</button>
+      </div>
       <div class="lined">
         <textarea id="entry" aria-label="Write your entry"></textarea>
       </div>
+      <div class="inkpad" id="inkpad" hidden></div>
       <div class="save-row">
-        <span class="note" id="draftNote">Your words are kept safely as you type.</span>
+        <div class="notes">
+          <span class="note" id="draftNote">Your words are kept safely as you type.</span>
+          <span class="note sync" id="syncNote" hidden></span>
+        </div>
         <button id="saveBtn" class="save" type="button">Save</button>
       </div>
     </section>

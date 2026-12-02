@@ -169,3 +169,12 @@ create or replace view public.daily_stats as
   select date_trunc('day', created_at)::date as day, name, src, device, count(*) as n
   from public.events group by 1,2,3,4 order by 1 desc, 5 desc;
 revoke all on public.daily_stats from anon, authenticated;
+
+-- ─────────────────────────────────────────────────────────────
+-- 8. Handwritten pages (the "✍ By hand" notebook).
+-- Stored as compact pen strokes (text, usually 5–60 KB per page), next to any typed words.
+-- Same privacy rule as every other entry: only the owner can read it ("own entries" policy above).
+-- Until this runs, handwritten pages are kept safely on the writer's device and sent automatically afterwards.
+alter table public.entries add column if not exists ink text;
+alter table public.entries drop constraint if exists entries_ink_size;
+alter table public.entries add constraint entries_ink_size check (ink is null or char_length(ink) <= 3000000);

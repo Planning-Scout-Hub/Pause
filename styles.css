@@ -466,3 +466,38 @@ label[hidden] { display: none !important; }
 .steps li::before { content: counter(s); position: absolute; left: 12px; top: 10px; width: 26px; height: 26px; border-radius: 50%; background: var(--brown); color: #fff; font: 800 14px/26px var(--body); text-align: center; }
 .key { display: inline-block; padding: 0 6px; border-radius: 6px; background: #fff; border: 1px solid #d9cbb4; font-weight: 700; }
 a.save.wide { display: block; text-align: center; text-decoration: none; margin: 8px 0; }
+
+/* ── Writing by hand (notebook.js) ─────────── */
+.write-mode { display: inline-flex; align-self: flex-start; gap: 0; margin: 12px 0 2px; border: 1px solid #DDD2C1; border-radius: 999px; padding: 3px; background: #fff; }
+.write-mode button { border: 0; background: none; border-radius: 999px; padding: 4px 14px; font: 600 14px var(--body); color: var(--muted); position: relative; min-height: 34px; }
+.write-mode button.on { background: var(--brown); color: #fff; }
+.write-mode button.has::after { content: ""; position: absolute; top: 5px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--ribbon); }
+.save-row .notes { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.note.sync { color: var(--brown); font-style: normal; }
+
+.inkpad { margin: 8px -44px 0; }
+.ink-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 6px 44px 8px; }
+.ink-btn { border: 1px solid #DDD2C1; background: #fff; color: var(--ink); border-radius: 8px; min-height: 36px; min-width: 36px; padding: 4px 10px; font: 600 14px var(--body); }
+.ink-btn.on { border-color: var(--brown); box-shadow: 0 0 0 2px rgba(139, 58, 23, .18); color: var(--brown); }
+.ink-btn:disabled { opacity: .4; cursor: default; }
+.ink-btn.color { padding: 4px 8px; }
+.ink-btn .dot { display: block; width: 18px; height: 18px; border-radius: 50%; }
+.ink-btn.clear { margin-left: auto; }
+.ink-btn.clear.confirm { background: #B23A2B; border-color: #B23A2B; color: #fff; }
+.ink-paper { position: relative; line-height: 0; }
+.ink-paper canvas { display: block; width: 100%; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.ink-hint { position: absolute; line-height: 1.2; font-family: var(--write); color: #A9A39A; pointer-events: none; white-space: nowrap; overflow: hidden; max-width: 80%; text-overflow: ellipsis; }
+.inkpad.disabled .ink-tools { opacity: .5; }
+.inkpad.shake { animation: shake .35s; }
+.entry-ink { margin-top: 8px; line-height: 0; }
+.ink-thumb { max-width: 100%; height: auto !important; border: 1px solid #EEE6D9; border-radius: 4px; }
+.entry-waiting { font-size: 12px; color: var(--brown); margin-left: 8px; font-style: italic; }
+.offline-note { background: #F4E3B5; padding: 8px 12px; border-radius: 6px; }
+
+@media (max-width: 860px) {
+  .inkpad { margin: 8px -18px 0; }
+  .ink-tools { padding: 6px 18px 8px; gap: 5px; }
+  .ink-btn { min-height: 40px; min-width: 40px; padding: 4px 9px; }
+  .write-mode button { min-height: 40px; padding: 6px 16px; font-size: 15px; }
+}
+@media print { .ink-tools, .write-mode { display: none; } }
