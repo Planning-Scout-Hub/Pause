@@ -1,0 +1,191 @@
+// Builds PausKIT's search-friendly content pages from the app's own content.
+// Run from the repo root after changing content.js:   node scripts/build_pages.mjs
+// Writes journal-prompts.html, food-for-thought.html, handwriting-journal.html and sitemap.xml.
+// (GitHub Pages serves them at pauskit.com/journal-prompts etc. without the .html.)
+
+import { writeFileSync } from "node:fs";
+import { PROMPTS, THOUGHTS } from "../content.js";
+
+const SITE = "https://pauskit.com";
+const today = new Date().toISOString().slice(0, 10);
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const count = (obj) => Object.values(obj).reduce((n, a) => n + a.length, 0);
+
+const CSS = `
+:root{--desk:#E9DFCF;--paper:#FFFDF7;--ink:#3A3330;--muted:#857A70;--brown:#8B3A17;--green:#6B7A3A;--rule:#DCE6EE;--margin:#E9A8A0}
+*{box-sizing:border-box}html,body{margin:0}
+body{color:var(--ink);font:17px/1.65 "Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--desk)}
+.page{max-width:780px;margin:24px auto;padding:28px 28px 36px 64px;background:var(--paper);border-radius:14px;box-shadow:0 10px 30px rgba(60,40,20,.12);
+ background-image:linear-gradient(90deg,transparent 44px,var(--margin) 44px,var(--margin) 46px,transparent 46px)}
+nav.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;font-size:15px}
+nav.top a.brand{font:400 28px "Shadows Into Light",cursive;color:var(--brown);text-decoration:none}
+a{color:var(--brown)}
+h1{font:700 clamp(30px,6vw,44px)/1.15 "Kalam",cursive;color:var(--brown);margin:8px 0 12px}
+h2{font:700 26px/1.25 "Kalam",cursive;color:var(--green);margin:34px 0 8px;border-bottom:1px solid var(--rule);padding-bottom:4px}
+h3{font:700 19px/1.35 "Nunito",sans-serif;margin:22px 0 6px}
+.lead{font-size:19px}
+.muted{color:var(--muted);font-size:15px}
+.card{border-top:1px dashed var(--rule);padding:14px 0 6px}
+.card .why{color:var(--muted);font-size:15.5px}
+ul.starters{margin:6px 0 0;padding-left:20px;font-family:"Kalam",cursive;font-size:18px;color:#2E3A59}
+.cta{display:inline-block;margin:14px 0 4px;padding:12px 20px;border-radius:999px;background:var(--brown);color:#fff;text-decoration:none;font-weight:800}
+.box{background:#F6EEDC;border-radius:12px;padding:16px 18px;margin:22px 0}
+.toc{columns:2;font-size:15px;padding-left:18px}
+footer{margin-top:34px;font-size:14px;color:var(--muted)}
+@media(max-width:560px){.page{margin:0;border-radius:0;padding:20px 16px 30px 40px;background-image:linear-gradient(90deg,transparent 26px,var(--margin) 26px,var(--margin) 28px,transparent 28px)}.toc{columns:1}}
+`;
+
+const PAGES = [
+  ["/", "Today's page"],
+  ["/journal-prompts", "Journal prompts"],
+  ["/food-for-thought", "Food for thought"],
+  ["/handwriting-journal", "Write by hand"],
+];
+
+function shell({ path, title, description, h1, body, jsonld }) {
+  const url = SITE + path;
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${url}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#8B3A17">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PausKIT">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE}/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/icons/favicon.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts.css">
+<style>${CSS.trim()}</style>
+<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": [
+    ...jsonld,
+    { "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "PausKIT", item: SITE + "/" },
+      { "@type": "ListItem", position: 2, name: h1, item: url } ] } ] })}</script>
+</head>
+<body>
+<main class="page">
+<nav class="top" aria-label="PausKIT pages"><a class="brand" href="/">PausKIT</a><span>${PAGES.filter(([p]) => p !== path).map(([p, n]) => `<a href="${p}">${n}</a>`).join(" · ")}</span></nav>
+<h1>${esc(h1)}</h1>
+${body}
+<div class="box"><b>Try it on today's page.</b> PausKIT is a free daily journal that looks like a paper diary: one good news story, food for thought and a journal prompt every day. Type or write by hand, even offline. No download needed.<br><a class="cta" href="/">Open today's page →</a></div>
+<footer>PausKIT is a space for reflection, not a replacement for professional support. If you're struggling, please reach out to someone you trust or a local helpline.<br>© PausKIT · <a href="/">pauskit.com</a></footer>
+</main>
+</body>
+</html>
+`;
+}
+
+// ── 1. Journal prompts ──────────────────────────────────────
+{
+  const n = count(PROMPTS);
+  const themes = Object.keys(PROMPTS);
+  let body = `<p class="lead">${n} gentle journal prompts, grouped by theme. Each one comes with a short note on why it helps and three sentence starters, so you never stare at a blank page.</p>
+<p class="muted">These are the same prompts PausKIT gives you, one a day, on your diary page.</p>
+<ul class="toc">${themes.map((t) => `<li><a href="#${slug(t)}">${esc(t)}</a></li>`).join("")}</ul>`;
+  let i = 0;
+  const items = [];
+  for (const t of themes) {
+    body += `\n<h2 id="${slug(t)}">Journal prompts about ${esc(t.toLowerCase())}</h2>`;
+    for (const p of PROMPTS[t]) {
+      i++;
+      items.push({ "@type": "ListItem", position: i, name: p.text });
+      body += `\n<div class="card"><h3>${i}. ${esc(p.text)}</h3><p class="why">Why it helps: ${esc(p.why)}</p>` +
+        (p.starters?.length ? `<ul class="starters">${p.starters.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : "") + `</div>`;
+    }
+  }
+  body += `\n<h2>How to use these prompts</h2>
+<p>Pick one that fits your day, set a timer for five or ten minutes, and start with one of the sentence starters. There are no right answers, and you don't need to write much: a few honest lines are enough. If you'd rather write by hand, PausKIT lets you write on a lined page with your finger, a stylus or an Apple Pencil.</p>`;
+  writeFileSync("journal-prompts.html", shell({
+    path: "/journal-prompts",
+    title: `${n} Journal Prompts with Sentence Starters (Free) · PausKIT`,
+    description: `${n} free journal prompts by theme: time, calm, change, kindness, fear, rest and more. Each has a note on why it helps and three sentence starters to get you writing.`,
+    h1: `${n} journal prompts to get you writing`,
+    body,
+    jsonld: [{ "@type": "ItemList", name: "Journal prompts", numberOfItems: n, itemListElement: items }],
+  }));
+}
+
+// ── 2. Food for thought ─────────────────────────────────────
+{
+  const n = count(THOUGHTS);
+  const themes = Object.keys(THOUGHTS);
+  let body = `<p class="lead">${n} true, mind-bending things about the universe and being human, each with a question to sit with. Every one has been checked against a reliable source.</p>
+<p class="muted">PausKIT puts one of these on your diary page every day as "food for thought".</p>
+<ul class="toc">${themes.map((t) => `<li><a href="#${slug(t)}">${esc(t)}</a></li>`).join("")}</ul>`;
+  for (const t of themes) {
+    body += `\n<h2 id="${slug(t)}">${esc(t)}</h2>`;
+    for (const th of THOUGHTS[t]) {
+      body += `\n<div class="card"><h3>${esc(th.text)}</h3><p>${esc(th.more)}</p>` + (th.ask ? `<p class="why"><b>To think about:</b> ${esc(th.ask)}</p>` : "") + `</div>`;
+    }
+  }
+  writeFileSync("food-for-thought.html", shell({
+    path: "/food-for-thought",
+    title: `${n} Mind-Blowing Facts About the Universe and Being Human · PausKIT`,
+    description: `${n} true, checked facts about time, the body, nature, the mind and the universe, each with a reflective question. Daily food for thought from PausKIT.`,
+    h1: `${n} mind-bending facts to think about`,
+    body,
+    jsonld: [{ "@type": "Article", headline: `${n} mind-bending facts to think about`, dateModified: today, author: { "@type": "Organization", name: "PausKIT" }, publisher: { "@type": "Organization", name: "PausKIT", url: SITE + "/" } }],
+  }));
+}
+
+// ── 3. Handwriting journal ──────────────────────────────────
+{
+  const faq = [
+    ["Is the PausKIT handwriting journal free?", "Yes. PausKIT is free and runs in your browser. You can also install it on your phone, tablet or computer from \"Get the app\"."],
+    ["Does it work with Apple Pencil?", "Yes. You can write with an Apple Pencil or any other stylus, and with your finger or a mouse. With a stylus, lines get thicker as you press harder, and your palm can rest on the screen while you write."],
+    ["Can I mix typing and handwriting?", "Yes. One journal entry can hold both typed text and a handwritten page."],
+    ["Does it work offline?", "Yes. Today's page is stored on your device, and entries you save without a connection are kept safely and added to your journal when you're back online."],
+    ["Will my handwriting look blurry on another device?", "No. PausKIT stores handwriting as pen strokes rather than as a photo, so it stays sharp on a phone, a tablet or a computer screen."],
+  ];
+  const body = `<p class="lead">Write your journal by hand, on a lined paper page, with your finger, a stylus or an Apple Pencil. Free, in your browser, and it keeps working with no Wi-Fi.</p>
+<a class="cta" href="/">Start writing by hand →</a>
+<h2>How it works</h2>
+<p>Open today's page and tap <b>"By hand"</b> above the writing area. The page turns into a lined notebook. Write, sketch or doodle, then save it to your journal like any other entry.</p>
+<h2>What you can do</h2>
+<ul>
+<li><b>Three inks:</b> ink blue, brown and green, with a fine or a bold pen.</li>
+<li><b>Eraser and undo:</b> tap or rub over a line to remove it. With a stylus that has an eraser end, flip it over and erase.</li>
+<li><b>Feels like a real pen:</b> with a stylus, lines respond to pressure, and your palm can rest on the screen.</li>
+<li><b>Mix both:</b> type a few lines, then add handwriting in the same entry.</li>
+<li><b>Room to keep going:</b> the page grows as you write near the bottom.</li>
+<li><b>Sharp everywhere:</b> handwriting is saved as pen strokes, so it looks the same on your phone, tablet and computer.</li>
+</ul>
+<h2>Write anywhere, even offline</h2>
+<p>On a plane, in the metro, on a mountain: today's page is already on your device, and anything you save goes to your journal the moment you're back online.</p>
+<h2>More than a blank page</h2>
+<p>Every day PausKIT gives you a fresh page with one good news story, a word of the day, a piece of <a href="/food-for-thought">food for thought</a> and a <a href="/journal-prompts">journal prompt</a> with sentence starters, so there's always something to write about.</p>
+<h2>Questions</h2>
+${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("\n")}`;
+  writeFileSync("handwriting-journal.html", shell({
+    path: "/handwriting-journal",
+    title: "Free Handwriting Journal App for Apple Pencil, Stylus or Finger · PausKIT",
+    description: "Write your daily journal by hand on a lined page with Apple Pencil, any stylus or your finger. Mix with typing, works offline, free in your browser. No download needed.",
+    h1: "A free handwriting journal, right in your browser",
+    body,
+    jsonld: [{ "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }],
+  }));
+}
+
+// ── Sitemap ─────────────────────────────────────────────────
+const urls = [["/", "daily", "1.0"], ["/handwriting-journal", "monthly", "0.8"], ["/journal-prompts", "weekly", "0.8"], ["/food-for-thought", "weekly", "0.7"]];
+writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(([p, f, pr]) => `  <url>
+    <loc>${SITE}${p}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>${f}</changefreq>
+    <priority>${pr}</priority>
+  </url>`).join("\n")}
+</urlset>
+`);
+console.log("Built journal-prompts.html, food-for-thought.html, handwriting-journal.html, sitemap.xml");
