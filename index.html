@@ -3,17 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>PausKIT — a daily diary for your mind</title>
-  <meta name="description" content="One diary page a day: one good news story, a word of the day, food for thought, a wild fact and a journal prompt that helps you reconnect with your thoughts.">
+  <title>PausKIT — free daily journal app: type or write by hand, works offline</title>
+  <meta name="description" content="A free daily journal that looks like a real diary. Write by hand with your finger, stylus or Apple Pencil, or type. Good news, food for thought and a journal prompt every day. Works offline.">
   <meta name="theme-color" content="#8B3A17">
+  <link rel="canonical" href="https://pauskit.com/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="keywords" content="daily journal app, digital diary, handwriting journal, Apple Pencil journal, journaling prompts, gratitude journal, good news, offline journal, mindfulness">
 
   <!-- Link previews (WhatsApp, iMessage, Facebook, X, LinkedIn…) -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="PausKIT — a daily diary for your mind">
-  <meta property="og:description" content="One good news story, a word of the day, food for thought and a journal prompt. A new page every day.">
+  <meta property="og:site_name" content="PausKIT">
+  <meta property="og:title" content="PausKIT — a daily diary for your mind, now by hand">
+  <meta property="og:description" content="Write by hand or type. One good news story, food for thought and a journal prompt every day. Free, and it works offline.">
   <meta property="og:url" content="https://pauskit.com/">
   <meta property="og:image" content="https://pauskit.com/og-image.png">
+  <meta property="og:image:alt" content="An open PausKIT diary page with today's good news and a journal prompt">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PausKIT — a daily diary for your mind, now by hand">
+  <meta name="twitter:description" content="Write by hand or type. Good news, food for thought and a journal prompt every day. Free, works offline.">
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "PausKIT",
+        "url": "https://pauskit.com/",
+        "description": "A free daily journal that looks like a real diary: write by hand or type, with good news, food for thought, a random fact and a journal prompt every day. Works offline.",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Any (web app; installable on iPhone, Android, Mac and Windows)",
+        "browserRequirements": "Requires a modern web browser",
+        "image": "https://pauskit.com/og-image.png",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "featureList": [
+          "Write by hand with a finger, stylus or Apple Pencil, or type",
+          "Works fully offline; entries sync when you're back online",
+          "A new page at your own local midnight",
+          "One good news story and a word of the day",
+          "Food for thought: a real science or philosophy mystery each day",
+          "A daily journal prompt with sentence starters",
+          "Private, searchable journal of every entry"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Is PausKIT free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. PausKIT is free to use in any browser and can be installed on your phone or computer like an app." } },
+          { "@type": "Question", "name": "Can I write by hand in PausKIT?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tap 'By hand' above the writing area to write on a lined notebook page with your finger, a stylus or an Apple Pencil. You can mix handwriting and typing in one entry." } },
+          { "@type": "Question", "name": "Does PausKIT work offline?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each day's content is stored on your device, and entries you save without a connection are kept safely and sent to your journal automatically when you're back online." } },
+          { "@type": "Question", "name": "Is my journal private?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each account can only ever read its own entries." } }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <!-- Installable web app -->
   <link rel="manifest" href="manifest.webmanifest">
@@ -155,6 +204,10 @@
   </main>
 
   <footer class="foot">
+    <section class="about" aria-labelledby="aboutTitle">
+      <h2 class="hand" id="aboutTitle">What is PausKIT?</h2>
+      <p>PausKIT is a free daily journal that looks and feels like a paper diary. Every morning there's a new page with one good news story, a word of the day, a real mystery from science or philosophy to think about, a random fact and a gentle journal prompt. <b>New:</b> write by hand with your finger, a stylus or an Apple Pencil, or type, and keep writing even with no connection. Install it on your phone or computer from "Get the app".</p>
+    </section>
     <button class="link" id="shareAppBtn" type="button">Share PausKIT</button> ·
     <button class="link" id="contactBtn" type="button">Contact us</button>
     <p>PausKIT is a space for reflection, not a replacement for professional support. If you're struggling, please reach out to someone you trust or a local helpline.</p>

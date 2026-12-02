@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /ig/
+Disallow: /scripts/
+
+Sitemap: https://pauskit.com/sitemap.xml

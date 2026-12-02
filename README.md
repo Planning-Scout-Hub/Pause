@@ -11,6 +11,13 @@ A one-page, installable web app that looks like an open diary. Every day has a *
 
 Signed-in users also get **My chart** (Sun, Moon, Rising, every planet and house), **Friends** (compatibility and "today between you" for people they add) and **My journal** (every entry by date, searchable). Everything has share buttons, including a diary-style image for Instagram and TikTok stories.
 
+## SEO & sharing
+
+- `index.html` has the search title/description, canonical link, link-preview tags and structured data (WebApplication + FAQ) that Google can show as rich results. Update the `featureList` and FAQ when a big feature ships.
+- The footer's short "What is PausKIT?" paragraph gives search engines real text to read (the rest of the page is built by JavaScript).
+- `robots.txt` and `sitemap.xml` sit at the site root. After a big update, submit `https://pauskit.com/sitemap.xml` in Google Search Console.
+- Instagram posts are prepared in `ig/` with `scripts/ig_slides.py`; `ig/posts-log.json` lists each one and whether it was posted.
+
 ## Files
 
 | File | What it does |
