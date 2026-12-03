@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:04+00:00",
+ "updated": "2026-12-03T15:57+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1189,101 +1189,197 @@
      }
     ]
    }
+  },
+  "2026-12-04": {
+   "headline": "New Drug Helps Mice Stay Slim",
+   "story": "Researchers have created an experimental drug that helps mice stay healthy and slim, even when they eat a diet high in sugar and fat. The drug works by changing how magnesium moves through cells, which helps cells process fats and sugars more efficiently. This was seen in laboratory experiments where mice stayed lean and had healthier livers. The drug targets a mechanism inside mitochondria, the tiny structures that produce energy for our bodies.",
+   "why": "This discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions. It offers a different approach to fighting obesity by changing how cells process energy.",
+   "topic": "Health",
+   "src_title": "New drug burns fat even on a diet packed with fat and sugar",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "published": "2026-12-01",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "AI and Humans Work Together",
+     "story": "Companies are thinking about how to use AI to help with customer service. Some tasks might be handled by AI alone, while others might need a human involved. A deliberate choice is made about how to handle each task. For example, a chatbot might either walk a customer through changing their settings or make the change itself.",
+     "why": "This could mean better service for customers and more efficient work for humans. By finding the right balance between AI assistance and autonomy, companies can improve how they handle tasks and make decisions.",
+     "topic": "AI & Tech",
+     "src_title": "Building for two complementary modes of AI work",
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+     "published": "2026-12-03",
+     "written_by": "ai"
+    },
+    {
+     "headline": "New Material Boosts Solar Energy Efficiency",
+     "story": "Scientists found a special semiconductor that absorbs sunlight well and reduces energy loss. This material could lead to more efficient solar panels. It challenges a fundamental limitation of solar energy by combining strong light absorption with slower energy loss. The discovery is based on a material with an unusual electronic structure.",
+     "why": "This could mean more efficient solar panels, which might help us generate more electricity from sunlight. It's early research, but it could pave the way for new solar energy technology.",
+     "topic": "Climate",
+     "src_title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+     "published": "2026-12-02",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Balance",
+    "meaning": "Like cells in balance, harmony helps health thrive. What balance can you find today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-04",
+    "events": [
+     {
+      "year": 2006,
+      "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
+      "link": "https://en.wikipedia.org/wiki/Jena_Six"
+     },
+     {
+      "year": 1986,
+      "text": "The MV Amazon Venture oil tanker starts leaking while at the port of Savannah, resulting in an oil spill of approximately 500,000 US gallons (1,900,000 L).",
+      "link": "https://en.wikipedia.org/wiki/Port_of_Savannah"
+     },
+     {
+      "year": 1980,
+      "text": "The English rock group Led Zeppelin officially disbanded.",
+      "link": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+     },
+     {
+      "year": 1928,
+      "text": "Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
+      "link": "https://en.wikipedia.org/wiki/Cosmo_Gordon_Lang"
+     },
+     {
+      "year": 1909,
+      "text": "The Montreal Canadiens, the oldest professional ice hockey club in the world, were founded as a charter member of the National Hockey Association.",
+      "link": "https://en.wikipedia.org/wiki/Montreal_Canadiens"
+     },
+     {
+      "year": 1909,
+      "text": "The first Grey Cup, the championship game of the Canadian Football League, was held in Toronto.",
+      "link": "https://en.wikipedia.org/wiki/1st_Grey_Cup"
+     },
+     {
+      "year": 1905,
+      "text": "The Great Seimas of Vilnius met to discuss national concerns within Lithuania: they decided to demand wide political autonomy within the Russian Empire.",
+      "link": "https://en.wikipedia.org/wiki/Great_Seimas_of_Vilnius"
+     },
+     {
+      "year": 1872,
+      "text": "The American brigantine Mary Celeste (depicted) was found apparently abandoned under circumstances that remain unknown.",
+      "link": "https://en.wikipedia.org/wiki/Brigantine"
+     },
+     {
+      "year": 1829,
+      "text": "Sati, the Hindu funeral custom of a widow's self-immolation on her husband's pyre, was prohibited by Lord William Bentinck in parts of British India after years of campaigning by Ram Mohan Roy.",
+      "link": "https://en.wikipedia.org/wiki/Sati_(practice)"
+     },
+     {
+      "year": 1674,
+      "text": "Jesuit missionary Jacques Marquette founded a mission on the shores of Lake Michigan to minister to the Illiniwek; the mission later grew into Chicago, Illinois.",
+      "link": "https://en.wikipedia.org/wiki/Jesuits"
+     },
+     {
+      "year": 1639,
+      "text": "Jeremiah Horrocks and William Crabtree made the first successful observation of a transit of Venus (example pictured) from Earth.",
+      "link": "https://en.wikipedia.org/wiki/Jeremiah_Horrocks"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-03",
+  "date": "12-04",
   "events": [
    {
-    "year": 2024,
-    "text": "South Korean President Yoon Suk Yeol (pictured) declares martial law.",
-    "link": "https://en.wikipedia.org/wiki/Yoon_Suk_Yeol"
+    "year": 2006,
+    "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
+    "link": "https://en.wikipedia.org/wiki/Jena_Six"
    },
    {
-    "year": 1999,
-    "text": "NASA lost contact with the Mars Polar Lander moments before it reached the atmosphere of Mars and disappeared.",
-    "link": "https://en.wikipedia.org/wiki/NASA"
+    "year": 1986,
+    "text": "The MV Amazon Venture oil tanker starts leaking while at the port of Savannah, resulting in an oil spill of approximately 500,000 US gallons (1,900,000 L).",
+    "link": "https://en.wikipedia.org/wiki/Port_of_Savannah"
    },
    {
-    "year": 1994,
-    "text": "Sony released the PlayStation, the first computer entertainment platform to ship 100 million units.",
-    "link": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment"
+    "year": 1980,
+    "text": "The English rock group Led Zeppelin officially disbanded.",
+    "link": "https://en.wikipedia.org/wiki/Led_Zeppelin"
    },
    {
-    "year": 1990,
-    "text": "Mary Robinson took office as the first female president of Ireland.",
-    "link": "https://en.wikipedia.org/wiki/Mary_Robinson"
+    "year": 1928,
+    "text": "Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
+    "link": "https://en.wikipedia.org/wiki/Cosmo_Gordon_Lang"
    },
    {
-    "year": 1979,
-    "text": "Following the result of a two-day referendum, the current Constitution of Iran was adopted.",
-    "link": "https://en.wikipedia.org/wiki/1979_Iranian_constitutional_referendum"
+    "year": 1909,
+    "text": "The Montreal Canadiens, the oldest professional ice hockey club in the world, were founded as a charter member of the National Hockey Association.",
+    "link": "https://en.wikipedia.org/wiki/Montreal_Canadiens"
    },
    {
-    "year": 1979,
-    "text": "Eleven people were crushed in a human stampede at a concert by British rock band the Who in Cincinnati, Ohio, U.S.",
-    "link": "https://en.wikipedia.org/wiki/The_Who_concert_disaster"
+    "year": 1909,
+    "text": "The first Grey Cup, the championship game of the Canadian Football League, was held in Toronto.",
+    "link": "https://en.wikipedia.org/wiki/1st_Grey_Cup"
    },
    {
-    "year": 1968,
-    "text": "American singer Elvis Presley's first television special and first live performance in seven years, Singer Presents ... Elvis, was broadcast by NBC.",
-    "link": "https://en.wikipedia.org/wiki/Elvis_Presley"
+    "year": 1905,
+    "text": "The Great Seimas of Vilnius met to discuss national concerns within Lithuania: they decided to demand wide political autonomy within the Russian Empire.",
+    "link": "https://en.wikipedia.org/wiki/Great_Seimas_of_Vilnius"
    },
    {
-    "year": 1967,
-    "text": "Cardiac surgeon Christiaan Barnard (pictured) performed the first successful human heart transplant on Louis Washkansky at Groote Schuur Hospital in Cape Town, South Africa.",
-    "link": "https://en.wikipedia.org/wiki/Cardiothoracic_surgery"
+    "year": 1872,
+    "text": "The American brigantine Mary Celeste (depicted) was found apparently abandoned under circumstances that remain unknown.",
+    "link": "https://en.wikipedia.org/wiki/Brigantine"
    },
    {
-    "year": 1959,
-    "text": "The current flag and coat of arms of Singapore were adopted, six months after the island became self-governing within the British Empire.",
-    "link": "https://en.wikipedia.org/wiki/Flag_of_Singapore"
+    "year": 1829,
+    "text": "Sati, the Hindu funeral custom of a widow's self-immolation on her husband's pyre, was prohibited by Lord William Bentinck in parts of British India after years of campaigning by Ram Mohan Roy.",
+    "link": "https://en.wikipedia.org/wiki/Sati_(practice)"
    },
    {
-    "year": 1937,
-    "text": "Rupert Bruce-Mitford, the spiritus rector of research on the Sutton Hoo ship burial, joined the British Museum.",
-    "link": "https://en.wikipedia.org/wiki/Rupert_Bruce-Mitford"
+    "year": 1674,
+    "text": "Jesuit missionary Jacques Marquette founded a mission on the shores of Lake Michigan to minister to the Illiniwek; the mission later grew into Chicago, Illinois.",
+    "link": "https://en.wikipedia.org/wiki/Jesuits"
    },
    {
-    "year": 1927,
-    "text": "Putting Pants on Philip (video featured), the first official film featuring the British-American comedy duo Laurel and Hardy, was released.",
-    "link": "https://en.wikipedia.org/wiki/Putting_Pants_on_Philip"
-   },
-   {
-    "year": 1910,
-    "text": "Freda Du Faur became the first woman to climb Aoraki / Mount Cook, the highest peak in New Zealand.",
-    "link": "https://en.wikipedia.org/wiki/Freda_Du_Faur"
+    "year": 1639,
+    "text": "Jeremiah Horrocks and William Crabtree made the first successful observation of a transit of Venus (example pictured) from Earth.",
+    "link": "https://en.wikipedia.org/wiki/Jeremiah_Horrocks"
    }
   ]
  },
- "prepared_for": "2026-12-03",
- "candidates_today": 184,
+ "prepared_for": "2026-12-04",
+ "candidates_today": 183,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 3,
+  "https://reasonstobecheerful.world/feed/": 4,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 0,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 0,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
   "https://www.goodgoodgood.co/articles/rss.xml": 4,
-  "https://www.sciencedaily.com/rss/top/science.xml": 25,
-  "https://www.sciencedaily.com/rss/top/health.xml": 40,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 16,
+  "https://www.sciencedaily.com/rss/top/science.xml": 26,
+  "https://www.sciencedaily.com/rss/top/health.xml": 39,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 18,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 6,
+  "https://news.mit.edu/rss/research": 8,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 3,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 2,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 1,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
   "https://www.pewresearch.org/feed/": 17,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 11,
-  "https://www.sciencedaily.com/rss/space_time.xml": 7,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 12,
+  "https://www.sciencedaily.com/rss/space_time.xml": 8,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
