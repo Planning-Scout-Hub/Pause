@@ -90,6 +90,16 @@
       "hook": "Your diary now takes handwriting",
       "cta": "comment pen or keys emoji + save",
       "status": "prepared, NOT posted (no Instagram access from this session)"
+    },
+    {
+      "date": "2026-12-03",
+      "format": "carousel (can you guess? A/B quiz)",
+      "topic": "Sharks vs trees (Smithsonian), Chimborazo farthest from Earth's centre (NOAA), sunlight ~8 min old (Smithsonian NASM), Finland ~3 million saunas (UNESCO/Finnish Govt)",
+      "files": "ig/guess-2026-12-03-*.jpg",
+      "caption": "ig/specs/guess-2026-12-03.caption.txt",
+      "hook": "4 questions most people get wrong",
+      "cta": "comment your score out of 4 + save",
+      "status": "prepared, NOT posted (no browser tools in this run)"
     }
   ]
 }

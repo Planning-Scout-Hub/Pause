@@ -1,0 +1,76 @@
+{
+ "name": "guess-2026-12-03",
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "CAN YOU GUESS?",
+   "title": "4 questions most people get wrong",
+   "size": 104,
+   "body": "Pick A or B before you swipe.<br>Keep score. No peeking!",
+   "emoji": "🧐"
+  },
+  {
+   "type": "item",
+   "num": "Q1",
+   "title": "Which came first on Earth?",
+   "body": "<b>A)</b> Sharks<br><b>B)</b> Trees<br><br>Make your guess, then swipe.",
+   "emoji": "🦈"
+  },
+  {
+   "type": "item",
+   "num": "A!",
+   "title": "Sharks, by a long way",
+   "body": "The earliest evidence of sharks is around 450 million years old. The first tree-like plants appeared roughly 385 million years ago. Sharks swam the seas long before the first forests grew.",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "type": "item",
+   "num": "Q2",
+   "title": "Which summit is farthest from Earth's centre?",
+   "body": "<b>A)</b> Mount Everest, Nepal<br><b>B)</b> Chimborazo, Ecuador",
+   "emoji": "🏔️"
+  },
+  {
+   "type": "item",
+   "num": "B!",
+   "title": "Chimborazo",
+   "body": "Everest is the highest above sea level. But Earth bulges at the equator, so Chimborazo's summit sits about 2 km farther from the planet's centre.",
+   "source": "NOAA Ocean Service"
+  },
+  {
+   "type": "item",
+   "num": "Q3",
+   "title": "The sunlight on your face right now left the Sun…",
+   "body": "<b>A)</b> about 8 minutes ago<br><b>B)</b> about 8 seconds ago",
+   "emoji": "☀️"
+  },
+  {
+   "type": "item",
+   "num": "A!",
+   "title": "About 8 minutes old",
+   "body": "Light takes about 8 minutes and 20 seconds to travel from the Sun to Earth. If the Sun vanished, we wouldn't notice for those first eight minutes.",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "item",
+   "num": "Q4",
+   "title": "Finland has about 5.5 million people. How many saunas?",
+   "body": "<b>A)</b> around 300,000<br><b>B)</b> around 3 million",
+   "emoji": "♨️"
+  },
+  {
+   "type": "item",
+   "num": "B!",
+   "title": "Around 3 million",
+   "body": "Saunas are everywhere: homes, offices, even Finland's Parliament building. Finnish sauna culture joined UNESCO's list of intangible cultural heritage in 2020.",
+   "source": "UNESCO; Finnish Government"
+  },
+  {
+   "type": "cta",
+   "tag": "YOUR TURN",
+   "title": "How many did you get right?",
+   "body": "Comment your score out of 4. And save this to test a friend later.",
+   "box": "One mystery, one piece of good news and a quiet page to write. Every day, free. pauskit.com · link in bio"
+  }
+ ]
+}
