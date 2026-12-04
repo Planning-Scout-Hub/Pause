@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:57+00:00",
+ "updated": "2026-12-04T21:31+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1290,96 +1290,167 @@
      }
     ]
    }
+  },
+  "2026-12-05": {
+   "headline": "Supplement Helps Blood Vessel Function",
+   "story": "A nutritional supplement was tested in a clinical trial and showed promise in improving blood vessel function. Some benefits were seen just one hour after taking the supplement. After six months, participants had better blood vessel function, less stiff arteries, and lower blood pressure. These changes happened when compared to people taking a placebo.",
+   "why": "This research could mean that targeting the biology of aging can support our heart health. However, more studies are needed to understand if these changes lead to long-term health benefits.",
+   "topic": "Longevity",
+   "src_title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+   "published": "2026-11-29",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "AI and Humans Work Together Better",
+     "story": "Researchers have developed a system to help AI and humans collaborate more effectively. This system determines when AI assistance will help or hinder human performance. It also offers guidance on how to improve teamwork between humans and AI. The goal is to create better outcomes when humans and AI work together.",
+     "why": "This could lead to more accurate decision-making in various fields, such as medicine and finance, by helping humans understand when to trust AI recommendations. It may also improve the design of AI systems that work with humans.",
+     "topic": "AI & Tech",
+     "src_title": "A new model helps AI and humans team up effectively",
+     "source": "MIT News",
+     "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+     "published": "2026-11-30",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI Helps Microrobots Navigate Blood Vessels",
+     "story": "Researchers have been working on training microrobots to navigate through blood vessels, which could be useful for delivering drugs or treating conditions. They used artificial intelligence to help the microrobots learn how to navigate quickly and safely. In tests, the microrobots were able to navigate through simulated blood vessels in under 10 minutes. This was made possible by a new framework that reduces training time and improves safety.",
+     "why": "This development could lead to more effective and targeted medical treatments, as microrobots could potentially be used to deliver drugs directly to where they're needed. It's still early research, but it could have promising implications for the future of medicine.",
+     "topic": "AI & Tech",
+     "src_title": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
+     "published": "2026-12-04",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Nourish",
+    "meaning": "Like healthy blood vessels, your body can thrive with support, what will nourish you today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-05",
+    "events": [
+     {
+      "year": 1972,
+      "text": "Gough Whitlam took office as the 21st Prime Minister of Australia and formed a duumvirate with his deputy Lance Barnard, ending 23 years of Liberal–Country Party government.",
+      "link": "https://en.wikipedia.org/wiki/Gough_Whitlam"
+     },
+     {
+      "year": 1958,
+      "text": "Britain's first motorway, the Preston Bypass, opened to the public.",
+      "link": "https://en.wikipedia.org/wiki/Controlled-access_highway"
+     },
+     {
+      "year": 1936,
+      "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
+      "link": "https://en.wikipedia.org/wiki/1936_Constitution_of_the_Soviet_Union"
+     },
+     {
+      "year": 1936,
+      "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
+      "link": "https://en.wikipedia.org/wiki/1936_Constitution_of_the_Soviet_Union"
+     },
+     {
+      "year": 1918,
+      "text": "National Guards and Sokol volunteers protested in Zagreb, leading to an armed clash with regiments of the Home Guard and former Common Army.",
+      "link": "https://en.wikipedia.org/wiki/Sokol_movement"
+     },
+     {
+      "year": 1914,
+      "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
+      "link": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+     },
+     {
+      "year": 1914,
+      "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
+      "link": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+     },
+     {
+      "year": 1484,
+      "text": "Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany.",
+      "link": "https://en.wikipedia.org/wiki/Pope_Innocent_VIII"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-04",
+  "date": "12-05",
   "events": [
    {
-    "year": 2006,
-    "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
-    "link": "https://en.wikipedia.org/wiki/Jena_Six"
+    "year": 1972,
+    "text": "Gough Whitlam took office as the 21st Prime Minister of Australia and formed a duumvirate with his deputy Lance Barnard, ending 23 years of Liberal–Country Party government.",
+    "link": "https://en.wikipedia.org/wiki/Gough_Whitlam"
    },
    {
-    "year": 1986,
-    "text": "The MV Amazon Venture oil tanker starts leaking while at the port of Savannah, resulting in an oil spill of approximately 500,000 US gallons (1,900,000 L).",
-    "link": "https://en.wikipedia.org/wiki/Port_of_Savannah"
+    "year": 1958,
+    "text": "Britain's first motorway, the Preston Bypass, opened to the public.",
+    "link": "https://en.wikipedia.org/wiki/Controlled-access_highway"
    },
    {
-    "year": 1980,
-    "text": "The English rock group Led Zeppelin officially disbanded.",
-    "link": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+    "year": 1936,
+    "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
+    "link": "https://en.wikipedia.org/wiki/1936_Constitution_of_the_Soviet_Union"
    },
    {
-    "year": 1928,
-    "text": "Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
-    "link": "https://en.wikipedia.org/wiki/Cosmo_Gordon_Lang"
+    "year": 1936,
+    "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
+    "link": "https://en.wikipedia.org/wiki/1936_Constitution_of_the_Soviet_Union"
    },
    {
-    "year": 1909,
-    "text": "The Montreal Canadiens, the oldest professional ice hockey club in the world, were founded as a charter member of the National Hockey Association.",
-    "link": "https://en.wikipedia.org/wiki/Montreal_Canadiens"
+    "year": 1918,
+    "text": "National Guards and Sokol volunteers protested in Zagreb, leading to an armed clash with regiments of the Home Guard and former Common Army.",
+    "link": "https://en.wikipedia.org/wiki/Sokol_movement"
    },
    {
-    "year": 1909,
-    "text": "The first Grey Cup, the championship game of the Canadian Football League, was held in Toronto.",
-    "link": "https://en.wikipedia.org/wiki/1st_Grey_Cup"
+    "year": 1914,
+    "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
+    "link": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
    },
    {
-    "year": 1905,
-    "text": "The Great Seimas of Vilnius met to discuss national concerns within Lithuania: they decided to demand wide political autonomy within the Russian Empire.",
-    "link": "https://en.wikipedia.org/wiki/Great_Seimas_of_Vilnius"
+    "year": 1914,
+    "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
+    "link": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
    },
    {
-    "year": 1872,
-    "text": "The American brigantine Mary Celeste (depicted) was found apparently abandoned under circumstances that remain unknown.",
-    "link": "https://en.wikipedia.org/wiki/Brigantine"
-   },
-   {
-    "year": 1829,
-    "text": "Sati, the Hindu funeral custom of a widow's self-immolation on her husband's pyre, was prohibited by Lord William Bentinck in parts of British India after years of campaigning by Ram Mohan Roy.",
-    "link": "https://en.wikipedia.org/wiki/Sati_(practice)"
-   },
-   {
-    "year": 1674,
-    "text": "Jesuit missionary Jacques Marquette founded a mission on the shores of Lake Michigan to minister to the Illiniwek; the mission later grew into Chicago, Illinois.",
-    "link": "https://en.wikipedia.org/wiki/Jesuits"
-   },
-   {
-    "year": 1639,
-    "text": "Jeremiah Horrocks and William Crabtree made the first successful observation of a transit of Venus (example pictured) from Earth.",
-    "link": "https://en.wikipedia.org/wiki/Jeremiah_Horrocks"
+    "year": 1484,
+    "text": "Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany.",
+    "link": "https://en.wikipedia.org/wiki/Pope_Innocent_VIII"
    }
   ]
  },
- "prepared_for": "2026-12-04",
- "candidates_today": 183,
+ "prepared_for": "2026-12-05",
+ "candidates_today": 216,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 4,
+  "https://reasonstobecheerful.world/feed/": 5,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 0,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 4,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 0,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
-  "https://www.goodgoodgood.co/articles/rss.xml": 4,
-  "https://www.sciencedaily.com/rss/top/science.xml": 26,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
+  "https://www.goodgoodgood.co/articles/rss.xml": 6,
+  "https://www.sciencedaily.com/rss/top/science.xml": 22,
   "https://www.sciencedaily.com/rss/top/health.xml": 39,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 18,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 14,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 8,
+  "https://news.mit.edu/rss/research": 10,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 1,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 12,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 0,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 17,
+  "https://www.pewresearch.org/feed/": 19,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
   "https://www.sciencedaily.com/rss/mind_brain.xml": 12,
-  "https://www.sciencedaily.com/rss/space_time.xml": 8,
+  "https://www.sciencedaily.com/rss/space_time.xml": 6,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
