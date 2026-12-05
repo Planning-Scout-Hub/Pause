@@ -100,6 +100,16 @@
       "hook": "4 questions most people get wrong",
       "cta": "comment your score out of 4 + save",
       "status": "prepared, NOT posted (no browser tools in this run)"
+    },
+    {
+      "date": "2026-12-05",
+      "format": "carousel (good news)",
+      "topic": "Good news 27 Nov-4 Dec: brain-cell computer, 13-billion-year-old primitive galaxy (JWST), supplement trial improving blood vessel function, dual-atom catalyst chemistry rule for fuel cells",
+      "files": "ig/goodnews-2026-12-05-*.jpg",
+      "caption": "ig/specs/goodnews-2026-12-05.caption.txt",
+      "hook": "4 hopeful things science found this week",
+      "cta": "comment the number 1-4 + save",
+      "status": "prepared, NOT posted (no browser tools in this run)"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{"name": "goodnews-2026-12-05", "slides": [
+ {"type":"cover","tag":"THIS WEEK'S GOOD NEWS","title":"4 hopeful things science found this week","size":104,"body":"From a computer made of brain cells to a galaxy from the dawn of time.","emoji":"🌱"},
+ {"type":"item","num":"1","title":"A computer of living brain cells","body":"Scientists combined tens of thousands of brain cells with a 3D mesh of tiny metal wires. The system learned to tell different patterns of electrical signals apart.","emoji":"🧠","source":"ScienceDaily, 30 Nov 2026"},
+ {"type":"item","num":"2","title":"A galaxy from the dawn of time","body":"Using the James Webb Space Telescope, astronomers found a galaxy from 13 billion years ago with very little oxygen. It may still hold the chemistry of the universe's first stars.","emoji":"🌌","source":"ScienceDaily, 27 Nov 2026"},
+ {"type":"item","num":"3","title":"Kinder to your arteries","body":"In a placebo-controlled trial, a nutritional supplement improved blood vessel function. After six months: less stiff arteries and lower blood pressure. More studies are needed.","emoji":"❤️","source":"ScienceDaily, 29 Nov 2026"},
+ {"type":"item","num":"4","title":"A hidden rule of chemistry","body":"Scientists found why pairs of atoms can work better than single atoms in certain reactions. They hope it will make fuel cells cheaper and better.","emoji":"⚗️","source":"ScienceDaily, 4 Dec 2026"},
+ {"type":"cta","tag":"YOUR TURN","title":"Which one made your day?","body":"Comment the number 1–4. And save this for a gloomy morning.","box":"One mystery, one piece of good news and a quiet page to write. Every day, free. pauskit.com · link in bio"}
+]}
