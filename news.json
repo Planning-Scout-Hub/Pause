@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:31+00:00",
+ "updated": "2026-12-05T13:22+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1376,69 +1376,195 @@
      }
     ]
    }
+  },
+  "2026-12-06": {
+   "headline": "New Chemistry Rule Found",
+   "story": "Scientists have discovered a hidden rule of chemistry that explains why pairs of atoms work better than individual atoms in certain reactions. This finding could lead to more efficient fuel cells. Researchers studied many dual-atom catalysts and found they don't follow the usual rules. They hope this will help make fuel cells cheaper and better.",
+   "why": "This could mean cleaner energy becomes more affordable and accessible. It might also help reduce our reliance on expensive precious metals in fuel cells.",
+   "topic": "Climate",
+   "src_title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+   "published": "2026-12-04",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "PVC Plastic Converted into Engine Lubricants",
+     "story": "Chemical engineers have found a way to turn polyvinyl chloride, a hard-to-recycle plastic, into a key component in engine oil. This process involves heating the plastic in a solvent with other chemicals to create a thick oil that can be processed into lubricant. The plastic used is the kind found in household items like plumbing and credit cards. This breakthrough could help reduce plastic waste and produce a valuable material in a more environmentally friendly way.",
+     "why": "This research could help address two environmental challenges: reducing long-lived plastic waste and producing industrial materials with less environmental impact. It could also provide a more sustainable way to meet the growing demand for lubricants like engine oil.",
+     "topic": "AI & Tech",
+     "src_title": "Hard to Recycle PVC Plastic Turned into Valuable Engine Lubricants",
+     "source": "Good News Network",
+     "link": "https://www.goodnewsnetwork.org/hard-to-recycle-pvc-plastic-turned-into-valuable-engine-lubricants/",
+     "published": "2026-12-03",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI Model Detects Emerging Risks Online",
+     "story": "A research team has developed an AI technology that can detect when an online account's behavior changes, even if it was previously used for legitimate transactions. This technology addresses a limitation of existing AI models that rely too heavily on past behavior. It can recognize new warning signs that may indicate fraud or other risks. The team tested this technology and found it improved performance in detecting these changes.",
+     "why": "This could help authorities and online platforms respond more quickly to fraud and the spread of misinformation, making the internet a safer place. It's a step towards better online security and protection against emerging risks.",
+     "topic": "AI & Tech",
+     "src_title": "Legitimate yesterday, fraudulent today: New AI model detects emerging risks",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-legitimate-yesterday-fraudulent-today-ai.html",
+     "published": "2026-12-03",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Harmony",
+    "meaning": "Like atoms working together, collaboration can lead to better outcomes, what can you harmonize today?",
+    "theme": "Nature",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-06",
+    "events": [
+     {
+      "year": 2017,
+      "text": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
+      "link": "https://en.wikipedia.org/wiki/Donald_Trump"
+     },
+     {
+      "year": 1999,
+      "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
+      "link": "https://en.wikipedia.org/wiki/Recording_Industry_Association_of_America"
+     },
+     {
+      "year": 1992,
+      "text": "The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama.",
+      "link": "https://en.wikipedia.org/wiki/Babri_Masjid"
+     },
+     {
+      "year": 1988,
+      "text": "Self-government was granted to the Australian Capital Territory.",
+      "link": "https://en.wikipedia.org/wiki/History_of_the_Australian_Capital_Territory"
+     },
+     {
+      "year": 1967,
+      "text": "American physician Adrian Kantrowitz and his team performed the world's first pediatric heart transplant at Maimonides Medical Center in New York City.",
+      "link": "https://en.wikipedia.org/wiki/Adrian_Kantrowitz"
+     },
+     {
+      "year": 1956,
+      "text": "At the Melbourne Olympics, 14-year-old swimmer Sandra Morgan became the youngest Australian to win an Olympic gold medal.",
+      "link": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
+     },
+     {
+      "year": 1956,
+      "text": "In what became known as the Blood in the Water match at the Melbourne Olympics, the Hungarian water polo team defeated the Soviet Union 4–0 against the background of the Hungarian Revolution.",
+      "link": "https://en.wikipedia.org/wiki/Blood_in_the_Water_match"
+     },
+     {
+      "year": 1941,
+      "text": "The British Secret Intelligence Service established a facility known as Camp X (pictured) in Ontario, Canada, to train covert agents in clandestine operations.",
+      "link": "https://en.wikipedia.org/wiki/MI6"
+     },
+     {
+      "year": 1933,
+      "text": "In United States v. One Book Called Ulysses Judge John M. Woolsey ruled that James Joyce's novel Ulysses was not obscene, allowing it to be imported into the United States.",
+      "link": "https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses"
+     },
+     {
+      "year": 1912,
+      "text": "The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.",
+      "link": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
+     },
+     {
+      "year": 1904,
+      "text": "President Theodore Roosevelt announced the Roosevelt Corollary to the Monroe Doctrine, justifying the exercise of \"international police power\" by the U.S. in the Western Hemisphere.",
+      "link": "https://en.wikipedia.org/wiki/Theodore_Roosevelt"
+     },
+     {
+      "year": 1803,
+      "text": "Haitian Revolution: Nearly all the final French ships in Haiti were captured by the Royal Navy when they attempted to evade the blockade of Saint-Domingue.",
+      "link": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-05",
+  "date": "12-06",
   "events": [
    {
-    "year": 1972,
-    "text": "Gough Whitlam took office as the 21st Prime Minister of Australia and formed a duumvirate with his deputy Lance Barnard, ending 23 years of Liberal–Country Party government.",
-    "link": "https://en.wikipedia.org/wiki/Gough_Whitlam"
+    "year": 2017,
+    "text": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
+    "link": "https://en.wikipedia.org/wiki/Donald_Trump"
    },
    {
-    "year": 1958,
-    "text": "Britain's first motorway, the Preston Bypass, opened to the public.",
-    "link": "https://en.wikipedia.org/wiki/Controlled-access_highway"
+    "year": 1999,
+    "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
+    "link": "https://en.wikipedia.org/wiki/Recording_Industry_Association_of_America"
    },
    {
-    "year": 1936,
-    "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
-    "link": "https://en.wikipedia.org/wiki/1936_Constitution_of_the_Soviet_Union"
+    "year": 1992,
+    "text": "The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama.",
+    "link": "https://en.wikipedia.org/wiki/Babri_Masjid"
    },
    {
-    "year": 1936,
-    "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
-    "link": "https://en.wikipedia.org/wiki/1936_Constitution_of_the_Soviet_Union"
+    "year": 1988,
+    "text": "Self-government was granted to the Australian Capital Territory.",
+    "link": "https://en.wikipedia.org/wiki/History_of_the_Australian_Capital_Territory"
    },
    {
-    "year": 1918,
-    "text": "National Guards and Sokol volunteers protested in Zagreb, leading to an armed clash with regiments of the Home Guard and former Common Army.",
-    "link": "https://en.wikipedia.org/wiki/Sokol_movement"
+    "year": 1967,
+    "text": "American physician Adrian Kantrowitz and his team performed the world's first pediatric heart transplant at Maimonides Medical Center in New York City.",
+    "link": "https://en.wikipedia.org/wiki/Adrian_Kantrowitz"
    },
    {
-    "year": 1914,
-    "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
-    "link": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+    "year": 1956,
+    "text": "At the Melbourne Olympics, 14-year-old swimmer Sandra Morgan became the youngest Australian to win an Olympic gold medal.",
+    "link": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
    },
    {
-    "year": 1914,
-    "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
-    "link": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+    "year": 1956,
+    "text": "In what became known as the Blood in the Water match at the Melbourne Olympics, the Hungarian water polo team defeated the Soviet Union 4–0 against the background of the Hungarian Revolution.",
+    "link": "https://en.wikipedia.org/wiki/Blood_in_the_Water_match"
    },
    {
-    "year": 1484,
-    "text": "Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany.",
-    "link": "https://en.wikipedia.org/wiki/Pope_Innocent_VIII"
+    "year": 1941,
+    "text": "The British Secret Intelligence Service established a facility known as Camp X (pictured) in Ontario, Canada, to train covert agents in clandestine operations.",
+    "link": "https://en.wikipedia.org/wiki/MI6"
+   },
+   {
+    "year": 1933,
+    "text": "In United States v. One Book Called Ulysses Judge John M. Woolsey ruled that James Joyce's novel Ulysses was not obscene, allowing it to be imported into the United States.",
+    "link": "https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses"
+   },
+   {
+    "year": 1912,
+    "text": "The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.",
+    "link": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
+   },
+   {
+    "year": 1904,
+    "text": "President Theodore Roosevelt announced the Roosevelt Corollary to the Monroe Doctrine, justifying the exercise of \"international police power\" by the U.S. in the Western Hemisphere.",
+    "link": "https://en.wikipedia.org/wiki/Theodore_Roosevelt"
+   },
+   {
+    "year": 1803,
+    "text": "Haitian Revolution: Nearly all the final French ships in Haiti were captured by the Royal Navy when they attempted to evade the blockade of Saint-Domingue.",
+    "link": "https://en.wikipedia.org/wiki/Haitian_Revolution"
    }
   ]
  },
- "prepared_for": "2026-12-05",
- "candidates_today": 216,
+ "prepared_for": "2026-12-06",
+ "candidates_today": 206,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 5,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 4,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 3,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 0,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
-  "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 22,
-  "https://www.sciencedaily.com/rss/top/health.xml": 39,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 14,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
+  "https://www.goodgoodgood.co/articles/rss.xml": 7,
+  "https://www.sciencedaily.com/rss/top/science.xml": 23,
+  "https://www.sciencedaily.com/rss/top/health.xml": 34,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 15,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 10,
+  "https://news.mit.edu/rss/research": 9,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
@@ -1447,7 +1573,7 @@
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 19,
+  "https://www.pewresearch.org/feed/": 17,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
   "https://www.sciencedaily.com/rss/mind_brain.xml": 12,
   "https://www.sciencedaily.com/rss/space_time.xml": 6,
