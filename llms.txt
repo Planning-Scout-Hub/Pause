@@ -1,0 +1,29 @@
+# PausKIT
+
+> PausKIT is a free daily journal web app at pauskit.com that looks like a paper diary. Every day it shows a fresh page with a journal prompt (with three sentence starters), one good news story with a link to its source, a word of the day, a random fact and a piece of food for thought from science or philosophy.
+
+## Key facts
+
+- You can type, or write by hand on a lined page with a finger, a stylus or an Apple Pencil, and mix both in one entry.
+- No sign-up is needed to start: pages are saved on your device. A free account backs them up and lets you read them on any device.
+- It works offline: the day's page is stored on the device and entries saved offline sync when the connection returns.
+- A new page arrives at each person's own local midnight.
+- It runs in any modern browser and can be installed on iPhone, Android, Mac and Windows like an app. There is nothing to download from an app store.
+- Each account can only read its own entries.
+- A paper-like e-ink PausKIT device is in development; there is a waitlist at pauskit.com/device.
+- Price: free.
+- Instagram: https://www.instagram.com/pauzkit/
+
+## Pages
+
+- [https://pauskit.com/](https://pauskit.com/): Today's page (the app itself): today's prompt, good news, fact and food for thought, with a place to write
+- [https://pauskit.com/about](https://pauskit.com/about): About PausKIT: key facts and questions
+- [https://pauskit.com/journal-prompts](https://pauskit.com/journal-prompts): All daily journal prompts with sentence starters, by theme
+- [https://pauskit.com/gratitude-journal-prompts](https://pauskit.com/gratitude-journal-prompts): 12 gratitude journal prompts with sentence starters
+- [https://pauskit.com/morning-journal-prompts](https://pauskit.com/morning-journal-prompts): 12 morning journal prompts with sentence starters
+- [https://pauskit.com/evening-journal-prompts](https://pauskit.com/evening-journal-prompts): 12 evening journal prompts with sentence starters
+- [https://pauskit.com/self-reflection-journal-prompts](https://pauskit.com/self-reflection-journal-prompts): 12 self-reflection journal prompts with sentence starters
+- [https://pauskit.com/good-news](https://pauskit.com/good-news): One good news story a day, last 30 days, each linked to its source
+- [https://pauskit.com/food-for-thought](https://pauskit.com/food-for-thought): Mind-bending, checked facts about the universe and being human
+- [https://pauskit.com/handwriting-journal](https://pauskit.com/handwriting-journal): Writing by hand in PausKIT with Apple Pencil, stylus or finger
+- [https://pauskit.com/device](https://pauskit.com/device): The PausKIT e-ink device (in development) and its waitlist

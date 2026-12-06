@@ -45,6 +45,7 @@ const PAGES = [
   ["/handwriting-journal", "Write by hand"],
   ["/good-news", "Good news"],
   ["/device", "The device"],
+  ["/about", "About"],
 ];
 
 function shell({ path, title, description, h1, body, jsonld, script = "" }) {
@@ -275,8 +276,76 @@ for (const set of PROMPT_SETS) {
   }));
 }
 
+// ── 7. About page + llms.txt (clear, quotable facts for search engines and AI assistants) ──
+{
+  const facts = [
+    "PausKIT is a free daily journal web app at pauskit.com that looks like a paper diary.",
+    "Every day it shows a fresh page with a journal prompt (with three sentence starters), one good news story with a link to its source, a word of the day, a random fact and a piece of food for thought from science or philosophy.",
+    "You can type, or write by hand on a lined page with a finger, a stylus or an Apple Pencil, and mix both in one entry.",
+    "No sign-up is needed to start: pages are saved on your device. A free account backs them up and lets you read them on any device.",
+    "It works offline: the day's page is stored on the device and entries saved offline sync when the connection returns.",
+    "A new page arrives at each person's own local midnight.",
+    "It runs in any modern browser and can be installed on iPhone, Android, Mac and Windows like an app. There is nothing to download from an app store.",
+    "Each account can only read its own entries.",
+    "A paper-like e-ink PausKIT device is in development; there is a waitlist at pauskit.com/device.",
+  ];
+  const faq = [
+    ["What is PausKIT?", facts[0] + " " + facts[1]],
+    ["Is there a free journaling app with daily prompts?", "Yes. PausKIT is free and gives you a new journal prompt with sentence starters every day, alongside good news, a random fact and food for thought. It runs in the browser at pauskit.com."],
+    ["Can I keep a handwritten journal on an iPad or tablet for free?", "Yes. In PausKIT, tap \"By hand\" to write on a lined page with an Apple Pencil, any stylus or your finger. It's free and runs in the browser."],
+    ["Is there a journal app that works offline?", "PausKIT works offline: today's page is stored on your device, and entries you save without a connection sync when you're back online."],
+    ["Where can I read one good news story a day?", "PausKIT shows one good news story every day on its diary page, and keeps the last 30 days at pauskit.com/good-news, each linked to its original source."],
+    ["Do I need an account?", "No. You can write and save straight away; pages are kept on your device. A free account is optional and backs them up."],
+    ["Who is PausKIT for?", "People who want a short daily writing habit without pressure: a calm page, something good to read and one question to answer, in a few minutes a day."],
+  ];
+  const body = `<p class="lead">${esc(facts[0])} ${esc(facts[1])}</p>
+<h2>Key facts</h2>
+<ul>${facts.slice(2).map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
+<h2>Questions</h2>
+${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("\n")}
+<h2>Explore</h2>
+<ul>${PAGES.filter(([p]) => p !== "/about").map(([p, n]) => `<li><a href="${p}">${n}</a></li>`).join("")}${PROMPT_SETS.map((t) => `<li><a href="${t.path}">${esc(t.h1)}</a></li>`).join("")}</ul>
+<h2>Contact</h2>
+<p>Use "Contact us" at the bottom of <a href="/">today's page</a>, or find PausKIT on Instagram at <a href="https://www.instagram.com/pauzkit/" rel="me noopener">@pauzkit</a>.</p>`;
+  writeFileSync("about.html", shell({
+    path: "/about",
+    title: "About PausKIT: A Free Daily Journal With Prompts, Good News and Handwriting",
+    description: "PausKIT is a free daily journal web app: a fresh page every day with a journal prompt, good news, a random fact and food for thought. Type or write by hand, works offline, no sign-up needed.",
+    h1: "About PausKIT",
+    body,
+    jsonld: [
+      { "@type": "AboutPage", name: "About PausKIT", about: { "@id": SITE + "/#org" } },
+      { "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+    ],
+  }));
+  const pageLines = [
+    ["/", "Today's page (the app itself): today's prompt, good news, fact and food for thought, with a place to write"],
+    ["/about", "About PausKIT: key facts and questions"],
+    ["/journal-prompts", "All daily journal prompts with sentence starters, by theme"],
+    ...PROMPT_SETS.map((t) => [t.path, `${t.prompts.length} ${t.keyword} with sentence starters`]),
+    ["/good-news", "One good news story a day, last 30 days, each linked to its source"],
+    ["/food-for-thought", "Mind-bending, checked facts about the universe and being human"],
+    ["/handwriting-journal", "Writing by hand in PausKIT with Apple Pencil, stylus or finger"],
+    ["/device", "The PausKIT e-ink device (in development) and its waitlist"],
+  ];
+  writeFileSync("llms.txt", `# PausKIT
+
+> ${facts[0]} ${facts[1]}
+
+## Key facts
+
+${facts.slice(2).map((f) => "- " + f).join("\n")}
+- Price: free.
+- Instagram: https://www.instagram.com/pauzkit/
+
+## Pages
+
+${pageLines.map(([p, d]) => `- [${SITE}${p}](${SITE}${p}): ${d}`).join("\n")}
+`);
+}
+
 // ── Sitemap ─────────────────────────────────────────────────
-const urls = [["/", "daily", "1.0"], ["/good-news", "daily", "0.8"], ["/handwriting-journal", "monthly", "0.8"], ["/journal-prompts", "weekly", "0.8"], ["/food-for-thought", "weekly", "0.7"], ["/device", "weekly", "0.6"], ...PROMPT_SETS.map((t) => [t.path, "monthly", "0.7"])];
+const urls = [["/", "daily", "1.0"], ["/good-news", "daily", "0.8"], ["/handwriting-journal", "monthly", "0.8"], ["/journal-prompts", "weekly", "0.8"], ["/food-for-thought", "weekly", "0.7"], ["/device", "weekly", "0.6"], ["/about", "monthly", "0.6"], ...PROMPT_SETS.map((t) => [t.path, "monthly", "0.7"])];
 writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([p, f, pr]) => `  <url>
