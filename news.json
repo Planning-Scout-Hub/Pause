@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:22+00:00",
+ "updated": "2026-12-06T13:31+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1482,100 +1482,146 @@
      }
     ]
    }
+  },
+  "2026-12-07": {
+   "headline": "Boosting Quantum Signals Over Long Distance",
+   "story": "Researchers have found a new way to boost quantum communication signals. They placed a quantum amplifier at the midpoint of a communication channel, which improved the chances of successful signal transmission. This approach helped to overcome the issue of signal loss over long distances. The quality of the signal remained the same, but the success rate increased.",
+   "why": "This could mean more reliable and secure communication over long distances in the future. It's a step towards making quantum networks a reality, which could underpin ultrasecure communications and other technologies.",
+   "topic": "AI & Tech",
+   "src_title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+   "published": "2026-12-04",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "NASA Leader Retires After 19 Years",
+     "story": "A NASA leader, Dr. Lori Glaze, is retiring after more than 19 years with the agency. She led NASA's human spaceflight efforts during a significant period, including returning Americans to the lunar environment. Her work helped advance our ability to live and work in deep space. She oversaw several key programs and missions during her time at NASA.",
+     "why": "This could mean a change in leadership for NASA's human spaceflight programs, which are important for future missions to the lunar surface and Mars. Her work has helped prepare the agency for these upcoming missions, which could eventually expand humanity's presence in space.",
+     "topic": "Space",
+     "src_title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+     "source": "NASA",
+     "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+     "published": "2026-12-03",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Vaccinating Kids at 9 Helps Prevent Cancer",
+     "story": "Researchers found that starting HPV vaccination at age 9 can help more kids complete the vaccine series earlier. In a study, kids who started vaccination at 9-10 years old were more likely to finish the series before 13. This could be because it doesn't compete with other vaccines given at older ages. The vaccine series was completed a median of 1.1 years earlier in this group.",
+     "why": "This could mean that more kids are protected against HPV-related cancers, including cervical and other cancers. Getting vaccinated before exposure to the virus is key to preventing these cancers.",
+     "topic": "Health",
+     "src_title": "Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series",
+     "source": "Medical Xpress",
+     "link": "https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html",
+     "published": "2026-12-05",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Connect",
+    "meaning": "Like stronger signals, small steps connect us. What links will you make today?",
+    "theme": "Change",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-07",
+    "events": [
+     {
+      "year": 2015,
+      "text": "The JAXA space probe Akatsuki entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.",
+      "link": "https://en.wikipedia.org/wiki/JAXA"
+     },
+     {
+      "year": 1995,
+      "text": "The Galileo spacecraft arrived at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
+      "link": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+     },
+     {
+      "year": 1972,
+      "text": "Construction workers found the remains of Martin Bormann near Lehrter Station in Berlin, ending a decades-long search after his conviction in absentia at the Nuremberg trials.",
+      "link": "https://en.wikipedia.org/wiki/Martin_Bormann"
+     },
+     {
+      "year": 1943,
+      "text": "Article 5 of the Constitution of Lebanon was adopted, establishing the design of the Flag of Lebanon.",
+      "link": "https://en.wikipedia.org/wiki/Constitution_of_Lebanon"
+     },
+     {
+      "year": 1936,
+      "text": "Australian cricketer Jack Fingleton became the first player to score centuries in four consecutive Test innings.",
+      "link": "https://en.wikipedia.org/wiki/Cricket"
+     },
+     {
+      "year": 574,
+      "text": "Suffering from mental illness, Eastern Roman emperor Justin II had his general Tiberius proclaimed Caesar, adopting him as his own son.",
+      "link": "https://en.wikipedia.org/wiki/Justin_II"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-06",
+  "date": "12-07",
   "events": [
    {
-    "year": 2017,
-    "text": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
-    "link": "https://en.wikipedia.org/wiki/Donald_Trump"
+    "year": 2015,
+    "text": "The JAXA space probe Akatsuki entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.",
+    "link": "https://en.wikipedia.org/wiki/JAXA"
    },
    {
-    "year": 1999,
-    "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
-    "link": "https://en.wikipedia.org/wiki/Recording_Industry_Association_of_America"
+    "year": 1995,
+    "text": "The Galileo spacecraft arrived at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
+    "link": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
    },
    {
-    "year": 1992,
-    "text": "The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama.",
-    "link": "https://en.wikipedia.org/wiki/Babri_Masjid"
+    "year": 1972,
+    "text": "Construction workers found the remains of Martin Bormann near Lehrter Station in Berlin, ending a decades-long search after his conviction in absentia at the Nuremberg trials.",
+    "link": "https://en.wikipedia.org/wiki/Martin_Bormann"
    },
    {
-    "year": 1988,
-    "text": "Self-government was granted to the Australian Capital Territory.",
-    "link": "https://en.wikipedia.org/wiki/History_of_the_Australian_Capital_Territory"
+    "year": 1943,
+    "text": "Article 5 of the Constitution of Lebanon was adopted, establishing the design of the Flag of Lebanon.",
+    "link": "https://en.wikipedia.org/wiki/Constitution_of_Lebanon"
    },
    {
-    "year": 1967,
-    "text": "American physician Adrian Kantrowitz and his team performed the world's first pediatric heart transplant at Maimonides Medical Center in New York City.",
-    "link": "https://en.wikipedia.org/wiki/Adrian_Kantrowitz"
+    "year": 1936,
+    "text": "Australian cricketer Jack Fingleton became the first player to score centuries in four consecutive Test innings.",
+    "link": "https://en.wikipedia.org/wiki/Cricket"
    },
    {
-    "year": 1956,
-    "text": "At the Melbourne Olympics, 14-year-old swimmer Sandra Morgan became the youngest Australian to win an Olympic gold medal.",
-    "link": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
-   },
-   {
-    "year": 1956,
-    "text": "In what became known as the Blood in the Water match at the Melbourne Olympics, the Hungarian water polo team defeated the Soviet Union 4–0 against the background of the Hungarian Revolution.",
-    "link": "https://en.wikipedia.org/wiki/Blood_in_the_Water_match"
-   },
-   {
-    "year": 1941,
-    "text": "The British Secret Intelligence Service established a facility known as Camp X (pictured) in Ontario, Canada, to train covert agents in clandestine operations.",
-    "link": "https://en.wikipedia.org/wiki/MI6"
-   },
-   {
-    "year": 1933,
-    "text": "In United States v. One Book Called Ulysses Judge John M. Woolsey ruled that James Joyce's novel Ulysses was not obscene, allowing it to be imported into the United States.",
-    "link": "https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses"
-   },
-   {
-    "year": 1912,
-    "text": "The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.",
-    "link": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
-   },
-   {
-    "year": 1904,
-    "text": "President Theodore Roosevelt announced the Roosevelt Corollary to the Monroe Doctrine, justifying the exercise of \"international police power\" by the U.S. in the Western Hemisphere.",
-    "link": "https://en.wikipedia.org/wiki/Theodore_Roosevelt"
-   },
-   {
-    "year": 1803,
-    "text": "Haitian Revolution: Nearly all the final French ships in Haiti were captured by the Royal Navy when they attempted to evade the blockade of Saint-Domingue.",
-    "link": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+    "year": 574,
+    "text": "Suffering from mental illness, Eastern Roman emperor Justin II had his general Tiberius proclaimed Caesar, adopting him as his own son.",
+    "link": "https://en.wikipedia.org/wiki/Justin_II"
    }
   ]
  },
- "prepared_for": "2026-12-06",
- "candidates_today": 206,
+ "prepared_for": "2026-12-07",
+ "candidates_today": 191,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 5,
+  "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 3,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 0,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
-  "https://www.goodgoodgood.co/articles/rss.xml": 7,
-  "https://www.sciencedaily.com/rss/top/science.xml": 23,
-  "https://www.sciencedaily.com/rss/top/health.xml": 34,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 5,
+  "https://www.goodgoodgood.co/articles/rss.xml": 6,
+  "https://www.sciencedaily.com/rss/top/science.xml": 27,
+  "https://www.sciencedaily.com/rss/top/health.xml": 33,
   "https://www.sciencedaily.com/rss/top/technology.xml": 15,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 9,
+  "https://news.mit.edu/rss/research": 7,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 8,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 12,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 0,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 7,
+  "https://www.carbonbrief.org/feed": 5,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 17,
+  "https://www.pewresearch.org/feed/": 13,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 12,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 10,
   "https://www.sciencedaily.com/rss/space_time.xml": 6,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
