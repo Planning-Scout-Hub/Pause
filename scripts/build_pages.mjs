@@ -6,6 +6,7 @@
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { PROMPTS, THOUGHTS } from "../content.js";
+import { PROMPT_SETS } from "./prompt_sets.mjs";
 
 const SITE = "https://pauskit.com";
 const today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Madrid" }); // YYYY-MM-DD in Spain
@@ -109,6 +110,7 @@ ${script}
   }
   body += `\n<h2>How to use these prompts</h2>
 <p>Pick one that fits your day, set a timer for five or ten minutes, and start with one of the sentence starters. There are no right answers, and you don't need to write much: a few honest lines are enough. If you'd rather write by hand, PausKIT lets you write on a lined page with your finger, a stylus or an Apple Pencil.</p>`;
+  body += `\n<div class="box"><b>More journal prompts by theme:</b> ${PROMPT_SETS.map((t) => `<a href="${t.path}">${esc(t.keyword.replace(/ journal prompts$/, ""))}</a>`).join(" · ")}</div>`;
   writeFileSync("journal-prompts.html", shell({
     path: "/journal-prompts",
     title: `${n} Journal Prompts with Sentence Starters (Free) · PausKIT`,
@@ -253,8 +255,28 @@ document.getElementById("wl").addEventListener("submit", async function (e) {
   }));
 }
 
+// ── 6. Themed prompt pages (gratitude, morning, evening, self-reflection) ──
+const themedLinks = `<div class="box"><b>More journal prompts by theme:</b> ${PROMPT_SETS.map((t) => `<a href="${t.path}">${esc(t.keyword.replace(/ journal prompts$/, ""))}</a>`).join(" · ")}</div>`;
+for (const set of PROMPT_SETS) {
+  let body = `<p class="lead">${esc(set.lead)}</p>\n<p class="muted"><b>Tip:</b> ${esc(set.tip)}</p>`;
+  const items = [];
+  set.prompts.forEach((p, i) => {
+    items.push({ "@type": "ListItem", position: i + 1, name: p.text });
+    body += `\n<div class="card"><h3>${i + 1}. ${esc(p.text)}</h3><p class="why">Why it helps: ${esc(p.why)}</p><ul class="starters">${p.starters.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  });
+  body += `\n<h2>Keep going</h2>\n<p>Want a new prompt every day without searching? PausKIT puts one on a fresh diary page each morning, with sentence starters, and you can type or write by hand. There are also <a href="/journal-prompts">more journal prompts here</a>.</p>\n` + themedLinks.replace(`<a href="${set.path}">`, `<a href="${set.path}" aria-current="page">`);
+  writeFileSync(set.file, shell({
+    path: set.path,
+    title: `${set.title} · PausKIT`,
+    description: `${set.prompts.length} ${set.keyword}, each with a short note on why it helps and three sentence starters. Free, from the PausKIT daily journal.`,
+    h1: set.h1,
+    body,
+    jsonld: [{ "@type": "ItemList", name: set.h1, numberOfItems: items.length, itemListElement: items }],
+  }));
+}
+
 // ── Sitemap ─────────────────────────────────────────────────
-const urls = [["/", "daily", "1.0"], ["/good-news", "daily", "0.8"], ["/handwriting-journal", "monthly", "0.8"], ["/journal-prompts", "weekly", "0.8"], ["/food-for-thought", "weekly", "0.7"], ["/device", "weekly", "0.6"]];
+const urls = [["/", "daily", "1.0"], ["/good-news", "daily", "0.8"], ["/handwriting-journal", "monthly", "0.8"], ["/journal-prompts", "weekly", "0.8"], ["/food-for-thought", "weekly", "0.7"], ["/device", "weekly", "0.6"], ...PROMPT_SETS.map((t) => [t.path, "monthly", "0.7"])];
 writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([p, f, pr]) => `  <url>
