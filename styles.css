@@ -506,3 +506,10 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .foot .about { max-width: 640px; margin: 4px auto 14px; padding-top: 12px; border-top: 1px dashed var(--line, rgba(0,0,0,.12)); }
 .foot .about h2 { font-size: 18px; margin: 0 0 4px; color: var(--ink, inherit); }
 .foot .about p { margin: 0 auto; line-height: 1.5; }
+
+/* First-visit welcome card */
+.welcome { position: relative; margin: 10px 0 14px; padding: 14px 44px 14px 16px; border-radius: 14px; background: #F6EEDC; border: 1px solid #E8D9B8; }
+.welcome p { margin: 0 0 10px; }
+.welcome .welcome-title { font-family: "Kalam", cursive; font-weight: 700; font-size: 1.35rem; color: #8B3A17; margin-bottom: 4px; }
+.welcome .x { position: absolute; top: 6px; right: 8px; }
+.welcome .save { margin-top: 2px; }

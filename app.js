@@ -629,7 +629,9 @@ async function saveAsGuest(entry) {
     $("#draftNote").textContent = "Saved in your journal on this device.";
     toast(n === 1 ? "Saved ✎ Your first page is in your journal on this device." : "Saved in your journal ✎");
     track("entry_saved", entry.ink ? "guest-ink" : "guest");
-    if (n === 2 || (n >= 5 && n % 5 === 0)) setTimeout(() => { if (!user) openAuth("signup", "keep"); }, 1400);
+    if (n === 1) maybeOfferReminder();
+    else if (n === 2 || (n >= 5 && n % 5 === 0)) setTimeout(() => { if (!user) openAuth("signup", "keep"); }, 1400);
+    hideWelcome();
   } catch {
     // Storage blocked (e.g. private browsing): fall back to the account flow so nothing is lost
     const pending = { ...entry }; delete pending.ink; pending.hasInk = !!entry.ink;
@@ -648,6 +650,21 @@ async function save() {
   saveEntryFor(viewISO, ta.value, day.prompt.text, ink);
 }
 $("#saveBtn").onclick = save;
+
+// ── First-visit welcome: one clear next step for someone who has never written here ──
+function hideWelcome() { $("#welcome").hidden = true; try { localStorage.setItem("pk_welcome_done", "1"); } catch { /* ignore */ } }
+(() => {
+  let done = true;
+  try { done = !!localStorage.getItem("pk_welcome_done"); } catch { /* ignore */ }
+  if (done) return;
+  setTimeout(() => { if (!user) { $("#welcome").hidden = false; track("welcome_shown"); } }, 600);
+})();
+$("#welcomeX").onclick = () => { hideWelcome(); track("welcome_closed"); };
+$("#welcomeGo").onclick = () => {
+  hideWelcome(); track("welcome_write");
+  $(".page.right").scrollIntoView({ behavior: "smooth", block: "start" });
+  setTimeout(() => { if (writeMode === "type") ta.focus({ preventScroll: true }); }, 500);
+};
 
 // ── Outbox: entries saved without a connection ───────────────
 let flushing = false, inkColumnMissing = false;
