@@ -16,7 +16,8 @@ Signed-in users also get **My chart** (Sun, Moon, Rising, every planet and house
 - `index.html` has the search title/description, canonical link, link-preview tags and structured data (WebApplication + FAQ) that Google can show as rich results. Update the `featureList` and FAQ when a big feature ships.
 - The footer's short "What is PausKIT?" paragraph gives search engines real text to read (the rest of the page is built by JavaScript).
 - `robots.txt` and `sitemap.xml` sit at the site root. After a big update, submit `https://pauskit.com/sitemap.xml` in Google Search Console.
-- Extra search pages (`journal-prompts.html`, `food-for-thought.html`, `handwriting-journal.html`) and `sitemap.xml` are generated from `content.js` by `node scripts/build_pages.mjs`. Re-run it after adding prompts or thoughts.
+- Extra search pages (`journal-prompts.html`, `food-for-thought.html`, `handwriting-journal.html`, `good-news.html`, `device.html`) and `sitemap.xml` are generated from `content.js` and `news.json` by `node scripts/build_pages.mjs`. The daily job re-runs it, so the good news archive updates itself; re-run it by hand after adding prompts or thoughts.
+- Device waitlist sign-ups land in Supabase → Table Editor → `feedback`, with kind `device-waitlist`.
 - The site is verified in Google Search Console (meta tag in `index.html`; don't remove it). The 32-character `.txt` file at the root is the IndexNow key for Bing; keep it too.
 - Instagram posts are prepared in `ig/` with `scripts/ig_slides.py`; `ig/posts-log.json` lists each one and whether it was posted.
 

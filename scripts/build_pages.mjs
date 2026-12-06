@@ -1,13 +1,14 @@
 // Builds PausKIT's search-friendly content pages from the app's own content.
 // Run from the repo root after changing content.js:   node scripts/build_pages.mjs
-// Writes journal-prompts.html, food-for-thought.html, handwriting-journal.html and sitemap.xml.
+// Writes journal-prompts.html, food-for-thought.html, handwriting-journal.html, good-news.html,
+// device.html and sitemap.xml. The daily GitHub job re-runs it so good-news.html stays current.
 // (GitHub Pages serves them at pauskit.com/journal-prompts etc. without the .html.)
 
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { PROMPTS, THOUGHTS } from "../content.js";
 
 const SITE = "https://pauskit.com";
-const today = new Date().toISOString().slice(0, 10);
+const today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Madrid" }); // YYYY-MM-DD in Spain
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const count = (obj) => Object.values(obj).reduce((n, a) => n + a.length, 0);
@@ -41,9 +42,11 @@ const PAGES = [
   ["/journal-prompts", "Journal prompts"],
   ["/food-for-thought", "Food for thought"],
   ["/handwriting-journal", "Write by hand"],
+  ["/good-news", "Good news"],
+  ["/device", "The device"],
 ];
 
-function shell({ path, title, description, h1, body, jsonld }) {
+function shell({ path, title, description, h1, body, jsonld, script = "" }) {
   const url = SITE + path;
   return `<!DOCTYPE html>
 <html lang="en">
@@ -80,6 +83,7 @@ ${body}
 <div class="box"><b>Try it on today's page.</b> PausKIT is a free daily journal that looks like a paper diary: one good news story, food for thought and a journal prompt every day. Type or write by hand, even offline. No download needed.<br><a class="cta" href="/">Open today's page →</a></div>
 <footer>PausKIT is a space for reflection, not a replacement for professional support. If you're struggling, please reach out to someone you trust or a local helpline.<br>© PausKIT · <a href="/">pauskit.com</a></footer>
 </main>
+${script}
 </body>
 </html>
 `;
@@ -176,8 +180,81 @@ ${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("\n")}`;
   }));
 }
 
+// ── 4. Good news (last 30 days from news.json) ──────────────
+{
+  const news = JSON.parse(readFileSync("news.json", "utf8"));
+  const days = Object.keys(news.days || {}).filter((d) => d <= today).sort().reverse().slice(0, 30);
+  const fmt = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const items = [];
+  let body = `<p class="lead">One good news story a day: real progress in science, health, nature and people helping people. Each one links to the original report.</p>
+<p class="muted">Updated every day. The summaries are written with AI from the linked source, which is always credited.</p>`;
+  days.forEach((d, i) => {
+    const n = news.days[d];
+    if (!n?.headline) return;
+    items.push({ "@type": "ListItem", position: items.length + 1, name: n.headline, url: n.link || SITE + "/good-news" });
+    body += `\n<div class="card">${i === 0 ? `<p class="muted">Today, ${fmt(d)}</p>` : `<p class="muted">${fmt(d)}</p>`}<h3>${esc(n.headline)}</h3><p>${esc(n.story || "")}</p>` +
+      (n.why ? `<p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>` : "") +
+      (n.link ? `<p class="muted">Source: <a href="${esc(n.link)}" rel="noopener">${esc(n.source || "original report")}</a></p>` : "") + `</div>`;
+  });
+  writeFileSync("good-news.html", shell({
+    path: "/good-news",
+    title: "Good News Today: One Positive Story a Day · PausKIT",
+    description: "A daily good news story from science, health, nature and kindness, with a link to the original report. Updated every day by PausKIT.",
+    h1: "Good news, one story a day",
+    body,
+    jsonld: [{ "@type": "ItemList", name: "Good news stories", numberOfItems: items.length, itemListElement: items }],
+  }));
+}
+
+// ── 5. The PausKIT device (waitlist) ────────────────────────
+{
+  const body = `<p class="lead">We're developing a PausKIT you can hold: a slim, paper-like e-ink journal with a pen. No notifications, no social media. Just today's page.</p>
+<p class="muted">In development: no price or release date yet. Join the waitlist to hear first and help shape it.</p>
+<h2>What we're designing it to do</h2>
+<ul>
+<li><b>Feel like paper:</b> a matte e-ink screen you write on with a pen, easy on the eyes and readable in sunlight.</li>
+<li><b>A fresh page every day:</b> a journal entry idea, today's good news, a random fact and food for thought.</li>
+<li><b>Work offline for weeks:</b> prompts, facts and food for thought are stored on the device, and three weeks of good news download whenever it finds Wi-Fi.</li>
+<li><b>Travel light:</b> about the size of a paperback, with a battery that lasts for weeks.</li>
+<li><b>Stay in sync:</b> entries can join your PausKIT journal on your phone and computer.</li>
+</ul>
+<h2>Join the waitlist</h2>
+<form id="wl" class="box" style="margin-top:8px">
+<label style="display:block;margin-bottom:8px">Email<br><input id="wlEmail" type="email" required autocomplete="email" style="width:100%;max-width:420px;padding:10px;border:1px solid #d9cdb8;border-radius:10px;font:inherit"></label>
+<label style="display:block;margin-bottom:8px">What would you use it for? (optional)<br><input id="wlNote" type="text" maxlength="300" style="width:100%;max-width:420px;padding:10px;border:1px solid #d9cdb8;border-radius:10px;font:inherit"></label>
+<button class="cta" type="submit" id="wlBtn" style="border:0;cursor:pointer">Join the waitlist</button>
+<p class="muted" id="wlMsg" role="status">We'll only use your email to tell you about the PausKIT device. To be removed, just reply to any email.</p>
+</form>
+<p>Until then, the free PausKIT works on any phone, tablet or computer, including e-ink tablets that run a web browser.</p>`;
+  const script = `<script>
+document.getElementById("wl").addEventListener("submit", async function (e) {
+  e.preventDefault();
+  var email = document.getElementById("wlEmail").value.trim(), note = document.getElementById("wlNote").value.trim();
+  var msg = document.getElementById("wlMsg"), btn = document.getElementById("wlBtn");
+  if (!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(email)) { msg.textContent = "Please check your email address."; return; }
+  btn.disabled = true; msg.textContent = "Adding you…";
+  try {
+    var key = "sb_publishable_YQgSRqfTQg_5TX8f5_AzWQ_0YkZ4uom";
+    var r = await fetch("https://bxfrgxxwbzeuhyqaydit.supabase.co/rest/v1/feedback", { method: "POST",
+      headers: { apikey: key, Authorization: "Bearer " + key, "Content-Type": "application/json", Prefer: "return=minimal" },
+      body: JSON.stringify({ kind: "device-waitlist", email: email, message: "Device waitlist" + (note ? ": " + note : ""), page: "/device" + (location.search || ""), user_agent: navigator.userAgent.slice(0, 300) }) });
+    if (!r.ok) throw new Error(r.status);
+    document.getElementById("wl").innerHTML = "<b>You're on the list 💛</b><p class='muted'>We'll write when there's news about the PausKIT device.</p>";
+  } catch (err) { btn.disabled = false; msg.textContent = "Couldn't add you right now. Please try again in a moment."; }
+});
+</script>`;
+  writeFileSync("device.html", shell({
+    path: "/device",
+    title: "PausKIT Device: A Paper-Like E-Ink Journal That Works Offline · Waitlist",
+    description: "A slim e-ink journal with a pen and a fresh page every day: journal ideas, good news, a random fact and food for thought. Works offline for weeks. Join the waitlist.",
+    h1: "The PausKIT device",
+    body, script,
+    jsonld: [{ "@type": "WebPage", name: "The PausKIT device", description: "A paper-like e-ink journal in development. Join the waitlist." }],
+  }));
+}
+
 // ── Sitemap ─────────────────────────────────────────────────
-const urls = [["/", "daily", "1.0"], ["/handwriting-journal", "monthly", "0.8"], ["/journal-prompts", "weekly", "0.8"], ["/food-for-thought", "weekly", "0.7"]];
+const urls = [["/", "daily", "1.0"], ["/good-news", "daily", "0.8"], ["/handwriting-journal", "monthly", "0.8"], ["/journal-prompts", "weekly", "0.8"], ["/food-for-thought", "weekly", "0.7"], ["/device", "weekly", "0.6"]];
 writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([p, f, pr]) => `  <url>
