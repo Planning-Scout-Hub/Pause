@@ -609,11 +609,33 @@ function saveEntryFor(date, body, prompt, ink = null) {
   const entry = { entry_date: date, theme: date === viewISO ? (day.word?.word || day.theme) : null, prompt, body: (body || "").trim() };
   if (ink) entry.ink = ink;
   if (user) return persist(entry);
-  // Not signed in: the draft stays on this device; the handwriting itself stays in IndexedDB until the account exists
-  const pending = { ...entry, hasInk: !!ink }; delete pending.ink;
-  store.set(K.pending, pending);
-  if (navigator.onLine === false) { toast("You're offline. Your page is kept on this device: create your free account when you're back online to keep it in your journal."); return; }
-  openAuth("signup", "save");
+  return saveAsGuest(entry);
+}
+// Not signed in: the entry is saved in a journal on this device (no sign-up wall). It waits in the
+// outbox under GUEST and moves to the person's account automatically if they sign up or log in later.
+const GUEST = "guest";
+async function guestItems() { try { return (await outbox.all()).filter((x) => x.user_id === GUEST); } catch { return []; } }
+async function saveAsGuest(entry) {
+  if (saving) return;
+  saving = true;
+  $("#saveBtn").disabled = true;
+  try {
+    entry = { ...entry, id: newId() };
+    if (!entry.ink) delete entry.ink;
+    await outbox.put({ id: entry.id, user_id: GUEST, entry, queued_at: new Date().toISOString() });
+    store.del(K.pending);
+    await clearSavedDraft(entry.entry_date);
+    const n = (await guestItems()).length;
+    $("#draftNote").textContent = "Saved in your journal on this device.";
+    toast(n === 1 ? "Saved ✎ Your first page is in your journal on this device." : "Saved in your journal ✎");
+    track("entry_saved", entry.ink ? "guest-ink" : "guest");
+    if (n === 2 || (n >= 5 && n % 5 === 0)) setTimeout(() => { if (!user) openAuth("signup", "keep"); }, 1400);
+  } catch {
+    // Storage blocked (e.g. private browsing): fall back to the account flow so nothing is lost
+    const pending = { ...entry }; delete pending.ink; pending.hasInk = !!entry.ink;
+    store.set(K.pending, pending);
+    openAuth("signup", "save");
+  } finally { saving = false; $("#saveBtn").disabled = viewISO > TODAY; }
 }
 async function save() {
   if (viewISO > TODAY) return;
@@ -687,8 +709,10 @@ function setAuthMode(mode) {
   $("#authErr").hidden = true;
 }
 function openAuth(mode, reason = "") {
-  const titles = { save: "Keep this entry", chart: "Your personal sky", friends: "Add your people", journal: "Start your journal", invite: "Accept the invite" };
+  track("auth_opened", reason || mode);
+  const titles = { keep: "Back up your journal", save: "Keep this entry", chart: "Your personal sky", friends: "Add your people", journal: "Start your journal", invite: "Accept the invite" };
   const msgs = {
+    keep: "Your pages are saved on this device. Create a free account to keep them safe and read them on your phone, tablet and computer. It takes a few seconds.",
     save: "Your words are safe. Create a free account and every entry is kept in your own private journal, organised by date.",
     chart: "Create a free account, then add your birth date, time and place to make your daily page personal.",
     friends: "Create a free account to invite friends to PausKIT, so you can share your daily pause.",
@@ -742,6 +766,11 @@ async function onAuthChanged() {
   $("#authBtn").title = user ? user.email : "";
   if (user) {
     if (!user.offline) { try { profile = await api.getProfile(); } catch { profile = null; } await loadFriends(); }
+    try {
+      const guest = await guestItems();
+      for (const it of guest) await outbox.put({ ...it, user_id: user.id });
+      if (guest.length) { track("guest_claimed", String(guest.length)); toast(`${guest.length === 1 ? "Your page is" : "Your " + guest.length + " pages are"} moving to your journal ✎`); }
+    } catch { /* they stay on the device and can be claimed next time */ }
     const pending = store.get(K.pending);
     if (pending) await persist(pending);
     await mergeCloudDrafts();
@@ -1048,7 +1077,18 @@ async function continueInvite() {
 // ── My journal ───────────────────────────────────────────────
 let entriesCache = [];
 $("#journalBtn").onclick = async () => {
-  if (!user) return openAuth("signup", "journal");
+  $("#signOutBtn").hidden = !user;
+  if (!user) {
+    const g = await guestItems();
+    if (!g.length) return openAuth("signup", "journal");
+    open("#journalModal");
+    $("#search").value = "";
+    entriesCache = g.map((x) => ({ ...x.entry, id: x.id, created_at: x.queued_at, _waiting: true, _guest: true }))
+      .sort((a, b) => b.entry_date.localeCompare(a.entry_date) || String(b.created_at).localeCompare(String(a.created_at)));
+    journalNote = "These pages are saved on this device only. Create a free account to back them up and read them anywhere.";
+    $("#signOutBtn").hidden = true;
+    return renderEntries();
+  }
   open("#journalModal");
   $("#search").value = "";
   $("#entries").innerHTML = `<p class="empty">Opening your journal…</p>`;
@@ -1076,8 +1116,9 @@ function renderEntries() {
   const list = entriesCache.filter((e) => !q || [e.body, e.prompt, e.theme].some((t) => (t || "").toLowerCase().includes(q)));
   const box = $("#entries");
   box.innerHTML = "";
-  $("#journalMeta").textContent = `${entriesCache.length} entr${entriesCache.length === 1 ? "y" : "ies"} · ${user.email}`;
+  $("#journalMeta").textContent = `${entriesCache.length} entr${entriesCache.length === 1 ? "y" : "ies"} · ${user ? user.email : "on this device"}`;
   if (journalNote) box.append(el("p", { className: "fine offline-note", textContent: journalNote }));
+  if (!user) box.append(el("button", { className: "save wide", type: "button", textContent: "Create a free account to back up", onclick: () => { close("#journalModal"); openAuth("signup", "keep"); } }));
   if (!list.length) { box.append(el("p", { className: "empty", textContent: entriesCache.length ? "No entries match that search." : journalNote ? "" : "Your first page is waiting. Today's journal idea is a good place to start." })); return; }
   const inkW = Math.max(240, Math.min(560, (box.clientWidth || 340) - 32));
   let lastMonth = "";
@@ -1087,7 +1128,8 @@ function renderEntries() {
     const card = el("article", { className: "entry" });
     const left = el("div", {}, el("span", { className: "entry-date", textContent: niceDate(e.entry_date) }));
     if (e.theme) left.append(el("span", { className: "entry-theme", textContent: e.theme }));
-    if (e._waiting) left.append(el("span", { className: "entry-waiting", textContent: "⟳ waiting to sync", title: "Saved on this device while offline. It moves to your journal automatically." }));
+    if (e._guest) left.append(el("span", { className: "entry-waiting", textContent: "on this device" }));
+    else if (e._waiting) left.append(el("span", { className: "entry-waiting", textContent: "⟳ waiting to sync", title: "Saved on this device while offline. It moves to your journal automatically." }));
     const del = el("button", { className: "del", type: "button", textContent: "Delete" });
     del.onclick = async (ev) => {
       ev.stopPropagation();
