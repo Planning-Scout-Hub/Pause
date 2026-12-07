@@ -42,5 +42,7 @@ jobs:
         run: |
           git config user.name "pause-bot"
           git config user.email "pause-bot@users.noreply.github.com"
-          git add news.json good-news.html sitemap.xml
-          git diff --staged --quiet || (git commit -m "Daily good news for $(python -c "import json;print(json.load(open('news.json')).get('prepared_for',''))")" && git pull --rebase -q && git push)
+          # Stage everything the fetch and build steps regenerate (the build rewrites every
+          # page's dateModified, so staging only a few files left the rest dirty and broke the pull).
+          git add news.json sitemap.xml llms.txt ./*.html
+          git diff --staged --quiet || (git commit -m "Daily good news for $(python -c "import json;print(json.load(open('news.json')).get('prepared_for',''))")" && git pull --rebase --autostash -q && git push)
