@@ -110,6 +110,16 @@
       "hook": "4 hopeful things science found this week",
       "cta": "comment the number 1-4 + save",
       "status": "prepared, NOT posted (no browser tools in this run)"
+    },
+    {
+      "date": "2026-12-07",
+      "format": "carousel (word of the week)",
+      "topic": "Sonder: John Koenig, The Dictionary of Obscure Sorrows (Simon & Schuster 2021); strangers' inner lives",
+      "files": "ig/word-sonder-2026-12-07-*.jpg",
+      "caption": "ig/specs/word-sonder-2026-12-07.caption.txt",
+      "hook": "Sonder: there's a word for the moment you realise every stranger has a life as vivid as yours",
+      "cta": "answer in 3 words in the comments + save",
+      "status": "prepared, NOT posted (no browser tools in this run)"
     }
   ]
 }
