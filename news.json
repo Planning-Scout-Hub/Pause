@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:31+00:00",
+ "updated": "2026-12-07T15:24+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1558,72 +1558,168 @@
      }
     ]
    }
+  },
+  "2026-12-08": {
+   "headline": "Employment Rates Hold Steady",
+   "story": "People with disabilities are still actively engaging in the workforce, despite a small decline in employment. Their employment rate remains higher than the average since COVID. Many who lost jobs are continuing to look for new employment. The overall labor market is staying relatively stable.",
+   "why": "This could mean that people with disabilities are becoming more integrated into the workforce, which is a positive trend for their economic independence and social inclusion.",
+   "topic": "Demographics",
+   "src_title": "Disability employment holds above post-COVID average",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-disability-employment-covid-average.html",
+   "published": "2026-12-07",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "AI models find online encryption weaknesses",
+     "story": "Some AI models have found weaknesses in the complex math problems used to protect data online. These weaknesses were discovered by unreleased AI models from two companies. The companies reported their findings to US authorities and say they don't pose an immediate threat. They are now working to switch to more secure encryption methods.",
+     "why": "This could mean that our online information, like banking and private messages, may not be as secure as we thought. The companies are taking steps to address the issue and improve digital security.",
+     "topic": "AI & Tech",
+     "src_title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html",
+     "published": "2026-12-06",
+     "written_by": "ai"
+    },
+    {
+     "headline": "New Model Predicts Solar Wind Speeds",
+     "story": "Solar gusts can disrupt important systems like GPS and power grids. A new model can estimate the speed of these gusts four days ahead. This is done using a machine learning-based approach. The model provides a range of possible speeds, which can help with preparation.",
+     "why": "This could help us prepare for disruptions to technology and infrastructure. By knowing when solar gusts are likely to occur, we can take steps to protect our systems.",
+     "topic": "Climate",
+     "src_title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+     "published": "2026-12-04",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Inclusion",
+    "meaning": "Like people with disabilities, we can find our place, what opens up for you today?",
+    "theme": "Kindness",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-08",
+    "events": [
+     {
+      "year": 2013,
+      "text": "Metallica (pictured) played a concert in Antarctica, becoming the first band to perform on all seven continents.",
+      "link": "https://en.wikipedia.org/wiki/Metallica"
+     },
+     {
+      "year": 2010,
+      "text": "The Japanese experimental spacecraft IKAROS flew by Venus at a distance of 80,800 km (50,200 mi), completing its planned mission to demonstrate solar-sail technology.",
+      "link": "https://en.wikipedia.org/wiki/IKAROS"
+     },
+     {
+      "year": 1998,
+      "text": "The Australian Cricket Board's cover-up of Shane Warne and Mark Waugh's involvement with bookmakers was revealed.",
+      "link": "https://en.wikipedia.org/wiki/Cricket_Australia"
+     },
+     {
+      "year": 1991,
+      "text": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
+      "link": "https://en.wikipedia.org/wiki/Belovezha_Accords"
+     },
+     {
+      "year": 1880,
+      "text": "At an assembly of 10,000 Boers, Paul Kruger announced the fulfilment of the decision to restore the government and volksraad of the South African Republic.",
+      "link": "https://en.wikipedia.org/wiki/Boers"
+     },
+     {
+      "year": 1854,
+      "text": "Pope Pius IX promulgated the apostolic constitution Ineffabilis Deus, proclaiming the dogmatic definition of the Immaculate Conception, which holds that the Virgin Mary was conceived free of original sin.",
+      "link": "https://en.wikipedia.org/wiki/Pope_Pius_IX"
+     },
+     {
+      "year": 1660,
+      "text": "Margaret Hughes (pictured) appeared professionally on the English stage; she is thought to have been the first woman to do so.",
+      "link": "https://en.wikipedia.org/wiki/Margaret_Hughes"
+     },
+     {
+      "year": 1504,
+      "text": "Ahmad ibn Abi Jum'ah wrote the Oran fatwa, arguing for the relaxation of Islamic law for forcibly converted Muslims in Spain.",
+      "link": "https://en.wikipedia.org/wiki/Ahmad_ibn_Abi_Jum'ah"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-07",
+  "date": "12-08",
   "events": [
    {
-    "year": 2015,
-    "text": "The JAXA space probe Akatsuki entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.",
-    "link": "https://en.wikipedia.org/wiki/JAXA"
+    "year": 2013,
+    "text": "Metallica (pictured) played a concert in Antarctica, becoming the first band to perform on all seven continents.",
+    "link": "https://en.wikipedia.org/wiki/Metallica"
    },
    {
-    "year": 1995,
-    "text": "The Galileo spacecraft arrived at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
-    "link": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+    "year": 2010,
+    "text": "The Japanese experimental spacecraft IKAROS flew by Venus at a distance of 80,800 km (50,200 mi), completing its planned mission to demonstrate solar-sail technology.",
+    "link": "https://en.wikipedia.org/wiki/IKAROS"
    },
    {
-    "year": 1972,
-    "text": "Construction workers found the remains of Martin Bormann near Lehrter Station in Berlin, ending a decades-long search after his conviction in absentia at the Nuremberg trials.",
-    "link": "https://en.wikipedia.org/wiki/Martin_Bormann"
+    "year": 1998,
+    "text": "The Australian Cricket Board's cover-up of Shane Warne and Mark Waugh's involvement with bookmakers was revealed.",
+    "link": "https://en.wikipedia.org/wiki/Cricket_Australia"
    },
    {
-    "year": 1943,
-    "text": "Article 5 of the Constitution of Lebanon was adopted, establishing the design of the Flag of Lebanon.",
-    "link": "https://en.wikipedia.org/wiki/Constitution_of_Lebanon"
+    "year": 1991,
+    "text": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
+    "link": "https://en.wikipedia.org/wiki/Belovezha_Accords"
    },
    {
-    "year": 1936,
-    "text": "Australian cricketer Jack Fingleton became the first player to score centuries in four consecutive Test innings.",
-    "link": "https://en.wikipedia.org/wiki/Cricket"
+    "year": 1880,
+    "text": "At an assembly of 10,000 Boers, Paul Kruger announced the fulfilment of the decision to restore the government and volksraad of the South African Republic.",
+    "link": "https://en.wikipedia.org/wiki/Boers"
    },
    {
-    "year": 574,
-    "text": "Suffering from mental illness, Eastern Roman emperor Justin II had his general Tiberius proclaimed Caesar, adopting him as his own son.",
-    "link": "https://en.wikipedia.org/wiki/Justin_II"
+    "year": 1854,
+    "text": "Pope Pius IX promulgated the apostolic constitution Ineffabilis Deus, proclaiming the dogmatic definition of the Immaculate Conception, which holds that the Virgin Mary was conceived free of original sin.",
+    "link": "https://en.wikipedia.org/wiki/Pope_Pius_IX"
+   },
+   {
+    "year": 1660,
+    "text": "Margaret Hughes (pictured) appeared professionally on the English stage; she is thought to have been the first woman to do so.",
+    "link": "https://en.wikipedia.org/wiki/Margaret_Hughes"
+   },
+   {
+    "year": 1504,
+    "text": "Ahmad ibn Abi Jum'ah wrote the Oran fatwa, arguing for the relaxation of Islamic law for forcibly converted Muslims in Spain.",
+    "link": "https://en.wikipedia.org/wiki/Ahmad_ibn_Abi_Jum'ah"
    }
   ]
  },
- "prepared_for": "2026-12-07",
- "candidates_today": 191,
+ "prepared_for": "2026-12-08",
+ "candidates_today": 168,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 0,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 5,
-  "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 27,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 1,
+  "https://www.goodgoodgood.co/articles/rss.xml": 4,
+  "https://www.sciencedaily.com/rss/top/science.xml": 29,
   "https://www.sciencedaily.com/rss/top/health.xml": 33,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 15,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 14,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 7,
+  "https://news.mit.edu/rss/research": 6,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 8,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 12,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 10,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 0,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 5,
+  "https://www.carbonbrief.org/feed": 4,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 13,
+  "https://www.pewresearch.org/feed/": 12,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 10,
-  "https://www.sciencedaily.com/rss/space_time.xml": 6,
-  "https://phys.org/rss-feed/space-news/": 30,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 7,
+  "https://www.sciencedaily.com/rss/space_time.xml": 5,
+  "https://phys.org/rss-feed/space-news/": 28,
   "https://www.technologyreview.com/feed/": 10
  },
  "errors": []
