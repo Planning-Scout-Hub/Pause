@@ -5,7 +5,6 @@
 // Needs the GitHub secret VAPID_PRIVATE_KEY. Without it, the script does nothing.
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import webpush from "web-push";
 import { CONFIG } from "../config.js";
 import { PROMPTS_DAILY, DAILY_START, FACTS_DAILY, FACTS_SOURCED, FACTS_SOURCED_START } from "../daily.js";
 import { MYSTERIES, MYSTERIES_START } from "../mysteries.js";
@@ -51,6 +50,7 @@ async function rpc(fn, body) {
 async function main() {
   const priv = process.env.VAPID_PRIVATE_KEY;
   if (!priv) { console.log("VAPID_PRIVATE_KEY is not set, nothing sent."); return; }
+  const { default: webpush } = await import("web-push");
   webpush.setVapidDetails("mailto:hello@pauskit.com", VAPID_PUBLIC, priv);
   const token = createHash("sha256").update("pauskit-push-job:" + priv).digest("hex");
   const due = (await rpc("push_due", { p_token: token })) || [];
