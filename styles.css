@@ -513,3 +513,10 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .welcome .welcome-title { font-family: "Kalam", cursive; font-weight: 700; font-size: 1.35rem; color: #8B3A17; margin-bottom: 4px; }
 .welcome .x { position: absolute; top: 6px; right: 8px; }
 .welcome .save { margin-top: 2px; }
+
+/* Daily notification (reminder window) */
+.push-box { border: 1px solid #eadfcd; border-radius: 12px; background: #fffaf0; padding: 10px 14px; margin: 12px 0; }
+.push-box .muted { margin-top: 0; }
+#remAdd { width: 100%; padding: 10px; border: 1px solid #d9c9ae; border-radius: 10px; background: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.linkish { background: none; border: 0; padding: 4px 0; color: var(--muted); text-decoration: underline; font: inherit; font-size: 13px; cursor: pointer; }
+#reminderModal label { display: flex; gap: 10px; align-items: center; }

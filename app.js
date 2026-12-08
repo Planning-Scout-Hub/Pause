@@ -1,7 +1,7 @@
 import { CONFIG } from "./config.js";
 import { THOUGHTS, PROMPTS, FACTS } from "./content.js";
 import { MYSTERIES, MYSTERIES_START } from "./mysteries.js";
-import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START } from "./daily.js";
+import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START, FACTS_SOURCED, FACTS_SOURCED_START } from "./daily.js";
 import * as Astro from "./astro.js";
 import { InkPad, inkCanvas, hasInk } from "./notebook.js";
 import { kv, outbox } from "./localdb.js";
@@ -249,7 +249,10 @@ function buildDay(iso) {
   // From 19 Nov 2026, prompts and facts are one-per-day lists too (never repeated); earlier days unchanged.
   const di = dayNum(iso) - dayNum(DAILY_START);
   const prompt = di >= 0 && di < PROMPTS_DAILY.length ? PROMPTS_DAILY[di] : pick(PROMPTS[theme]);
-  const fact = di >= 0 && di < FACTS_DAILY.length ? FACTS_DAILY[di] : pick(FACTS, 6);
+  // From 9 Dec 2026, random facts come with a topic and a clickable source (FACTS_SOURCED).
+  const si = dayNum(iso) - dayNum(FACTS_SOURCED_START);
+  const fact = si >= 0 && si < FACTS_SOURCED.length ? FACTS_SOURCED[si]
+    : di >= 0 && di < FACTS_DAILY.length ? FACTS_DAILY[di] : pick(FACTS, 6);
   return { iso, sky, theme, word, personal, thought, prompt, fact };
 }
 
@@ -271,6 +274,11 @@ function renderPage() {
   $("#thoughtAsk").textContent = day.thought.ask;
   $("#factText").textContent = day.fact.text;
   $("#factMore").textContent = day.fact.more;
+  $("#factTopic").textContent = day.fact.topic || "";
+  const fs = $("#factSource");
+  fs.onclick = () => track("fact_source_click");
+  if (day.fact.source?.url) { fs.href = day.fact.source.url; fs.textContent = `Source: ${day.fact.source.name} ↗`; fs.hidden = false; }
+  else { fs.hidden = true; fs.removeAttribute("href"); }
   $("#promptText").textContent = day.prompt.text;
   $("#promptWhy").textContent = day.prompt.why;
   const box = $("#starters");
@@ -824,9 +832,80 @@ function addReminder() {
 }
 function maybeOfferReminder() {
   try { if (localStorage.getItem("pk_reminder") || localStorage.getItem("pk_rem_asked")) return; localStorage.setItem("pk_rem_asked", "1"); } catch { return; }
-  setTimeout(() => open("#reminderModal"), 1200);
+  setTimeout(openReminder, 1200);
 }
 document.getElementById("remAdd")?.addEventListener("click", addReminder);
+
+// ── Daily notification (Web Push) ────────────────────────────
+// One message a day at the chosen hour, a different section each weekday (sent by scripts/send_push.mjs).
+const VAPID_PUBLIC = "BOGmgyz0_036k42knAsBDgKyRaWFrA3Wkr3SEzjMQ3ufrQUCJ1jlQrYaFT1y9oybVdygFtfNU-7cLDpNOJaoty0";
+const IS_IOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const pushSupported = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+const b64ToBytes = (s) => { const p = "=".repeat((4 - (s.length % 4)) % 4); const raw = atob((s + p).replace(/-/g, "+").replace(/_/g, "/")); return Uint8Array.from(raw, (c) => c.charCodeAt(0)); };
+function pushRpc(fn, body) {
+  return fetch(`${CONFIG.SUPABASE_URL}/rest/v1/rpc/${fn}`, { method: "POST",
+    headers: { apikey: CONFIG.SUPABASE_ANON_KEY, Authorization: `Bearer ${CONFIG.SUPABASE_ANON_KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify(body) }).then((r) => { if (!r.ok) throw new Error("push " + r.status); });
+}
+const pushIsOn = () => { try { return !!localStorage.getItem("pk_push"); } catch { return false; } };
+function refreshPushBox() {
+  const on = pushIsOn(), note = $("#pushNote");
+  $("#pushOff").hidden = !on;
+  $("#pushOn").textContent = on ? "Update notification time" : "Turn on daily notification";
+  $("#pushOn").disabled = false;
+  if (!pushSupported()) {
+    $("#pushOn").disabled = true;
+    note.textContent = IS_IOS && !standalone
+      ? "On iPhone and iPad, add PausKIT to your Home Screen first (Share ↑, then \"Add to Home Screen\"), open it from there, and come back here."
+      : "This browser can't show notifications. The calendar reminder below works everywhere.";
+  } else if (!on && Notification.permission === "denied") {
+    note.textContent = "Notifications are blocked for PausKIT in your browser settings. Allow them there, then try again.";
+  } else note.textContent = on ? "On. It arrives around the time above, in your time zone. 🔔" : "It arrives around the time above, in your time zone. Turn it off anytime.";
+}
+async function pushTurnOn() {
+  const btn = $("#pushOn");
+  try {
+    btn.disabled = true;
+    if ((await Notification.requestPermission()) !== "granted") { refreshPushBox(); return; }
+    const reg = await navigator.serviceWorker.ready;
+    const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(VAPID_PUBLIC) });
+    const j = sub.toJSON(), [h, m] = ($("#remTime")?.value || "08:30").split(":").map(Number);
+    const hour = (h + (m >= 30 ? 1 : 0)) % 24;
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+    await pushRpc("push_subscribe", { p_endpoint: j.endpoint, p_p256dh: j.keys.p256dh, p_auth: j.keys.auth, p_tz: tz, p_hour: hour });
+    try { localStorage.setItem("pk_push", String(hour)); localStorage.setItem("pk_reminder", "1"); } catch {}
+    track("push_on", `${hour}h ${tz}`);
+    close("#reminderModal");
+    toast("Daily notification is on 🔔 See you tomorrow!");
+  } catch (e) {
+    toast("Couldn't turn on notifications just now. Please try again.");
+  } finally { refreshPushBox(); }
+}
+async function pushTurnOff() {
+  try {
+    const reg = await navigator.serviceWorker.ready, sub = await reg.pushManager.getSubscription();
+    if (sub) { await pushRpc("push_unsubscribe", { p_endpoint: sub.endpoint }).catch(() => {}); await sub.unsubscribe(); }
+  } catch {}
+  try { localStorage.removeItem("pk_push"); } catch {}
+  track("push_off"); refreshPushBox(); toast("Daily notification is off.");
+}
+function openReminder() { refreshPushBox(); open("#reminderModal"); }
+$("#pushOn").onclick = pushTurnOn;
+$("#pushOff").onclick = pushTurnOff;
+// Opened from a notification: count it and jump to that section
+(() => {
+  const q = new URLSearchParams(location.search);
+  if (q.get("src") !== "push") return;
+  const s = q.get("s") || "";
+  track("push_open", s);
+  history.replaceState(null, "", location.pathname);
+  setTimeout(() => {
+    const el = s === "word" ? $("#wotd") : document.querySelector(`[data-sec="${s}"]`);
+    if (!el) return;
+    if (el.tagName === "DETAILS") el.open = true;
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, 600);
+})();
 
 // ── Settings ─────────────────────────────────────────────────
 function openSettings() {
@@ -850,7 +929,7 @@ $("#setChart").onclick = closeSettingsThen(() => $("#chartBtn").click());
 $("#setJournal").onclick = closeSettingsThen(() => $("#journalBtn").click());
 $("#setInstall").onclick = closeSettingsThen(() => openGet());
 $("#setShare").onclick = closeSettingsThen(() => openShare("app"));
-$("#setReminder").onclick = closeSettingsThen(() => open("#reminderModal"));
+$("#setReminder").onclick = closeSettingsThen(openReminder);
 $("#setContact").onclick = closeSettingsThen(() => $("#contactBtn").click());
 $("#setAuth").onclick = closeSettingsThen(async () => { if (user) { await api.signOut(); onAuthChanged(); toast("Signed out"); } else openAuth("signup"); });
 

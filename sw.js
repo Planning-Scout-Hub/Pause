@@ -2,7 +2,7 @@
 // content (mysteries, prompts, facts) ships with the app, and news.json is kept from the last visit.
 // Journal data is NOT stored here; it lives in your account (Supabase), and drafts / pages saved
 // offline live on the device (localStorage + IndexedDB, see localdb.js) until they reach the account.
-const CACHE = "pauskit-v24";
+const CACHE = "pauskit-v25";
 const SHELL = ["./", "index.html", "styles.css", "fonts.css", "app.js", "astro.js", "content.js", "mysteries.js", "daily.js", "config.js", "manifest.webmanifest", "news.json",
   "notebook.js", "localdb.js",
   "vendor/supabase.js", "vendor/astronomy.min.js", "fonts/shadows.woff2", "fonts/kalam-400.woff2", "fonts/kalam-700.woff2",
@@ -34,4 +34,23 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // never touch account/database or other sites' traffic
   e.respondWith(networkFirst(req));
+});
+
+// Daily notification (sent by scripts/send_push.mjs): show it, and open PausKIT at that section when tapped.
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data ? e.data.text() : "" }; }
+  e.waitUntil(self.registration.showNotification(d.title || "PausKIT", {
+    body: d.body || "Your page for today is ready. Take a little pause ☕",
+    icon: "icons/icon-192.png", badge: "icons/icon-192.png", tag: d.tag || "pauskit-daily",
+    data: { url: d.url || "./?src=push" },
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL(e.notification.data?.url || "./?src=push", self.location.origin).href;
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+    for (const c of list) if (new URL(c.url).origin === self.location.origin && "navigate" in c) return c.navigate(url).then((w) => (w || c).focus());
+    return self.clients.openWindow(url);
+  }));
 });

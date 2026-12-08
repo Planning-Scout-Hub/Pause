@@ -215,11 +215,12 @@
       <details class="sec" data-sec="fact">
         <summary>
           <h2 class="hand"><span class="ico" aria-hidden="true">?</span> Random Fact</h2>
-          <p class="lead" id="factText"></p>
+          <p class="lead"><span class="topic" id="factTopic"></span> <span id="factText"></span></p>
           <span class="more-link">tell me more</span>
         </summary>
         <div class="more">
           <p id="factMore"></p>
+          <a class="source-link" id="factSource" target="_blank" rel="noopener" hidden></a>
           <div id="onThisDay" class="otd" hidden></div>
           <button class="share-btn" data-share="fact" type="button">Share this</button>
         </div>
@@ -447,9 +448,15 @@
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="remTitle">
       <button class="x" data-close aria-label="Close">×</button>
       <h2 class="hand big" id="remTitle">Make it a daily habit</h2>
-      <p class="muted">We'll add a 15-minute "PausKIT pause" to your own calendar, every day at the time you choose. No emails, no spam.</p>
       <label>Remind me at<input type="time" id="remTime" value="08:30"></label>
-      <button type="button" class="save wide" id="remAdd">Add to my calendar</button>
+      <div class="push-box" id="pushBox">
+        <p class="muted"><b>🔔 A daily notification</b> with a little taste of today's page: Monday a journal prompt, Tuesday good news, Wednesday a random fact, Thursday food for thought, Friday the word of the day, and so on.</p>
+        <button type="button" class="save wide" id="pushOn">Turn on daily notification</button>
+        <p class="fine" id="pushNote"></p>
+        <button type="button" class="linkish" id="pushOff" hidden>Turn the notification off</button>
+      </div>
+      <p class="muted">Or add a 15-minute "PausKIT pause" to your own calendar, every day at that time. No emails, no spam.</p>
+      <button type="button" class="wide" id="remAdd">Add to my calendar</button>
       <p class="fine">Works with iPhone, Google and Outlook calendars. You can delete it anytime.</p>
     </div>
   </div>
@@ -465,7 +472,7 @@
         <button type="button" id="setChart" data-astro>✦ My birth chart</button>
         <button type="button" id="setJournal">✎ My journal</button>
         <button type="button" id="setInstall">📱 Get PausKIT on your phone or computer</button>
-        <button type="button" id="setReminder">⏰ Remind me every day</button>
+        <button type="button" id="setReminder">🔔 Daily notification &amp; reminder</button>
         <button type="button" id="setShare">💌 Share PausKIT with a friend</button>
         <button type="button" id="setContact">✉ Contact the PausKIT team</button>
         <button type="button" id="setAuth">Log in</button>
