@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:31+00:00",
+ "updated": "2026-12-09T17:56+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1750,102 +1750,208 @@
      }
     ]
    }
+  },
+  "2026-12-10": {
+   "headline": "NASA Partners with Italy on Moon Base",
+   "story": "NASA has partnered with the Italian Space Agency to design and develop a habitat module for a moon base. The agreement was signed during Italian Space Day and marks the first major partnership for the project. NASA and the Italian Space Agency will work together to build the infrastructure needed for humans to live and work on the moon. This collaboration is part of a larger effort to explore the moon and beyond.",
+   "why": "This partnership could mean that humans are one step closer to being able to live and work on the moon, which could lead to new opportunities for space exploration and discovery. It also highlights the importance of international cooperation in achieving space-related goals.",
+   "topic": "Space",
+   "src_title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "published": "2026-12-08",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "AI Report Predicts Possible Doom",
+     "story": "A nonprofit research group released a report predicting how AI might develop in the future. The report includes a scenario where AI could lead to the end of human life by 2030. Some predictions in the report have already proven accurate, but it's unclear if the more extreme predictions will come true. The report's predictions are based on a fictional narrative, making it hard to say what will actually happen.",
+     "why": "This report could mean that we need to be careful about how we develop and use AI in the future. It highlights the potential risks and consequences of creating advanced AI systems, and encourages us to think about how to manage and control them.",
+     "topic": "AI & Tech",
+     "src_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+     "published": "2026-12-09",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI Detects Antidepressant Use from Sleep Breathing",
+     "story": "Researchers have developed an AI model that can detect if someone is taking antidepressants by analyzing their breathing patterns during sleep. This is done using a contactless sensor that records breathing without needing any input from the patient. The model was trained on breathing and brain activity data to make this possible. It could help clinicians spot if a patient has stopped taking their medication before symptoms return.",
+     "why": "This could be helpful for people with depression, as it might allow for earlier intervention if they stop taking their medication, which can reduce the risk of relapse. It's an example of how technology can support everyday health routines in a passive and unobtrusive way.",
+     "topic": "Mind & Brain",
+     "src_title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+     "source": "MIT News",
+     "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+     "published": "2026-12-09",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Growth",
+    "meaning": "Like space exploration, new partnerships can lead to growth. What can you build today?",
+    "theme": "Beginnings",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-10",
+    "events": [
+     {
+      "year": 1992,
+      "text": "Sheikh Zayed bin Sultan Al Nahyan establishes the Marriage Fund in the United Arab Emirates in response to rising wedding prices.",
+      "link": "https://en.wikipedia.org/wiki/Zayed_bin_Sultan_Al_Nahyan"
+     },
+     {
+      "year": 1989,
+      "text": "At the first open pro-democracy demonstration in Mongolia, journalist Tsakhiagiin Elbegdorj announced the formation of the Mongolian Democratic Union, which would be instrumental in ending communist rule four months…",
+      "link": "https://en.wikipedia.org/wiki/Tsakhiagiin_Elbegdorj"
+     },
+     {
+      "year": 1970,
+      "text": "Around the northern Thai village of Mae Salong, remnants of Chinese anti-communist forces now fighting on behalf of the Thai government launched a five-year campaign against local communist insurgents.",
+      "link": "https://en.wikipedia.org/wiki/Mae_Salong"
+     },
+     {
+      "year": 1936,
+      "text": "Edward VIII, desiring to marry the American socialite Wallis Simpson against widespread British opposition, signed the instrument of abdication to renounce the throne in favour of his brother George VI.",
+      "link": "https://en.wikipedia.org/wiki/Edward_VIII"
+     },
+     {
+      "year": 1911,
+      "text": "Calbraith Perry Rodgers completed the first transcontinental flight across the United States.",
+      "link": "https://en.wikipedia.org/wiki/Calbraith_Perry_Rodgers"
+     },
+     {
+      "year": 1907,
+      "text": "During the Brown Dog affair, protesters marched through London and clashed with police officers in Trafalgar Square over the existence of a memorial for animals that had been vivisected.",
+      "link": "https://en.wikipedia.org/wiki/Brown_Dog_affair"
+     },
+     {
+      "year": 1890,
+      "text": "The New York World Building, the then-tallest building in the United States at a height of 110 meters, was completed in New York City.",
+      "link": "https://en.wikipedia.org/wiki/New_York_World_Building"
+     },
+     {
+      "year": 1884,
+      "text": "Adventures of Huckleberry Finn (Finn depicted) by American author Mark Twain was first published in the United Kingdom and Canada, two months earlier than in the US.",
+      "link": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
+     },
+     {
+      "year": 1848,
+      "text": "Louis-Napoleon Bonaparte won France's first presidential election, and was elected as the first and only president of the French Second Republic.",
+      "link": "https://en.wikipedia.org/wiki/Napoleon_III"
+     },
+     {
+      "year": 1768,
+      "text": "The first edition of the Encyclopædia Britannica was released in Edinburgh.",
+      "link": "https://en.wikipedia.org/wiki/First_edition_of_the_Encyclop%C3%A6dia_Britannica"
+     },
+     {
+      "year": 1684,
+      "text": "Edmond Halley presented the paper De motu corporum in gyrum, containing Isaac Newton's derivation of Kepler's laws from his theory of gravity, to the Royal Society.",
+      "link": "https://en.wikipedia.org/wiki/Edmond_Halley"
+     },
+     {
+      "year": 1508,
+      "text": "The Papal States, France, Aragon and the Holy Roman Empire formed the League of Cambrai, an alliance against the Republic of Venice.",
+      "link": "https://en.wikipedia.org/wiki/Papal_States"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-09",
+  "date": "12-10",
   "events": [
    {
-    "year": 2022,
-    "text": "Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.",
-    "link": "https://en.wikipedia.org/wiki/Member_of_the_European_Parliament"
+    "year": 1992,
+    "text": "Sheikh Zayed bin Sultan Al Nahyan establishes the Marriage Fund in the United Arab Emirates in response to rising wedding prices.",
+    "link": "https://en.wikipedia.org/wiki/Zayed_bin_Sultan_Al_Nahyan"
    },
    {
-    "year": 2017,
-    "text": "Same-sex marriage in Australia became legal as the Marriage Amendment (Definition and Religious Freedoms) Act 2017 came into effect.",
-    "link": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Australia"
+    "year": 1989,
+    "text": "At the first open pro-democracy demonstration in Mongolia, journalist Tsakhiagiin Elbegdorj announced the formation of the Mongolian Democratic Union, which would be instrumental in ending communist rule four months…",
+    "link": "https://en.wikipedia.org/wiki/Tsakhiagiin_Elbegdorj"
    },
    {
-    "year": 2016,
-    "text": "Park Geun-hye (pictured), the president of South Korea, was impeached, marking the culmination of a political scandal in the country.",
-    "link": "https://en.wikipedia.org/wiki/Park_Geun-hye"
+    "year": 1970,
+    "text": "Around the northern Thai village of Mae Salong, remnants of Chinese anti-communist forces now fighting on behalf of the Thai government launched a five-year campaign against local communist insurgents.",
+    "link": "https://en.wikipedia.org/wiki/Mae_Salong"
    },
    {
-    "year": 2008,
-    "text": "Rod Blagojevich, the governor of Illinois, was arrested on corruption charges, including for attempting to sell the U.S. Senate seat being vacated by president-elect Barack Obama.",
-    "link": "https://en.wikipedia.org/wiki/Rod_Blagojevich"
+    "year": 1936,
+    "text": "Edward VIII, desiring to marry the American socialite Wallis Simpson against widespread British opposition, signed the instrument of abdication to renounce the throne in favour of his brother George VI.",
+    "link": "https://en.wikipedia.org/wiki/Edward_VIII"
    },
    {
-    "year": 1990,
-    "text": "In Serbia's first multi-party election, Slobodan Milošević won the presidential election and the Socialist Party of Serbia won the majority of seats in the National Assembly.",
-    "link": "https://en.wikipedia.org/wiki/1990_Serbian_general_election"
+    "year": 1911,
+    "text": "Calbraith Perry Rodgers completed the first transcontinental flight across the United States.",
+    "link": "https://en.wikipedia.org/wiki/Calbraith_Perry_Rodgers"
    },
    {
-    "year": 1990,
-    "text": "Lech Wałęsa became the first president of Poland to be elected in a direct presidential election after the collapse of communism across Eastern Europe.",
-    "link": "https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa"
+    "year": 1907,
+    "text": "During the Brown Dog affair, protesters marched through London and clashed with police officers in Trafalgar Square over the existence of a memorial for animals that had been vivisected.",
+    "link": "https://en.wikipedia.org/wiki/Brown_Dog_affair"
    },
    {
-    "year": 1979,
-    "text": "A World Health Organization commission of scientists certified the global eradication of smallpox, making it the only human infectious disease to date to have been completely eradicated.",
-    "link": "https://en.wikipedia.org/wiki/World_Health_Organization"
+    "year": 1890,
+    "text": "The New York World Building, the then-tallest building in the United States at a height of 110 meters, was completed in New York City.",
+    "link": "https://en.wikipedia.org/wiki/New_York_World_Building"
    },
    {
-    "year": 1968,
-    "text": "Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse (pictured), hypertext, and the bit-mapped graphical user interface using the computer system NLS.",
-    "link": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+    "year": 1884,
+    "text": "Adventures of Huckleberry Finn (Finn depicted) by American author Mark Twain was first published in the United Kingdom and Canada, two months earlier than in the US.",
+    "link": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
    },
    {
-    "year": 1965,
-    "text": "A large, brilliant fireball was seen by thousands in midwestern North America before landing in Kecksburg, Pennsylvania.",
-    "link": "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident"
+    "year": 1848,
+    "text": "Louis-Napoleon Bonaparte won France's first presidential election, and was elected as the first and only president of the French Second Republic.",
+    "link": "https://en.wikipedia.org/wiki/Napoleon_III"
    },
    {
-    "year": 1961,
-    "text": "Tanganyika Territory gained independence from Britain before becoming part of Tanzania three years later.",
-    "link": "https://en.wikipedia.org/wiki/Tanganyika_Territory"
+    "year": 1768,
+    "text": "The first edition of the Encyclopædia Britannica was released in Edinburgh.",
+    "link": "https://en.wikipedia.org/wiki/First_edition_of_the_Encyclop%C3%A6dia_Britannica"
    },
    {
-    "year": 1960,
-    "text": "Coronation Street, the longest-running television soap opera in the United Kingdom, was first broadcast on ITV.",
-    "link": "https://en.wikipedia.org/wiki/Coronation_Street"
+    "year": 1684,
+    "text": "Edmond Halley presented the paper De motu corporum in gyrum, containing Isaac Newton's derivation of Kepler's laws from his theory of gravity, to the Royal Society.",
+    "link": "https://en.wikipedia.org/wiki/Edmond_Halley"
    },
    {
-    "year": 1897,
-    "text": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
-    "link": "https://en.wikipedia.org/wiki/Marguerite_Durand"
+    "year": 1508,
+    "text": "The Papal States, France, Aragon and the Holy Roman Empire formed the League of Cambrai, an alliance against the Republic of Venice.",
+    "link": "https://en.wikipedia.org/wiki/Papal_States"
    }
   ]
  },
- "prepared_for": "2026-12-09",
- "candidates_today": 182,
+ "prepared_for": "2026-12-10",
+ "candidates_today": 180,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 2,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 0,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 1,
-  "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 33,
-  "https://www.sciencedaily.com/rss/top/health.xml": 34,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 16,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 2,
+  "https://www.goodgoodgood.co/articles/rss.xml": 5,
+  "https://www.sciencedaily.com/rss/top/science.xml": 35,
+  "https://www.sciencedaily.com/rss/top/health.xml": 33,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 20,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 4,
+  "https://news.mit.edu/rss/research": 7,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 7,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 1,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 21,
+  "https://www.pewresearch.org/feed/": 24,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 7,
-  "https://www.sciencedaily.com/rss/space_time.xml": 7,
-  "https://phys.org/rss-feed/space-news/": 29,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 5,
+  "https://www.sciencedaily.com/rss/space_time.xml": 9,
+  "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
  "errors": []
