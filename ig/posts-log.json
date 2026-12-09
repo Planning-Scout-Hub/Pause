@@ -120,6 +120,16 @@
       "hook": "Sonder: there's a word for the moment you realise every stranger has a life as vivid as yours",
       "cta": "answer in 3 words in the comments + save",
       "status": "prepared, NOT posted (no browser tools in this run)"
+    },
+    {
+      "date": "2026-12-09",
+      "format": "carousel (journal prompt)",
+      "topic": "Small win nobody noticed (PROMPTS_DAILY in daily.js): noticing small wins trains attention towards what's working",
+      "files": "ig/journal-smallwin-2026-12-09-*.jpg",
+      "caption": "ig/specs/journal-smallwin-2026-12-09.caption.txt",
+      "hook": "The small win nobody noticed",
+      "cta": "today's small win in 3 words in the comments + save",
+      "status": "prepared, NOT posted (no browser tools in this run)"
     }
   ]
 }
