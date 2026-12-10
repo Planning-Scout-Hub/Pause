@@ -410,9 +410,7 @@ label[hidden] { display: none !important; }
 
 /* ── v9: one good-news story per day ── */
 .source-link { display: inline-block; margin: 2px 0 8px; font-weight: 700; color: var(--brown); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
-.source-link:active, .article-link:active { opacity: .7; }
-.article-link { display: block; width: fit-content; margin: 4px 0 6px; font-weight: 700; color: var(--brown); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
-.article-link + .source-link { font-weight: 400; font-size: .9em; opacity: .85; }
+.source-link:active { opacity: .7; }
 .more-link[hidden], #newsBody[hidden] { display: none !important; }
 
 .sky-tech{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;opacity:.6;margin:.2rem 0 .4rem}

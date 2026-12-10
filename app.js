@@ -279,10 +279,6 @@ function renderPage() {
   fs.onclick = () => track("fact_source_click");
   if (day.fact.source?.url) { fs.href = day.fact.source.url; fs.textContent = `Source: ${day.fact.source.name} ↗`; fs.hidden = false; }
   else { fs.hidden = true; fs.removeAttribute("href"); }
-  const fa = $("#factArticle");
-  fa.onclick = () => track("fact_article_click");
-  if (day.fact.article?.url) { fa.href = day.fact.article.url; fa.textContent = `Read the article · ${day.fact.article.name} ↗`; fa.hidden = false; }
-  else { fa.hidden = true; fa.removeAttribute("href"); }
   $("#promptText").textContent = day.prompt.text;
   $("#promptWhy").textContent = day.prompt.why;
   const box = $("#starters");
