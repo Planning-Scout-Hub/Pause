@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:56+00:00",
+ "updated": "2026-12-10T19:44+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1856,101 +1856,157 @@
      }
     ]
    }
+  },
+  "2026-12-11": {
+   "headline": "Tiny Changes Rewire Cells",
+   "story": "Scientists found that small changes to an enzyme can rewire how cells communicate without affecting its main function. This was done by modifying a tiny part of the enzyme. The goal is to understand how cells work and potentially create new treatments. Researchers studied an enzyme called SRC to see if they could change its interactions with other proteins.",
+   "why": "This could lead to more precise control over how cells behave, which might help in treating diseases like cancer. It's a step towards understanding the complex communication networks within cells.",
+   "topic": "Health",
+   "src_title": "Four tiny molecular changes reveal a new way to rewire living cells",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+   "published": "2026-12-07",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "First 3D Images of Solar Wind Released",
+     "story": "Scientists have created the first 3D images of the solar wind using data from NASA's PUNCH mission. These images show the dynamic nature of the solar wind and space storms moving through our inner solar system. The solar wind is made visible through novel 3D imaging that reveals polarized light from the sun's outer atmosphere. This new view can help track solar storms and improve space weather forecasts.",
+     "why": "Understanding the solar wind and space storms is important for predicting space weather, which can impact space technology and astronaut safety. This research can help us better prepare for and respond to solar events that affect our daily lives.",
+     "topic": "Longevity",
+     "src_title": "Scientists release first 3D images of the solar wind from NASA's PUNCH mission",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html",
+     "published": "2026-12-10",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI Groups Cancer Patients by Genetics",
+     "story": "Researchers have created an AI system that groups cancer patients into 'neighborhoods' based on similar genetic markers. These groups can include patients with different types of cancer. The system looks at how patients in each group responded to treatments. It's currently for research only, but it can learn and improve over time as new treatments become available.",
+     "why": "This approach could help doctors choose the best treatment for a new patient by looking at the treatment trends of similar patients. It's a way to use AI to provide more insights for doctors when deciding on a treatment plan.",
+     "topic": "AI & Tech",
+     "src_title": "AI-generated patient 'neighborhoods' could guide treatment insights for cancer",
+     "source": "Medical Xpress",
+     "link": "https://medicalxpress.com/news/2026-12-ai-generated-patient-neighborhoods-treatment.html",
+     "published": "2026-12-10",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Healing",
+    "meaning": "Like cells that can change, our bodies can repair. What could you heal today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-11",
+    "events": [
+     {
+      "year": 2008,
+      "text": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
+      "link": "https://en.wikipedia.org/wiki/Bernie_Madoff"
+     },
+     {
+      "year": 1972,
+      "text": "Apollo 17 (Lunar Roving Vehicle pictured), the last Apollo mission, landed on the Moon.",
+      "link": "https://en.wikipedia.org/wiki/Apollo_17"
+     },
+     {
+      "year": 1925,
+      "text": "Pope Pius XI promulgated the encyclical Quas primas, establishing the Feast of Christ the King.",
+      "link": "https://en.wikipedia.org/wiki/Pope_Pius_XI"
+     },
+     {
+      "year": 1907,
+      "text": "The original Parliament House in Wellington, New Zealand, was destroyed by fire (pictured).",
+      "link": "https://en.wikipedia.org/wiki/Parliament_House%2C_Wellington"
+     },
+     {
+      "year": 1886,
+      "text": "The London-based football club Arsenal, then known as Dial Square, played their first match on the Isle of Dogs.",
+      "link": "https://en.wikipedia.org/wiki/Association_football"
+     },
+     {
+      "year": 1789,
+      "text": "The University of North Carolina at Chapel Hill, one of the oldest public universities in the United States and the only one to award degrees in the 18th century, was chartered.",
+      "link": "https://en.wikipedia.org/wiki/University_of_North_Carolina_at_Chapel_Hill"
+     },
+     {
+      "year": 1640,
+      "text": "A crowd of 1,500 people presented the Root and Branch petition to the Long Parliament, calling for abolishing the episcopacy of the Church of England.",
+      "link": "https://en.wikipedia.org/wiki/Root_and_Branch_petition"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-10",
+  "date": "12-11",
   "events": [
    {
-    "year": 1992,
-    "text": "Sheikh Zayed bin Sultan Al Nahyan establishes the Marriage Fund in the United Arab Emirates in response to rising wedding prices.",
-    "link": "https://en.wikipedia.org/wiki/Zayed_bin_Sultan_Al_Nahyan"
+    "year": 2008,
+    "text": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
+    "link": "https://en.wikipedia.org/wiki/Bernie_Madoff"
    },
    {
-    "year": 1989,
-    "text": "At the first open pro-democracy demonstration in Mongolia, journalist Tsakhiagiin Elbegdorj announced the formation of the Mongolian Democratic Union, which would be instrumental in ending communist rule four months…",
-    "link": "https://en.wikipedia.org/wiki/Tsakhiagiin_Elbegdorj"
+    "year": 1972,
+    "text": "Apollo 17 (Lunar Roving Vehicle pictured), the last Apollo mission, landed on the Moon.",
+    "link": "https://en.wikipedia.org/wiki/Apollo_17"
    },
    {
-    "year": 1970,
-    "text": "Around the northern Thai village of Mae Salong, remnants of Chinese anti-communist forces now fighting on behalf of the Thai government launched a five-year campaign against local communist insurgents.",
-    "link": "https://en.wikipedia.org/wiki/Mae_Salong"
-   },
-   {
-    "year": 1936,
-    "text": "Edward VIII, desiring to marry the American socialite Wallis Simpson against widespread British opposition, signed the instrument of abdication to renounce the throne in favour of his brother George VI.",
-    "link": "https://en.wikipedia.org/wiki/Edward_VIII"
-   },
-   {
-    "year": 1911,
-    "text": "Calbraith Perry Rodgers completed the first transcontinental flight across the United States.",
-    "link": "https://en.wikipedia.org/wiki/Calbraith_Perry_Rodgers"
+    "year": 1925,
+    "text": "Pope Pius XI promulgated the encyclical Quas primas, establishing the Feast of Christ the King.",
+    "link": "https://en.wikipedia.org/wiki/Pope_Pius_XI"
    },
    {
     "year": 1907,
-    "text": "During the Brown Dog affair, protesters marched through London and clashed with police officers in Trafalgar Square over the existence of a memorial for animals that had been vivisected.",
-    "link": "https://en.wikipedia.org/wiki/Brown_Dog_affair"
+    "text": "The original Parliament House in Wellington, New Zealand, was destroyed by fire (pictured).",
+    "link": "https://en.wikipedia.org/wiki/Parliament_House%2C_Wellington"
    },
    {
-    "year": 1890,
-    "text": "The New York World Building, the then-tallest building in the United States at a height of 110 meters, was completed in New York City.",
-    "link": "https://en.wikipedia.org/wiki/New_York_World_Building"
+    "year": 1886,
+    "text": "The London-based football club Arsenal, then known as Dial Square, played their first match on the Isle of Dogs.",
+    "link": "https://en.wikipedia.org/wiki/Association_football"
    },
    {
-    "year": 1884,
-    "text": "Adventures of Huckleberry Finn (Finn depicted) by American author Mark Twain was first published in the United Kingdom and Canada, two months earlier than in the US.",
-    "link": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
+    "year": 1789,
+    "text": "The University of North Carolina at Chapel Hill, one of the oldest public universities in the United States and the only one to award degrees in the 18th century, was chartered.",
+    "link": "https://en.wikipedia.org/wiki/University_of_North_Carolina_at_Chapel_Hill"
    },
    {
-    "year": 1848,
-    "text": "Louis-Napoleon Bonaparte won France's first presidential election, and was elected as the first and only president of the French Second Republic.",
-    "link": "https://en.wikipedia.org/wiki/Napoleon_III"
-   },
-   {
-    "year": 1768,
-    "text": "The first edition of the Encyclopædia Britannica was released in Edinburgh.",
-    "link": "https://en.wikipedia.org/wiki/First_edition_of_the_Encyclop%C3%A6dia_Britannica"
-   },
-   {
-    "year": 1684,
-    "text": "Edmond Halley presented the paper De motu corporum in gyrum, containing Isaac Newton's derivation of Kepler's laws from his theory of gravity, to the Royal Society.",
-    "link": "https://en.wikipedia.org/wiki/Edmond_Halley"
-   },
-   {
-    "year": 1508,
-    "text": "The Papal States, France, Aragon and the Holy Roman Empire formed the League of Cambrai, an alliance against the Republic of Venice.",
-    "link": "https://en.wikipedia.org/wiki/Papal_States"
+    "year": 1640,
+    "text": "A crowd of 1,500 people presented the Root and Branch petition to the Long Parliament, calling for abolishing the episcopacy of the Church of England.",
+    "link": "https://en.wikipedia.org/wiki/Root_and_Branch_petition"
    }
   ]
  },
- "prepared_for": "2026-12-10",
- "candidates_today": 180,
+ "prepared_for": "2026-12-11",
+ "candidates_today": 193,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 2,
+  "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 0,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 2,
-  "https://www.goodgoodgood.co/articles/rss.xml": 5,
-  "https://www.sciencedaily.com/rss/top/science.xml": 35,
-  "https://www.sciencedaily.com/rss/top/health.xml": 33,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 20,
+  "https://www.goodgoodgood.co/articles/rss.xml": 6,
+  "https://www.sciencedaily.com/rss/top/science.xml": 34,
+  "https://www.sciencedaily.com/rss/top/health.xml": 38,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 23,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 7,
+  "https://news.mit.edu/rss/research": 10,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 1,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 7,
+  "https://www.carbonbrief.org/feed": 8,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 24,
+  "https://www.pewresearch.org/feed/": 29,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 5,
-  "https://www.sciencedaily.com/rss/space_time.xml": 9,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 9,
+  "https://www.sciencedaily.com/rss/space_time.xml": 11,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
