@@ -130,6 +130,16 @@
       "hook": "The small win nobody noticed",
       "cta": "today's small win in 3 words in the comments + save",
       "status": "prepared, NOT posted (no browser tools in this run)"
+    },
+    {
+      "date": "2026-12-11",
+      "format": "carousel (food for thought: science mysteries)",
+      "topic": "4 animals that break the rules: immortal jellyfish Turritopsis (Piraino et al. 1996), Greenland shark 272+ years (Nielsen et al., Science 2016), octopus neurons in arms (Godfrey-Smith, Other Minds 2016), cleaner fish mirror test (Kohda et al., PLOS Biology 2019)",
+      "files": "ig/animals-2026-12-11-*.jpg",
+      "caption": "ig/specs/animals-2026-12-11.caption.txt",
+      "hook": "4 animals that quietly break the rules of life",
+      "cta": "comment the number 1-4 + save",
+      "status": "prepared, NOT posted (no browser tools in this run)"
     }
   ]
 }
