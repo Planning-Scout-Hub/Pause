@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:44+00:00",
+ "updated": "2026-12-11T20:56+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1937,76 +1937,157 @@
      }
     ]
    }
+  },
+  "2026-12-12": {
+   "headline": "Scientists Find Way to Target Aging Cells",
+   "story": "Researchers have found an enzyme that makes aging cells more likely to die, and it can also spread this effect to nearby cells. This discovery was made in experiments with human lung cells. The enzyme, called acid ceramidase, makes these cells susceptible to a form of cell death. Experimental drugs that target this enzyme already exist, which could be a starting point for future treatments.",
+   "why": "This could lead to new ways to protect healthy tissues and combat age-related diseases, which is important as the global population ages. It may also help us understand and address conditions like arthritis, Alzheimer's, and Parkinson's.",
+   "topic": "Longevity",
+   "src_title": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+   "published": "2026-12-08",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "AI Enters IVF, But Effectiveness Unclear",
+     "story": "Artificial intelligence is being used in medicine, including IVF, to help with tasks like screening sperm and analyzing eggs. Some doctors and scientists think AI could make IVF more effective and cheaper. However, it's still unclear if AI is actually helping, and there's a risk it could make things worse. Babies have already been born using AI-assisted IVF, but more research is needed to understand its impact.",
+     "why": "If AI can improve IVF, it could make a big difference for people trying to have babies, potentially making the process more efficient and affordable. However, it's important to carefully study its effects to ensure it's truly beneficial.",
+     "topic": "AI & Tech",
+     "src_title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+     "published": "2026-12-11",
+     "written_by": "ai"
+    },
+    {
+     "headline": "New Pill Helps Stroke Recovery",
+     "story": "A clinical trial found that a pill called edaravone can help people recover from a stroke by protecting the brain from damage. The pill was given to patients who had a type of stroke that affects blood flow to the brain. Nearly two-thirds of patients who took the pill had little or no disability after 90 days. This is a promising result, especially for patients who can't access other treatments.",
+     "why": "This could mean that people who have a stroke might have a better chance of recovering with little or no disability. It could be especially helpful for patients who don't have access to other treatments that restore blood flow to the brain.",
+     "topic": "Mind & Brain",
+     "src_title": "A simple pill could dramatically improve recovery after a stroke",
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+     "published": "2026-12-11",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Renew",
+    "meaning": "Like cells renewed, new discoveries bring hope. What renewal can you find today?",
+    "theme": "Change",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-12",
+    "events": [
+     {
+      "year": 2012,
+      "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
+      "link": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
+     },
+     {
+      "year": 2000,
+      "text": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.",
+      "link": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
+     },
+     {
+      "year": 1969,
+      "text": "The Greek junta announced its withdrawal from the Council of Europe after the junta was found guilty of torture and other human-rights violations by the European Commission of Human Rights.",
+      "link": "https://en.wikipedia.org/wiki/Greek_junta"
+     },
+     {
+      "year": 1964,
+      "text": "Jomo Kenyatta became the first president of the Republic of Kenya.",
+      "link": "https://en.wikipedia.org/wiki/Jomo_Kenyatta"
+     },
+     {
+      "year": 1936,
+      "text": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
+      "link": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
+     },
+     {
+      "year": 1911,
+      "text": "The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held.",
+      "link": "https://en.wikipedia.org/wiki/Delhi_Durbar"
+     },
+     {
+      "year": 1388,
+      "text": "Unable to defend her possessions, Maria of Enghien sold the lordship of Argos and Nauplia to the Republic of Venice.",
+      "link": "https://en.wikipedia.org/wiki/Mary_of_Enghien"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-11",
+  "date": "12-12",
   "events": [
    {
-    "year": 2008,
-    "text": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
-    "link": "https://en.wikipedia.org/wiki/Bernie_Madoff"
+    "year": 2012,
+    "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
+    "link": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
    },
    {
-    "year": 1972,
-    "text": "Apollo 17 (Lunar Roving Vehicle pictured), the last Apollo mission, landed on the Moon.",
-    "link": "https://en.wikipedia.org/wiki/Apollo_17"
+    "year": 2000,
+    "text": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.",
+    "link": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
    },
    {
-    "year": 1925,
-    "text": "Pope Pius XI promulgated the encyclical Quas primas, establishing the Feast of Christ the King.",
-    "link": "https://en.wikipedia.org/wiki/Pope_Pius_XI"
+    "year": 1969,
+    "text": "The Greek junta announced its withdrawal from the Council of Europe after the junta was found guilty of torture and other human-rights violations by the European Commission of Human Rights.",
+    "link": "https://en.wikipedia.org/wiki/Greek_junta"
    },
    {
-    "year": 1907,
-    "text": "The original Parliament House in Wellington, New Zealand, was destroyed by fire (pictured).",
-    "link": "https://en.wikipedia.org/wiki/Parliament_House%2C_Wellington"
+    "year": 1964,
+    "text": "Jomo Kenyatta became the first president of the Republic of Kenya.",
+    "link": "https://en.wikipedia.org/wiki/Jomo_Kenyatta"
    },
    {
-    "year": 1886,
-    "text": "The London-based football club Arsenal, then known as Dial Square, played their first match on the Isle of Dogs.",
-    "link": "https://en.wikipedia.org/wiki/Association_football"
+    "year": 1936,
+    "text": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
+    "link": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
    },
    {
-    "year": 1789,
-    "text": "The University of North Carolina at Chapel Hill, one of the oldest public universities in the United States and the only one to award degrees in the 18th century, was chartered.",
-    "link": "https://en.wikipedia.org/wiki/University_of_North_Carolina_at_Chapel_Hill"
+    "year": 1911,
+    "text": "The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held.",
+    "link": "https://en.wikipedia.org/wiki/Delhi_Durbar"
    },
    {
-    "year": 1640,
-    "text": "A crowd of 1,500 people presented the Root and Branch petition to the Long Parliament, calling for abolishing the episcopacy of the Church of England.",
-    "link": "https://en.wikipedia.org/wiki/Root_and_Branch_petition"
+    "year": 1388,
+    "text": "Unable to defend her possessions, Maria of Enghien sold the lordship of Argos and Nauplia to the Republic of Venice.",
+    "link": "https://en.wikipedia.org/wiki/Mary_of_Enghien"
    }
   ]
  },
- "prepared_for": "2026-12-11",
- "candidates_today": 193,
+ "prepared_for": "2026-12-12",
+ "candidates_today": 185,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 3,
+  "https://reasonstobecheerful.world/feed/": 4,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 0,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 2,
-  "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 34,
-  "https://www.sciencedaily.com/rss/top/health.xml": 38,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 23,
+  "https://www.goodgoodgood.co/articles/rss.xml": 7,
+  "https://www.sciencedaily.com/rss/top/science.xml": 31,
+  "https://www.sciencedaily.com/rss/top/health.xml": 34,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 24,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 10,
+  "https://news.mit.edu/rss/research": 12,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 10,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 8,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 29,
+  "https://www.pewresearch.org/feed/": 32,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 9,
-  "https://www.sciencedaily.com/rss/space_time.xml": 11,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 13,
+  "https://www.sciencedaily.com/rss/space_time.xml": 13,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
