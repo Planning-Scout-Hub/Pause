@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:56+00:00",
+ "updated": "2026-12-12T19:41+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -2018,76 +2018,167 @@
      }
     ]
    }
+  },
+  "2026-12-13": {
+   "headline": "Rocks May Lock Away CO₂ Faster",
+   "story": "Researchers found a chemical reaction on the surface of a mineral called olivine that helps explain why it captures CO₂ faster than expected. They included this reaction in models and were able to reproduce experimental results. This reaction occurs when CO₂ forms carbonate on olivine surfaces. The model still needs to be tested in real-world conditions.",
+   "why": "This could lead to new insights into using rocks to store CO₂, which is one way to help deal with climate change. It's a potential tool to store carbon in a stable form, locking it away for a long time.",
+   "topic": "Climate",
+   "src_title": "Surface reaction explains why olivine locks away CO₂ faster than models predicted",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
+   "published": "2026-12-11",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Fasting Helps Diabetes in Mice Study",
+     "story": "Researchers found that intermittent fasting helped mice with diabetes, even when they ate a high-fat diet. The fasting allowed stressed cells in the pancreas to recover and improve insulin storage and release. This happened without the mice eating fewer calories or losing weight. The benefits were seen after several weeks of intermittent fasting.",
+     "why": "This study suggests that managing blood sugar levels might depend on when we eat, not just what we eat. Further research is needed to see if the same benefits apply to humans, which could help us better understand how to control type 2 diabetes.",
+     "topic": "Science",
+     "src_title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+     "published": "2026-12-11",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Metal Restructured at Room Temperature",
+     "story": "Researchers made a surprising discovery that a tiny diamond tip can change the structure of a very heat-resistant metal without needing high temperatures. This metal usually requires intense heat to restructure. The team found that applying mechanical pressure with the diamond tip can reorganize the metal's crystal structure at room temperature. This was an accidental finding that could lead to new ways to work with materials.",
+     "why": "This could mean new ways to repair and work with materials, which might help make smaller and more powerful computer chips. It could also expand the uses of this heat-resistant metal in various industries.",
+     "topic": "Demographics",
+     "src_title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+     "published": "2026-12-11",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Storage",
+    "meaning": "Like rocks that lock away CO₂, what can you store safely today?",
+    "theme": "Nature",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-13",
+    "events": [
+     {
+      "year": 2019,
+      "text": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.",
+      "link": "https://en.wikipedia.org/wiki/Jo_Swinson"
+     },
+     {
+      "year": 2013,
+      "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
+      "link": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+     },
+     {
+      "year": 1989,
+      "text": "The Troubles: The Provisional Irish Republican Army engaged in a fierce firefight with the King's Own Scottish Borderers at a vehicle checkpoint complex in County Fermanagh, Northern Ireland.",
+      "link": "https://en.wikipedia.org/wiki/The_Troubles"
+     },
+     {
+      "year": 1981,
+      "text": "Polish prime minister Wojciech Jaruzelski (pictured) declared martial law.",
+      "link": "https://en.wikipedia.org/wiki/Wojciech_Jaruzelski"
+     },
+     {
+      "year": 1928,
+      "text": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
+      "link": "https://en.wikipedia.org/wiki/An_American_in_Paris"
+     },
+     {
+      "year": 1769,
+      "text": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
+      "link": "https://en.wikipedia.org/wiki/Dartmouth_College"
+     },
+     {
+      "year": 1577,
+      "text": "Francis Drake set sail from Plymouth, England, on his round-the-world voyage.",
+      "link": "https://en.wikipedia.org/wiki/Francis_Drake"
+     },
+     {
+      "year": 1294,
+      "text": "Saint Celestine V resigned the papacy after only five months to return to his previous life as an ascetic hermit.",
+      "link": "https://en.wikipedia.org/wiki/Pope_Celestine_V"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-12",
+  "date": "12-13",
   "events": [
    {
-    "year": 2012,
-    "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
-    "link": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
+    "year": 2019,
+    "text": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.",
+    "link": "https://en.wikipedia.org/wiki/Jo_Swinson"
    },
    {
-    "year": 2000,
-    "text": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.",
-    "link": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
+    "year": 2013,
+    "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
+    "link": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
    },
    {
-    "year": 1969,
-    "text": "The Greek junta announced its withdrawal from the Council of Europe after the junta was found guilty of torture and other human-rights violations by the European Commission of Human Rights.",
-    "link": "https://en.wikipedia.org/wiki/Greek_junta"
+    "year": 1989,
+    "text": "The Troubles: The Provisional Irish Republican Army engaged in a fierce firefight with the King's Own Scottish Borderers at a vehicle checkpoint complex in County Fermanagh, Northern Ireland.",
+    "link": "https://en.wikipedia.org/wiki/The_Troubles"
    },
    {
-    "year": 1964,
-    "text": "Jomo Kenyatta became the first president of the Republic of Kenya.",
-    "link": "https://en.wikipedia.org/wiki/Jomo_Kenyatta"
+    "year": 1981,
+    "text": "Polish prime minister Wojciech Jaruzelski (pictured) declared martial law.",
+    "link": "https://en.wikipedia.org/wiki/Wojciech_Jaruzelski"
    },
    {
-    "year": 1936,
-    "text": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
-    "link": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
+    "year": 1928,
+    "text": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
+    "link": "https://en.wikipedia.org/wiki/An_American_in_Paris"
    },
    {
-    "year": 1911,
-    "text": "The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held.",
-    "link": "https://en.wikipedia.org/wiki/Delhi_Durbar"
+    "year": 1769,
+    "text": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
+    "link": "https://en.wikipedia.org/wiki/Dartmouth_College"
    },
    {
-    "year": 1388,
-    "text": "Unable to defend her possessions, Maria of Enghien sold the lordship of Argos and Nauplia to the Republic of Venice.",
-    "link": "https://en.wikipedia.org/wiki/Mary_of_Enghien"
+    "year": 1577,
+    "text": "Francis Drake set sail from Plymouth, England, on his round-the-world voyage.",
+    "link": "https://en.wikipedia.org/wiki/Francis_Drake"
+   },
+   {
+    "year": 1294,
+    "text": "Saint Celestine V resigned the papacy after only five months to return to his previous life as an ascetic hermit.",
+    "link": "https://en.wikipedia.org/wiki/Pope_Celestine_V"
    }
   ]
  },
- "prepared_for": "2026-12-12",
- "candidates_today": 185,
+ "prepared_for": "2026-12-13",
+ "candidates_today": 183,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 4,
+  "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
   "https://www.goodgoodgood.co/articles/rss.xml": 7,
   "https://www.sciencedaily.com/rss/top/science.xml": 31,
-  "https://www.sciencedaily.com/rss/top/health.xml": 34,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 24,
+  "https://www.sciencedaily.com/rss/top/health.xml": 33,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 25,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 12,
+  "https://news.mit.edu/rss/research": 11,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 10,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 8,
+  "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 32,
+  "https://www.pewresearch.org/feed/": 33,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
   "https://www.sciencedaily.com/rss/mind_brain.xml": 13,
-  "https://www.sciencedaily.com/rss/space_time.xml": 13,
+  "https://www.sciencedaily.com/rss/space_time.xml": 14,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
