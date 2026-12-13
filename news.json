@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:41+00:00",
+ "updated": "2026-12-13T19:07+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -2104,81 +2104,147 @@
      }
     ]
    }
+  },
+  "2026-12-14": {
+   "headline": "Scientists crack code for cancer drug",
+   "story": "Scientists have figured out how to produce a powerful cancer drug, called taxol, using a biological process. They've even engineered tobacco plants to make it. This breakthrough could change how the drug is made, making it more accessible. The current method is complex and expensive, involving extracting compounds from plants and transforming them into the finished drug.",
+   "why": "This could lead to more efficient and affordable production methods, making the treatment more accessible to patients worldwide. It's especially important as the number of people diagnosed with cancer is expected to rise.",
+   "topic": "AI & Tech",
+   "src_title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+   "published": "2026-12-12",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Space Station Tests New Tech",
+     "story": "Researchers are using the International Space Station to test new technologies that could help humans build and maintain infrastructure on the moon and Mars. They're experimenting with self-assembling structures, new materials, and robotic welding in space. These tests are helping to advance the tools and capabilities needed for long-term space exploration. The goal is to find ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+     "why": "This research could help make it possible for humans to stay on the moon and Mars for longer periods, which is essential for future space exploration. It's about finding ways to sustain a human presence beyond Earth.",
+     "topic": "Space",
+     "src_title": "NASA's space station research advances future moon, Mars infrastructure",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
+     "published": "2026-12-10",
+     "written_by": "ai"
+    },
+    {
+     "headline": "NASA's IMAP Explores Heliosphere",
+     "story": "NASA's IMAP has been studying the heliosphere, a magnetic bubble around our solar system. It has identified new structures, including a filament and finer details in the heliosphere's tail. The mission has also located the solar system near the edge of two interstellar clouds. This is part of the mission's first year of research.",
+     "why": "Understanding the heliosphere is important because it helps us learn about the environment around our solar system. This knowledge can provide insights into how the sun's solar wind interacts with the space around us.",
+     "topic": "Space",
+     "src_title": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+     "published": "2026-12-10",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Care",
+    "meaning": "Like scientists helping patients, show care to those around you today.",
+    "theme": "Kindness",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-14",
+    "events": [
+     {
+      "year": 1972,
+      "text": "Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+      "link": "https://en.wikipedia.org/wiki/Extravehicular_activity"
+     },
+     {
+      "year": 1960,
+      "text": "Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in cricket history.",
+      "link": "https://en.wikipedia.org/wiki/Ian_Meckiff"
+     },
+     {
+      "year": 1948,
+      "text": "American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+      "link": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr."
+     },
+     {
+      "year": 1925,
+      "text": "Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
+      "link": "https://en.wikipedia.org/wiki/Wozzeck"
+     },
+     {
+      "year": 1918,
+      "text": "Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.",
+      "link": "https://en.wikipedia.org/wiki/Giacomo_Puccini"
+     },
+     {
+      "year": 1911,
+      "text": "Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
+      "link": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-13",
+  "date": "12-14",
   "events": [
    {
-    "year": 2019,
-    "text": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.",
-    "link": "https://en.wikipedia.org/wiki/Jo_Swinson"
+    "year": 1972,
+    "text": "Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+    "link": "https://en.wikipedia.org/wiki/Extravehicular_activity"
    },
    {
-    "year": 2013,
-    "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
-    "link": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+    "year": 1960,
+    "text": "Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in cricket history.",
+    "link": "https://en.wikipedia.org/wiki/Ian_Meckiff"
    },
    {
-    "year": 1989,
-    "text": "The Troubles: The Provisional Irish Republican Army engaged in a fierce firefight with the King's Own Scottish Borderers at a vehicle checkpoint complex in County Fermanagh, Northern Ireland.",
-    "link": "https://en.wikipedia.org/wiki/The_Troubles"
+    "year": 1948,
+    "text": "American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+    "link": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr."
    },
    {
-    "year": 1981,
-    "text": "Polish prime minister Wojciech Jaruzelski (pictured) declared martial law.",
-    "link": "https://en.wikipedia.org/wiki/Wojciech_Jaruzelski"
+    "year": 1925,
+    "text": "Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
+    "link": "https://en.wikipedia.org/wiki/Wozzeck"
    },
    {
-    "year": 1928,
-    "text": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
-    "link": "https://en.wikipedia.org/wiki/An_American_in_Paris"
+    "year": 1918,
+    "text": "Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.",
+    "link": "https://en.wikipedia.org/wiki/Giacomo_Puccini"
    },
    {
-    "year": 1769,
-    "text": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
-    "link": "https://en.wikipedia.org/wiki/Dartmouth_College"
-   },
-   {
-    "year": 1577,
-    "text": "Francis Drake set sail from Plymouth, England, on his round-the-world voyage.",
-    "link": "https://en.wikipedia.org/wiki/Francis_Drake"
-   },
-   {
-    "year": 1294,
-    "text": "Saint Celestine V resigned the papacy after only five months to return to his previous life as an ascetic hermit.",
-    "link": "https://en.wikipedia.org/wiki/Pope_Celestine_V"
+    "year": 1911,
+    "text": "Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
+    "link": "https://en.wikipedia.org/wiki/Roald_Amundsen"
    }
   ]
  },
- "prepared_for": "2026-12-13",
- "candidates_today": 183,
+ "prepared_for": "2026-12-14",
+ "candidates_today": 180,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
-  "https://www.goodgoodgood.co/articles/rss.xml": 7,
-  "https://www.sciencedaily.com/rss/top/science.xml": 31,
-  "https://www.sciencedaily.com/rss/top/health.xml": 33,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 25,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
+  "https://www.goodgoodgood.co/articles/rss.xml": 6,
+  "https://www.sciencedaily.com/rss/top/science.xml": 30,
+  "https://www.sciencedaily.com/rss/top/health.xml": 28,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 22,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 11,
+  "https://news.mit.edu/rss/research": 10,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
-  "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
+  "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 10,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 4,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 33,
+  "https://www.pewresearch.org/feed/": 30,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 13,
-  "https://www.sciencedaily.com/rss/space_time.xml": 14,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 11,
+  "https://www.sciencedaily.com/rss/space_time.xml": 13,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
