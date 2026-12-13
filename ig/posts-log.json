@@ -1,145 +1,155 @@
 {
-  "note": "One entry per Instagram post on @pauzkit. The every-2-days task reads this to avoid repeating topics/formats and appends to it after posting.",
-  "posts": [
-    {
-      "date": "2026-11-07",
-      "format": "carousel",
-      "topic": "Get PausKIT on your phone (steps)",
-      "files": "ig/PausKIT-post-*.jpg"
-    },
-    {
-      "date": "2026-11-07",
-      "format": "single",
-      "topic": "Word of the day: Care",
-      "files": "ig/PausKIT-word-2026-11-07.jpg"
-    },
-    {
-      "date": "2026-11-07",
-      "format": "carousel",
-      "topic": "PausKIT on your laptop (Chrome add-on steps)",
-      "files": "ig/PausKIT-computer-*.jpg"
-    },
-    {
-      "date": "2026-11-20",
-      "format": "carousel",
-      "topic": "5 things science still can't explain (consciousness, Libet, dark matter, Babraham cell rejuvenation, sleep)",
-      "files": "ig/PausKIT-mysteries-*.jpg",
-      "hook": "5 things science still can't explain",
-      "cta": "comment the number + save"
-    },
-    {
-      "date": "2026-11-21",
-      "format": "carousel (good news)",
-      "topic": "This week's good news",
-      "files": "ig/goodnews-2026-11-21-*.jpg",
-      "status": "prepared; posting not confirmed in log"
-    },
-    {
-      "date": "2026-11-23",
-      "format": "carousel (quiz)",
-      "topic": "True or false? 4 facts that sound made up (Venus day, Great Wall, Antarctica desert, Saturn floats)",
-      "files": "ig/quiz-2026-11-23-*.jpg",
-      "status": "prepared; posting not confirmed in log"
-    },
-    {
-      "date": "2026-11-25",
-      "format": "carousel (philosopher's questions)",
-      "topic": "4 philosopher's questions: Nozick experience machine, Parfit teleporter, Pascal quiet room + 2014 shock study, Seneca shortness of life",
-      "files": "ig/philosophers-2026-11-25-*.jpg",
-      "caption": "ig/specs/philosophers-2026-11-25.caption.txt",
-      "hook": "4 questions that are harder than they look",
-      "cta": "comment the number + your answer, save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-11-27",
-      "format": "carousel (journal prompt)",
-      "topic": "Journal prompt: one sentence from your future self, ten years from now (PROMPTS_DAILY)",
-      "files": "ig/journal-2026-11-27-*.jpg",
-      "caption": "ig/specs/journal-2026-11-27.caption.txt",
-      "hook": "A message from you, ten years from now",
-      "cta": "answer in 3 words in the comments + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-11-29",
-      "format": "carousel (good news)",
-      "topic": "Good news week of 22-25 Nov: Milky Way star-by-star simulation, nose drops for memory (mice), gut antibody vs colon tumours (mice), spare solar/wind power, cheaper glucose sensors",
-      "files": "ig/goodnews-2026-11-29-*.jpg",
-      "caption": "ig/specs/goodnews-2026-11-29.caption.txt",
-      "hook": "5 hopeful things science found this week",
-      "cta": "comment the number 1-5 + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-12-01",
-      "format": "carousel (food for thought: science mysteries)",
-      "topic": "4 ways your brain edits reality: invisible gorilla (Simons & Chabris 1999), memory reconsolidation/false memories (Nader 2000; Loftus & Pickrell 1995), perception lag/postdiction (Eagleman & Sejnowski 2000), blindsight (Weiskrantz 1974)",
-      "files": "ig/brain-2026-12-01-*.jpg",
-      "caption": "ig/specs/brain-2026-12-01.caption.txt",
-      "hook": "4 ways your brain quietly edits reality",
-      "cta": "comment the number 1-4 + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-12-02",
-      "format": "carousel (product update)",
-      "topic": "New: write by hand (finger/stylus/Apple Pencil), mix typing + handwriting, works offline with auto-sync, fresh page at local midnight with unseen good news",
-      "files": "ig/new-byhand-2026-12-02-*.jpg",
-      "caption": "ig/specs/new-byhand-2026-12-02.caption.txt",
-      "hook": "Your diary now takes handwriting",
-      "cta": "comment pen or keys emoji + save",
-      "status": "prepared, NOT posted (no Instagram access from this session)"
-    },
-    {
-      "date": "2026-12-03",
-      "format": "carousel (can you guess? A/B quiz)",
-      "topic": "Sharks vs trees (Smithsonian), Chimborazo farthest from Earth's centre (NOAA), sunlight ~8 min old (Smithsonian NASM), Finland ~3 million saunas (UNESCO/Finnish Govt)",
-      "files": "ig/guess-2026-12-03-*.jpg",
-      "caption": "ig/specs/guess-2026-12-03.caption.txt",
-      "hook": "4 questions most people get wrong",
-      "cta": "comment your score out of 4 + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-12-05",
-      "format": "carousel (good news)",
-      "topic": "Good news 27 Nov-4 Dec: brain-cell computer, 13-billion-year-old primitive galaxy (JWST), supplement trial improving blood vessel function, dual-atom catalyst chemistry rule for fuel cells",
-      "files": "ig/goodnews-2026-12-05-*.jpg",
-      "caption": "ig/specs/goodnews-2026-12-05.caption.txt",
-      "hook": "4 hopeful things science found this week",
-      "cta": "comment the number 1-4 + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-12-07",
-      "format": "carousel (word of the week)",
-      "topic": "Sonder: John Koenig, The Dictionary of Obscure Sorrows (Simon & Schuster 2021); strangers' inner lives",
-      "files": "ig/word-sonder-2026-12-07-*.jpg",
-      "caption": "ig/specs/word-sonder-2026-12-07.caption.txt",
-      "hook": "Sonder: there's a word for the moment you realise every stranger has a life as vivid as yours",
-      "cta": "answer in 3 words in the comments + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-12-09",
-      "format": "carousel (journal prompt)",
-      "topic": "Small win nobody noticed (PROMPTS_DAILY in daily.js): noticing small wins trains attention towards what's working",
-      "files": "ig/journal-smallwin-2026-12-09-*.jpg",
-      "caption": "ig/specs/journal-smallwin-2026-12-09.caption.txt",
-      "hook": "The small win nobody noticed",
-      "cta": "today's small win in 3 words in the comments + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    },
-    {
-      "date": "2026-12-11",
-      "format": "carousel (food for thought: science mysteries)",
-      "topic": "4 animals that break the rules: immortal jellyfish Turritopsis (Piraino et al. 1996), Greenland shark 272+ years (Nielsen et al., Science 2016), octopus neurons in arms (Godfrey-Smith, Other Minds 2016), cleaner fish mirror test (Kohda et al., PLOS Biology 2019)",
-      "files": "ig/animals-2026-12-11-*.jpg",
-      "caption": "ig/specs/animals-2026-12-11.caption.txt",
-      "hook": "4 animals that quietly break the rules of life",
-      "cta": "comment the number 1-4 + save",
-      "status": "prepared, NOT posted (no browser tools in this run)"
-    }
-  ]
+ "note": "One entry per Instagram post on @pauzkit. The every-2-days task reads this to avoid repeating topics/formats and appends to it after posting.",
+ "posts": [
+  {
+   "date": "2026-11-07",
+   "format": "carousel",
+   "topic": "Get PausKIT on your phone (steps)",
+   "files": "ig/PausKIT-post-*.jpg"
+  },
+  {
+   "date": "2026-11-07",
+   "format": "single",
+   "topic": "Word of the day: Care",
+   "files": "ig/PausKIT-word-2026-11-07.jpg"
+  },
+  {
+   "date": "2026-11-07",
+   "format": "carousel",
+   "topic": "PausKIT on your laptop (Chrome add-on steps)",
+   "files": "ig/PausKIT-computer-*.jpg"
+  },
+  {
+   "date": "2026-11-20",
+   "format": "carousel",
+   "topic": "5 things science still can't explain (consciousness, Libet, dark matter, Babraham cell rejuvenation, sleep)",
+   "files": "ig/PausKIT-mysteries-*.jpg",
+   "hook": "5 things science still can't explain",
+   "cta": "comment the number + save"
+  },
+  {
+   "date": "2026-11-21",
+   "format": "carousel (good news)",
+   "topic": "This week's good news",
+   "files": "ig/goodnews-2026-11-21-*.jpg",
+   "status": "prepared; posting not confirmed in log"
+  },
+  {
+   "date": "2026-11-23",
+   "format": "carousel (quiz)",
+   "topic": "True or false? 4 facts that sound made up (Venus day, Great Wall, Antarctica desert, Saturn floats)",
+   "files": "ig/quiz-2026-11-23-*.jpg",
+   "status": "prepared; posting not confirmed in log"
+  },
+  {
+   "date": "2026-11-25",
+   "format": "carousel (philosopher's questions)",
+   "topic": "4 philosopher's questions: Nozick experience machine, Parfit teleporter, Pascal quiet room + 2014 shock study, Seneca shortness of life",
+   "files": "ig/philosophers-2026-11-25-*.jpg",
+   "caption": "ig/specs/philosophers-2026-11-25.caption.txt",
+   "hook": "4 questions that are harder than they look",
+   "cta": "comment the number + your answer, save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-11-27",
+   "format": "carousel (journal prompt)",
+   "topic": "Journal prompt: one sentence from your future self, ten years from now (PROMPTS_DAILY)",
+   "files": "ig/journal-2026-11-27-*.jpg",
+   "caption": "ig/specs/journal-2026-11-27.caption.txt",
+   "hook": "A message from you, ten years from now",
+   "cta": "answer in 3 words in the comments + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-11-29",
+   "format": "carousel (good news)",
+   "topic": "Good news week of 22-25 Nov: Milky Way star-by-star simulation, nose drops for memory (mice), gut antibody vs colon tumours (mice), spare solar/wind power, cheaper glucose sensors",
+   "files": "ig/goodnews-2026-11-29-*.jpg",
+   "caption": "ig/specs/goodnews-2026-11-29.caption.txt",
+   "hook": "5 hopeful things science found this week",
+   "cta": "comment the number 1-5 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-01",
+   "format": "carousel (food for thought: science mysteries)",
+   "topic": "4 ways your brain edits reality: invisible gorilla (Simons & Chabris 1999), memory reconsolidation/false memories (Nader 2000; Loftus & Pickrell 1995), perception lag/postdiction (Eagleman & Sejnowski 2000), blindsight (Weiskrantz 1974)",
+   "files": "ig/brain-2026-12-01-*.jpg",
+   "caption": "ig/specs/brain-2026-12-01.caption.txt",
+   "hook": "4 ways your brain quietly edits reality",
+   "cta": "comment the number 1-4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-02",
+   "format": "carousel (product update)",
+   "topic": "New: write by hand (finger/stylus/Apple Pencil), mix typing + handwriting, works offline with auto-sync, fresh page at local midnight with unseen good news",
+   "files": "ig/new-byhand-2026-12-02-*.jpg",
+   "caption": "ig/specs/new-byhand-2026-12-02.caption.txt",
+   "hook": "Your diary now takes handwriting",
+   "cta": "comment pen or keys emoji + save",
+   "status": "prepared, NOT posted (no Instagram access from this session)"
+  },
+  {
+   "date": "2026-12-03",
+   "format": "carousel (can you guess? A/B quiz)",
+   "topic": "Sharks vs trees (Smithsonian), Chimborazo farthest from Earth's centre (NOAA), sunlight ~8 min old (Smithsonian NASM), Finland ~3 million saunas (UNESCO/Finnish Govt)",
+   "files": "ig/guess-2026-12-03-*.jpg",
+   "caption": "ig/specs/guess-2026-12-03.caption.txt",
+   "hook": "4 questions most people get wrong",
+   "cta": "comment your score out of 4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "carousel (good news)",
+   "topic": "Good news 27 Nov-4 Dec: brain-cell computer, 13-billion-year-old primitive galaxy (JWST), supplement trial improving blood vessel function, dual-atom catalyst chemistry rule for fuel cells",
+   "files": "ig/goodnews-2026-12-05-*.jpg",
+   "caption": "ig/specs/goodnews-2026-12-05.caption.txt",
+   "hook": "4 hopeful things science found this week",
+   "cta": "comment the number 1-4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-07",
+   "format": "carousel (word of the week)",
+   "topic": "Sonder: John Koenig, The Dictionary of Obscure Sorrows (Simon & Schuster 2021); strangers' inner lives",
+   "files": "ig/word-sonder-2026-12-07-*.jpg",
+   "caption": "ig/specs/word-sonder-2026-12-07.caption.txt",
+   "hook": "Sonder: there's a word for the moment you realise every stranger has a life as vivid as yours",
+   "cta": "answer in 3 words in the comments + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "carousel (journal prompt)",
+   "topic": "Small win nobody noticed (PROMPTS_DAILY in daily.js): noticing small wins trains attention towards what's working",
+   "files": "ig/journal-smallwin-2026-12-09-*.jpg",
+   "caption": "ig/specs/journal-smallwin-2026-12-09.caption.txt",
+   "hook": "The small win nobody noticed",
+   "cta": "today's small win in 3 words in the comments + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-11",
+   "format": "carousel (food for thought: science mysteries)",
+   "topic": "4 animals that break the rules: immortal jellyfish Turritopsis (Piraino et al. 1996), Greenland shark 272+ years (Nielsen et al., Science 2016), octopus neurons in arms (Godfrey-Smith, Other Minds 2016), cleaner fish mirror test (Kohda et al., PLOS Biology 2019)",
+   "files": "ig/animals-2026-12-11-*.jpg",
+   "caption": "ig/specs/animals-2026-12-11.caption.txt",
+   "hook": "4 animals that quietly break the rules of life",
+   "cta": "comment the number 1-4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "carousel (good news)",
+   "topic": "Good news 8-11 Dec: amygdala memory filter, NASA + Italian Space Agency Moon base habitat, acid ceramidase in ageing lung cells, olivine CO2 capture reaction",
+   "files": "ig/goodnews-2026-12-13-*.jpg",
+   "caption": "ig/specs/goodnews-2026-12-13.caption.txt",
+   "hook": "4 hopeful things from this week",
+   "cta": "comment the number 1-4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
+  }
+ ]
 }
