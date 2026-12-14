@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:07+00:00",
+ "updated": "2026-12-14T20:55+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -2180,73 +2180,181 @@
      }
     ]
    }
+  },
+  "2026-12-15": {
+   "headline": "New treatment reduces pain episodes",
+   "story": "A new gene therapy has shown promise in reducing severe pain episodes in people with sickle cell disease. In early tests, patients who had multiple severe pain episodes over two years had zero episodes after treatment. The treatment uses a tool called base editing and has also improved hemoglobin levels and quality of life. However, follow-up is still limited and more research is needed.",
+   "why": "This could mean a significant improvement in the quality of life for people with sickle cell disease, reducing their pain and need for blood transfusions. It's still early research, but the results are promising and could potentially lead to better treatment options in the future.",
+   "topic": "Demographics",
+   "src_title": "Base-editing treatment for sickle cell disease significantly reduces severe pain episodes",
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-base-treatment-sickle-cell-disease.html",
+   "published": "2026-12-14",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "NASA Challenges Researchers to Analyze Space Data",
+     "story": "NASA is inviting researchers to study existing data from space experiments to find new insights. This data comes from tests on plants, animals, and humans in space or simulated space conditions. The goal is to learn more about keeping astronauts healthy and growing food in space. Researchers can submit their findings to help with future missions.",
+     "why": "This research could help us better understand how to sustain life on long space missions, which is important for future trips to the moon and Mars. By analyzing existing data, scientists may discover new ways to protect astronaut health and grow food in space.",
+     "topic": "Space",
+     "src_title": "NASA Data to Discovery Challenge",
+     "source": "NASA",
+     "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+     "published": "2026-12-14",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Pomegranate Compound Helps Heart Function",
+     "story": "Researchers found that a compound produced after eating pomegranates improved heart function in early tests. This compound, called urolithin A, helped heart muscle relax and reduced scarring in animal models and engineered human heart tissue. It also limited abnormal enlargement of heart muscle cells. The tests showed improvements in heart function of up to 80%.",
+     "why": "This could be good news for people with a common form of heart failure, as current treatments are limited. If developed further, this compound might help improve quality of life for those with this condition.",
+     "topic": "AI & Tech",
+     "src_title": "Pomegranate compound boosts heart function by up to 80% in early tests",
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+     "published": "2026-12-14",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Relief",
+    "meaning": "Like reduced pain, small comforts bring relief, what soothes you today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-15",
+    "events": [
+     {
+      "year": 2019,
+      "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
+      "link": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests"
+     },
+     {
+      "year": 1970,
+      "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
+      "link": "https://en.wikipedia.org/wiki/Venera_7"
+     },
+     {
+      "year": 1945,
+      "text": "The US-led occupying forces ordered the government of Japan to cease state support for Shinto.",
+      "link": "https://en.wikipedia.org/wiki/Supreme_Commander_for_the_Allied_Powers"
+     },
+     {
+      "year": 1939,
+      "text": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
+      "link": "https://en.wikipedia.org/wiki/Epic_film"
+     },
+     {
+      "year": 1906,
+      "text": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
+      "link": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway"
+     },
+     {
+      "year": 1871,
+      "text": "Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.",
+      "link": "https://en.wikipedia.org/wiki/Ella_Stewart_Udall"
+     },
+     {
+      "year": 1791,
+      "text": "The first ten amendments to the United States Constitution, collectively known as the Bill of Rights, were ratified.",
+      "link": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States"
+     },
+     {
+      "year": 1025,
+      "text": "Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.",
+      "link": "https://en.wikipedia.org/wiki/Constantine_VIII"
+     },
+     {
+      "year": 687,
+      "text": "Sergius was elected pope, ending the last disputed period of sede vacante during the Byzantine Papacy.",
+      "link": "https://en.wikipedia.org/wiki/Pope_Sergius_I"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-14",
+  "date": "12-15",
   "events": [
    {
-    "year": 1972,
-    "text": "Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
-    "link": "https://en.wikipedia.org/wiki/Extravehicular_activity"
+    "year": 2019,
+    "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
+    "link": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests"
    },
    {
-    "year": 1960,
-    "text": "Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in cricket history.",
-    "link": "https://en.wikipedia.org/wiki/Ian_Meckiff"
+    "year": 1970,
+    "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
+    "link": "https://en.wikipedia.org/wiki/Venera_7"
    },
    {
-    "year": 1948,
-    "text": "American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
-    "link": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr."
+    "year": 1945,
+    "text": "The US-led occupying forces ordered the government of Japan to cease state support for Shinto.",
+    "link": "https://en.wikipedia.org/wiki/Supreme_Commander_for_the_Allied_Powers"
    },
    {
-    "year": 1925,
-    "text": "Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
-    "link": "https://en.wikipedia.org/wiki/Wozzeck"
+    "year": 1939,
+    "text": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
+    "link": "https://en.wikipedia.org/wiki/Epic_film"
    },
    {
-    "year": 1918,
-    "text": "Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.",
-    "link": "https://en.wikipedia.org/wiki/Giacomo_Puccini"
+    "year": 1906,
+    "text": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
+    "link": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway"
    },
    {
-    "year": 1911,
-    "text": "Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
-    "link": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+    "year": 1871,
+    "text": "Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.",
+    "link": "https://en.wikipedia.org/wiki/Ella_Stewart_Udall"
+   },
+   {
+    "year": 1791,
+    "text": "The first ten amendments to the United States Constitution, collectively known as the Bill of Rights, were ratified.",
+    "link": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States"
+   },
+   {
+    "year": 1025,
+    "text": "Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.",
+    "link": "https://en.wikipedia.org/wiki/Constantine_VIII"
+   },
+   {
+    "year": 687,
+    "text": "Sergius was elected pope, ending the last disputed period of sede vacante during the Byzantine Papacy.",
+    "link": "https://en.wikipedia.org/wiki/Pope_Sergius_I"
    }
   ]
  },
- "prepared_for": "2026-12-14",
- "candidates_today": 180,
+ "prepared_for": "2026-12-15",
+ "candidates_today": 186,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
-  "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 30,
-  "https://www.sciencedaily.com/rss/top/health.xml": 28,
+  "https://www.goodgoodgood.co/articles/rss.xml": 7,
+  "https://www.sciencedaily.com/rss/top/science.xml": 29,
+  "https://www.sciencedaily.com/rss/top/health.xml": 31,
   "https://www.sciencedaily.com/rss/top/technology.xml": 22,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 10,
+  "https://news.mit.edu/rss/research": 4,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 10,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 6,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 4,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 7,
+  "https://www.carbonbrief.org/feed": 8,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 30,
+  "https://www.pewresearch.org/feed/": 27,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 11,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 13,
   "https://www.sciencedaily.com/rss/space_time.xml": 13,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
- "errors": []
+ "errors": [
+  "model write: Invalid control character at: line 2 column 358 (char 412)"
+ ]
 }
