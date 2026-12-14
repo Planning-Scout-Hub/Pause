@@ -233,5 +233,105 @@ export const MYSTERIES = [
     text: "Zeno 'proved' that you can never cross a room.",
     more: "Around 2,500 years ago, the Greek thinker Zeno argued that to cross a room you must first cross half of it, then half of what's left, then half again, forever, so you could never arrive. Mathematics eventually showed how infinitely many steps can add up to a finite distance. But Zeno's paradoxes still raise the question of whether space and time are smooth, or made of tiny pieces.",
     ask: "What goal have you been 'halving' forever instead of simply walking through the door?"
+  },
+  {
+    text: "Two million people told a computer who a self-driving car should save.",
+    more: "MIT's Moral Machine experiment put the old 'trolley problem' online: should a driverless car with failing brakes swerve, and who should it spare? By the time results appeared in Nature in October 2018, it had collected nearly 40 million decisions from people in 233 countries and territories. Most people everywhere preferred to spare humans over animals, more lives over fewer, and the young over the old. But the strength of those preferences shifted from culture to culture, for example the preference for sparing the young was weaker in many East Asian countries.",
+    ask: "Should a machine follow the moral instincts of the majority, or something better than our instincts, and who would decide what 'better' means?"
+  },
+  {
+    text: "Why is the night sky dark? It's a harder question than it sounds.",
+    more: "In 1823 the German astronomer Heinrich Olbers pointed out a puzzle: if the universe were endless, unchanging and full of stars, every line of sight would end on a star, and the night sky should blaze as bright as the Sun. In a lecture in 1848, the writer Edgar Allan Poe guessed part of the answer: the universe may not be infinite in time, so light from far away hasn't reached us yet. Today astronomers add that stars only shine for a limited time and that the universe is expanding. The darkness between the stars is quietly telling us that the universe had a beginning.",
+    ask: "What ordinary thing around you might be hiding a deep question, if you stopped taking it for granted?"
+  },
+  {
+    text: "Thomas Edison reportedly napped holding metal balls, to catch ideas as he fell asleep.",
+    more: "The story goes that when Edison dozed off, the balls dropped and woke him, and he would note whatever ideas came. In 2021 researchers at the Paris Brain Institute tested the trick on 103 people with a maths puzzle that hid a shortcut. People who spent at least 15 seconds in the very first, lightest stage of sleep were about three times more likely to discover the hidden rule than those who stayed awake, the team reported in Science Advances. Drift too deep, though, and the benefit disappeared.",
+    ask: "Where do your best ideas tend to arrive, and how could you make more room for that in-between state?"
+  },
+  {
+    text: "A leading doctor wrote an essay called 'Why I Hope to Die at 75'.",
+    more: "In 2014 the oncologist and bioethicist Ezekiel Emanuel argued in The Atlantic that many people now live longer but in a diminished state, and that he would stop treatments whose only purpose is to extend his life once he reached 75. He stressed this was not a call for suicide or euthanasia, and five years later he said he still held the view. The essay caused a storm: critics pointed to people who flourish in their 80s and 90s, while supporters said it started an honest talk about what a good life, not just a long one, means.",
+    ask: "If you could choose between a longer life and a fuller one, what would 'full' actually need to include for you?"
+  },
+  {
+    text: "Honeybees seem to understand the idea of zero.",
+    more: "Zero is such an abstract idea that some human cultures took thousands of years to use it. In 2018, Scarlett Howard and colleagues at RMIT University in Melbourne and the CNRS in France trained honeybees to choose cards showing fewer black shapes. When the bees were then shown an empty card, they treated 'nothing' as a quantity smaller than one, and were best at telling zero from six, the team reported in Science. A brain smaller than a grain of rice, it seems, can grasp 'nothing'.",
+    ask: "What other big ideas might be hiding in small brains we've never thought to ask?"
+  },
+  {
+    text: "In 2015 one photo of a dress split the internet in two.",
+    more: "Some people saw a blue and black dress; others were sure it was white and gold. Bevil Conway and colleagues at Wellesley College surveyed 1,400 people: 57% saw blue and black, 30% white and gold. Their explanation was that our brains silently subtract the colour of the light we assume is falling on things, and people make different assumptions, perhaps based on whether they're more used to daylight or warm indoor light. The photo showed that two people can look at exactly the same thing and both be honestly certain of different colours.",
+    ask: "Where in your life might you and someone else be looking at the same thing and seeing it differently, both in good faith?"
+  },
+  {
+    text: "In 2016 a computer made a move no human expected, and it was brilliant.",
+    more: "In Game 2 of its match against the Go champion Lee Sedol in Seoul, DeepMind's AlphaGo played its 37th move in a spot that commentators first took for a mistake. AlphaGo itself estimated that a human would play it only about 1 time in 10,000, and it helped win the game. In Game 4, Lee answered with his own 1-in-10,000 move, move 78, and won, the only game humans took in a 4-1 match. Experienced players have since said AlphaGo's style changed how they think about a game that is thousands of years old.",
+    ask: "If a machine can be creative in ways we didn't teach it, what does that tell us about where creativity comes from?"
+  },
+  {
+    text: "A woman in a 'vegetative state' showed she could hear and follow instructions.",
+    more: "In 2006 Adrian Owen and colleagues placed a 23-year-old woman, unresponsive for five months after a car accident, in a brain scanner. When asked to imagine playing tennis, and then to imagine walking around her house, her brain lit up in the same distinct patterns as healthy volunteers, as reported in Science. She could not move or speak, yet she seemed to be understanding and choosing to cooperate. The study changed how doctors think about awareness in people who cannot show it.",
+    ask: "How do we know someone is 'there', and how much of what we decide about others depends on what they can show us?"
+  },
+  {
+    text: "A famous puzzle about three doors made around 1,000 PhDs write in to say the wrong thing.",
+    more: "In 1990 Marilyn vos Savant answered a reader's question in Parade magazine: on a game show you pick one of three doors, the host (who knows where the car is) opens another to reveal a goat, and offers you a switch. She said you should switch, because switching wins two times out of three. She received an estimated 10,000 letters, about 1,000 signed by people with PhDs, many telling her she was wrong. She was right; even the great mathematician Paul Erdős reportedly refused to accept it at first.",
+    ask: "When has your gut been completely sure about something that turned out to be wrong, and what changed your mind?"
+  },
+  {
+    text: "Monks with decades of practice produced brain waves researchers had rarely seen.",
+    more: "In 2004 Richard Davidson, Antoine Lutz and colleagues at the University of Wisconsin–Madison recorded the brain activity of eight long-term Tibetan Buddhist practitioners and ten newly trained volunteers while they practised a meditation on compassion. The monks produced unusually strong and well-synchronised 'gamma' activity, fast rhythms linked to attention, and it was higher than the volunteers' even before they began. The study, in PNAS, suggested that the trained mind might show up in the brain's resting patterns too. It couldn't show whether meditation caused the difference, which is still being studied.",
+    ask: "If practice can reshape a mind, what are you practising every day without meaning to?"
+  },
+  {
+    text: "In 1977 a telescope picked up a 72-second signal that has never come back.",
+    more: "On 15 August 1977, Ohio State University's Big Ear radio telescope recorded a strong, narrow signal from the direction of the constellation Sagittarius, close to a frequency that hydrogen naturally gives off. The astronomer Jerry Ehman circled it on the printout and wrote 'Wow!'. Despite many searches, it has never been detected again. In 2024 Abel Méndez and colleagues suggested a natural cause, a flare brightening a cold hydrogen cloud, though they say some doubt remains.",
+    ask: "How long would you keep listening for an answer that might never come again?"
+  },
+  {
+    text: "Memory researchers have planted childhood memories that never happened, or have they?",
+    more: "In the 1990s Elizabeth Loftus and Jacqueline Pickrell told volunteers about childhood events, including one invented story of being lost in a shopping mall. In the original study, about 25% of the 24 people came to 'remember' the fake event, and a 2023 Irish replication with 123 people reported 35%. But a 2025 reanalysis led by researchers at University College London argued that many of these were vague or partly real memories rather than full false ones. The debate matters, because it shapes how courts treat witnesses' memories.",
+    ask: "Which of your own memories would you trust enough to bet on, and which are you a little less sure of now?"
+  },
+  {
+    text: "Frigatebirds can fly for days on about 40 minutes of sleep a day.",
+    more: "Frigatebirds can stay over the ocean for weeks at a time. In 2016 Niels Rattenborg's team at the Max Planck Institute for Ornithology recorded their brain waves in flight and found they slept on average about 42 minutes a day in the air, often with one half of the brain at a time, in bursts of seconds. Back on land, the same birds slept more than 12 hours a day. The findings, in Nature Communications, suggest sleep can be bent, but perhaps never fully skipped.",
+    ask: "What part of your rest have you been cutting short, and what would it be like to catch up on it 'on land'?"
+  },
+  {
+    text: "In a 2025 test, people picked an AI as the human more often than they picked the real human.",
+    more: "In 1950 Alan Turing proposed his 'imitation game': if you chat with a person and a machine and can't tell which is which, does that matter? Cameron Jones and Benjamin Bergen at UC San Diego ran the test with real people chatting for five minutes to a human and an AI at the same time. GPT-4.5, told to adopt a particular persona, was judged to be the human 73% of the time, more often than the actual humans, according to their study. Researchers still argue about what that proves: good conversation, or genuine understanding?",
+    ask: "What would a machine have to do before you'd say it truly understood you?"
+  },
+  {
+    text: "Skydivers say time slows down in danger. An experiment says it doesn't.",
+    more: "In 2007 the neuroscientist David Eagleman had volunteers fall backwards into a net in a 'scary drop' amusement ride, wearing a wrist display that flashed numbers just too fast to read. If time really slowed, they should have been able to read them; they couldn't. Yet afterwards they judged their own falls to have lasted about 36% longer than other people's. The team concluded that fear makes the brain record memories more densely, so the moment seems longer looking back.",
+    ask: "Which moments of your life felt long afterwards, and what made them so full?"
+  },
+  {
+    text: "The universe seems to be expanding at two different speeds, depending on how you measure it.",
+    more: "Measuring the early universe's glow and using today's best model of the cosmos gives an expansion rate of about 67 to 68 kilometres per second per megaparsec. Measuring nearby galaxies directly gives around 73. In 2024 a team led by Nobel laureate Adam Riess at Johns Hopkins used the James Webb Space Telescope to check the Hubble telescope's measurements, and found they hold up. This 'Hubble tension' may mean something is missing from our understanding of physics.",
+    ask: "When two careful methods disagree, how do you decide whether the problem is the tools or the story you're telling?"
+  },
+  {
+    text: "Your eyes can change what you hear, even when you know the trick.",
+    more: "In 1976 the psychologists Harry McGurk and John MacDonald discovered by accident that if you play the sound 'ba' over a video of lips saying 'ga', most people hear 'da', a sound that isn't in either. They reported it in Nature in a paper called 'Hearing lips and seeing voices'. The illusion persists even when people know about it and try to listen only to the sound. Your brain doesn't play the senses separately; it mixes them into one best guess.",
+    ask: "Where else might what you 'know' be shaping what you think you're simply perceiving?"
+  },
+  {
+    text: "In 2024 dozens of scientists declared that even insects may be conscious.",
+    more: "On 19 April 2024, at a conference at New York University, researchers signed the New York Declaration on Animal Consciousness; its first 39 signatories included David Chalmers, Anil Seth, Christof Koch and Lars Chittka. It says there is strong support for consciousness in mammals and birds, and 'at least a realistic possibility' of it in all vertebrates and many invertebrates, including insects, octopuses and crabs. Evidence ranges from bumblebees that seem to play to crayfish with anxiety-like states. The signatories argued that it would be irresponsible to ignore this possibility in decisions that affect animals.",
+    ask: "If a bee might feel something, how far should that change the way we live alongside it?"
+  },
+  {
+    text: "For centuries, people in Europe seem to have slept in two shifts.",
+    more: "The historian Roger Ekirch of Virginia Tech found more than 500 references, going back to Homer, to a 'first sleep' and a 'second sleep', with an hour or so of wakefulness in between, described in his 2005 book At Day's Close. People used the quiet hours to pray, think, talk or visit neighbours. The pattern seems to have faded as artificial lighting stretched evenings and the industrial age valued efficiency. In a 1990s experiment, people kept in long hours of darkness for weeks gradually drifted into a similar split pattern.",
+    ask: "If you woke in the night and didn't fight it, what might you do with that quiet hour?"
+  },
+  {
+    text: "A mirror in a cardboard box helped make a 'phantom' arm stop hurting.",
+    more: "Many people who lose a limb still feel it, sometimes painfully clenched. In the 1990s the neuroscientist V. S. Ramachandran had a patient put his remaining arm into a box with a mirror, so that its reflection appeared where the missing arm should be. Watching 'both hands' open and close, the patient felt the phantom move. After about two weeks of practice, his phantom pain disappeared, and so did the feeling of the phantom arm itself. The brain, it seemed, could be persuaded by what it saw.",
+    ask: "What has your mind been 'holding clenched' that a new way of looking at it might help release?"
   }
 ];
