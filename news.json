@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:55+00:00",
+ "updated": "2026-12-15T15:48+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -2271,90 +2271,189 @@
      }
     ]
    }
+  },
+  "2026-12-16": {
+   "headline": "Spinal Cord Repair Shows Promise",
+   "story": "In a preclinical study, researchers found that converting support cells in the spinal cord into neurons can help rebuild damaged nerve pathways. This process restored significant limb movement in subjects with severe spinal cord injury. The study showed partial recovery of forelimb function, with improved paw placement and reaching movements. However, the recovery was not complete, and further research is needed.",
+   "why": "This research could help advance efforts to repair spinal cord damage, which currently often results in permanent disability. If successful, it may one day help people regain movement and function after a spinal cord injury.",
+   "topic": "Mind & Brain",
+   "src_title": "Cell reprogramming could drive recovery after spinal cord injury",
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-cell-reprogramming-recovery-spinal-cord.html",
+   "published": "2026-12-15",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Robots Learn to Move",
+     "story": "Researchers are working on teaching robots to move more effectively. Currently, robots are good at planning but struggle to execute tasks quickly and reliably. To improve this, scientists are using a method called reinforcement learning in simulation, which allows robots to practice and learn from their mistakes. This approach is still in early stages of development.",
+     "why": "If successful, this could lead to more efficient and capable robots that can assist us in various tasks. It could also have implications for how we design and interact with robots in the future, making them more useful and integrated into our daily lives.",
+     "topic": "AI & Tech",
+     "src_title": "The Download: Teaching robots to move and the AI clone economy",
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+     "published": "2026-12-15",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI Tutor Helps Physics Students",
+     "story": "Researchers are building an AI platform that acts like a tutor to help physics students learn. This platform, called QUANTA, is designed to support students in setting their own learning goals and pace. It can interpret text, equations, and handwritten work, and is being tested in physics courses. Its effect on learning has not yet been established.",
+     "why": "This could mean that students have a more personalized and supportive learning experience, which could help them better understand complex subjects like physics. The potential for this platform to be adapted to other courses or learning environments is also being explored.",
+     "topic": "AI & Tech",
+     "src_title": "Q&A: Researchers build AI tutor to help physics students study",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-qa-ai-physics-students.html",
+     "published": "2026-12-15",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Repair",
+    "meaning": "Like nerve pathways, small fixes can rebuild what's broken. What could you mend today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-16",
+    "events": [
+     {
+      "year": 2012,
+      "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
+      "link": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder"
+     },
+     {
+      "year": 1997,
+      "text": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
+      "link": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak"
+     },
+     {
+      "year": 1997,
+      "text": "\"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
+      "link": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+     },
+     {
+      "year": 1938,
+      "text": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
+      "link": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+     },
+     {
+      "year": 1901,
+      "text": "English writer Beatrix Potter (pictured) privately published 250 copies of The Tale of Peter Rabbit after several publishers' rejections.",
+      "link": "https://en.wikipedia.org/wiki/Beatrix_Potter"
+     },
+     {
+      "year": 1893,
+      "text": "Czech composer Antonín Dvořák's New World Symphony (audio featured) premiered at Carnegie Hall in New York City.",
+      "link": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k"
+     },
+     {
+      "year": 1850,
+      "text": "Settlers of the Canterbury Association aboard Randolph and Charlotte Jane arrived to establish a colony at Christchurch, New Zealand.",
+      "link": "https://en.wikipedia.org/wiki/Canterbury_Association"
+     },
+     {
+      "year": 1707,
+      "text": "The last recorded eruption of Japan's Mount Fuji released some 800 million m3 (28 billion cu ft) of volcanic ash.",
+      "link": "https://en.wikipedia.org/wiki/H%C5%8Dei_eruption"
+     },
+     {
+      "year": 1689,
+      "text": "The Parliament of England enacted the Bill of Rights, setting out basic civil rights and later influencing other documents such as the U.S. Bill of Rights and the Universal Declaration of Human Rights.",
+      "link": "https://en.wikipedia.org/wiki/Parliament_of_England"
+     },
+     {
+      "year": 1653,
+      "text": "Oliver Cromwell became Lord Protector of the Commonwealth of England.",
+      "link": "https://en.wikipedia.org/wiki/Oliver_Cromwell"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-15",
+  "date": "12-16",
   "events": [
    {
-    "year": 2019,
-    "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
-    "link": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests"
+    "year": 2012,
+    "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
+    "link": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder"
    },
    {
-    "year": 1970,
-    "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
-    "link": "https://en.wikipedia.org/wiki/Venera_7"
+    "year": 1997,
+    "text": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
+    "link": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak"
    },
    {
-    "year": 1945,
-    "text": "The US-led occupying forces ordered the government of Japan to cease state support for Shinto.",
-    "link": "https://en.wikipedia.org/wiki/Supreme_Commander_for_the_Allied_Powers"
+    "year": 1997,
+    "text": "\"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
+    "link": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
    },
    {
-    "year": 1939,
-    "text": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
-    "link": "https://en.wikipedia.org/wiki/Epic_film"
+    "year": 1938,
+    "text": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
+    "link": "https://en.wikipedia.org/wiki/Adolf_Hitler"
    },
    {
-    "year": 1906,
-    "text": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
-    "link": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway"
+    "year": 1901,
+    "text": "English writer Beatrix Potter (pictured) privately published 250 copies of The Tale of Peter Rabbit after several publishers' rejections.",
+    "link": "https://en.wikipedia.org/wiki/Beatrix_Potter"
    },
    {
-    "year": 1871,
-    "text": "Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.",
-    "link": "https://en.wikipedia.org/wiki/Ella_Stewart_Udall"
+    "year": 1893,
+    "text": "Czech composer Antonín Dvořák's New World Symphony (audio featured) premiered at Carnegie Hall in New York City.",
+    "link": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k"
    },
    {
-    "year": 1791,
-    "text": "The first ten amendments to the United States Constitution, collectively known as the Bill of Rights, were ratified.",
-    "link": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States"
+    "year": 1850,
+    "text": "Settlers of the Canterbury Association aboard Randolph and Charlotte Jane arrived to establish a colony at Christchurch, New Zealand.",
+    "link": "https://en.wikipedia.org/wiki/Canterbury_Association"
    },
    {
-    "year": 1025,
-    "text": "Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.",
-    "link": "https://en.wikipedia.org/wiki/Constantine_VIII"
+    "year": 1707,
+    "text": "The last recorded eruption of Japan's Mount Fuji released some 800 million m3 (28 billion cu ft) of volcanic ash.",
+    "link": "https://en.wikipedia.org/wiki/H%C5%8Dei_eruption"
    },
    {
-    "year": 687,
-    "text": "Sergius was elected pope, ending the last disputed period of sede vacante during the Byzantine Papacy.",
-    "link": "https://en.wikipedia.org/wiki/Pope_Sergius_I"
+    "year": 1689,
+    "text": "The Parliament of England enacted the Bill of Rights, setting out basic civil rights and later influencing other documents such as the U.S. Bill of Rights and the Universal Declaration of Human Rights.",
+    "link": "https://en.wikipedia.org/wiki/Parliament_of_England"
+   },
+   {
+    "year": 1653,
+    "text": "Oliver Cromwell became Lord Protector of the Commonwealth of England.",
+    "link": "https://en.wikipedia.org/wiki/Oliver_Cromwell"
    }
   ]
  },
- "prepared_for": "2026-12-15",
- "candidates_today": 186,
+ "prepared_for": "2026-12-16",
+ "candidates_today": 179,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 3,
+  "https://reasonstobecheerful.world/feed/": 4,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
-  "https://www.goodgoodgood.co/articles/rss.xml": 7,
-  "https://www.sciencedaily.com/rss/top/science.xml": 29,
-  "https://www.sciencedaily.com/rss/top/health.xml": 31,
+  "https://www.goodgoodgood.co/articles/rss.xml": 5,
+  "https://www.sciencedaily.com/rss/top/science.xml": 31,
+  "https://www.sciencedaily.com/rss/top/health.xml": 26,
   "https://www.sciencedaily.com/rss/top/technology.xml": 22,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 4,
+  "https://news.mit.edu/rss/research": 2,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 6,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 4,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 8,
+  "https://www.carbonbrief.org/feed": 7,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 27,
+  "https://www.pewresearch.org/feed/": 26,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 13,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 10,
   "https://www.sciencedaily.com/rss/space_time.xml": 13,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
- "errors": [
-  "model write: Invalid control character at: line 2 column 358 (char 412)"
- ]
+ "errors": []
 }
