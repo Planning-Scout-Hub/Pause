@@ -150,6 +150,16 @@
    "hook": "4 hopeful things from this week",
    "cta": "comment the number 1-4 + save",
    "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-15",
+   "format": "carousel (philosopher's puzzles)",
+   "topic": "4 old puzzles: Ship of Theseus (Plutarch) + body renewal, Mary's room (Frank Jackson 1982), sorites paradox, Zeno's paradox (all from mysteries.js)",
+   "files": "ig/puzzles-2026-12-15-*.jpg",
+   "caption": "ig/specs/puzzles-2026-12-15.caption.txt",
+   "hook": "4 old puzzles nobody has quite solved",
+   "cta": "comment the number + your answer + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
   }
  ]
 }
