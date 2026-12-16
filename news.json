@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:48+00:00",
+ "updated": "2026-12-16T15:24+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -2367,92 +2367,158 @@
      }
     ]
    }
+  },
+  "2026-12-17": {
+   "headline": "Prebiotic molecule found on Titan",
+   "story": "Astronomers have detected a molecule called methanimine in Titan's atmosphere for the first time. This molecule was predicted to exist on Titan but hadn't been identified until now. The discovery was made using the Atacama Large Millimeter/submillimeter Array. It suggests that Titan's atmosphere may be able to produce essential building blocks for life, like amino acids.",
+   "why": "This finding helps us better understand Titan's chemical environment and its potential for supporting life. It's a step towards understanding how life's essential components might form in other parts of our universe.",
+   "topic": "Space",
+   "src_title": "Stepping stone to amino acids discovered on Titan",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+   "published": "2026-12-15",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "AI Learns Faces in 3D",
+     "story": "Scientists found a way to help AI models recognize faces based on their underlying 3D shapes. This is different from how AI usually works, which is by looking at surface details like hair and skin. In early tests, training AI on synthetic faces with varied expressions improved its ability to recognize 3D facial shapes. This approach is similar to how babies learn to recognize faces.",
+     "why": "This could help AI models be better at recognizing faces, even when things like lighting or hair change. It might also make facial recognition more accurate and reliable, by focusing on the underlying geometry of a face rather than surface details.",
+     "topic": "Mind & Brain",
+     "src_title": "How emotions can help AI learn to recognize the 3D shapes of faces",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-emotions-ai-3d.html",
+     "published": "2026-12-15",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Data Security Meets AI",
+     "story": "As organizations use more artificial intelligence, they face a challenge in making data accessible without exposing sensitive information. This is a problem because security concerns mean a lot of enterprise data goes unused. One possible solution is to build protection into data infrastructure, allowing teams to use information more freely. Data tokenization is one approach that preserves data properties for applications like analytics and AI.",
+     "why": "This could mean that businesses can use their data more effectively while keeping sensitive information safe. It's about finding a balance between security and accessibility, which is important as organizations rely more on data and AI.",
+     "topic": "AI & Tech",
+     "src_title": "Making data security an advantage in the AI era",
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+     "published": "2026-12-16",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Wonder",
+    "meaning": "Like Titan's new discovery, today's findings can spark curiosity. What sparks yours?",
+    "theme": "Small Wonders",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-17",
+    "events": [
+     {
+      "year": 2010,
+      "text": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
+      "link": "https://en.wikipedia.org/wiki/Arab_Spring"
+     },
+     {
+      "year": 1970,
+      "text": "Polish soldiers fired at workers (memorial pictured) emerging from trains in Gdynia, beginning the government's crackdown on mass anti-communist protests across the country.",
+      "link": "https://en.wikipedia.org/wiki/December_1970_protests_in_Poland"
+     },
+     {
+      "year": 1967,
+      "text": "Harold Holt, the prime minister of Australia, disappeared while swimming near Portsea, Victoria; his body was never recovered.",
+      "link": "https://en.wikipedia.org/wiki/Harold_Holt"
+     },
+     {
+      "year": 1948,
+      "text": "The Finnish Security Police was established to remove communist leadership from its predecessor, the State Police.",
+      "link": "https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service"
+     },
+     {
+      "year": 1945,
+      "text": "The modern flag of Kurdistan was raised for the first time in Mahabad, Iran.",
+      "link": "https://en.wikipedia.org/wiki/Flag_of_Kurdistan"
+     },
+     {
+      "year": 1918,
+      "text": "About 1,000 demonstrators marched on Government House in Darwin, Australia, where they burned an effigy of Administrator John Gilruth and demanded his resignation.",
+      "link": "https://en.wikipedia.org/wiki/Darwin_rebellion"
+     },
+     {
+      "year": 1790,
+      "text": "The Aztec sun stone (pictured), now a modern symbol of Mexican culture, was excavated in the Zócalo, the main square of Mexico City.",
+      "link": "https://en.wikipedia.org/wiki/Aztec_sun_stone"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-16",
+  "date": "12-17",
   "events": [
    {
-    "year": 2012,
-    "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
-    "link": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder"
+    "year": 2010,
+    "text": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
+    "link": "https://en.wikipedia.org/wiki/Arab_Spring"
    },
    {
-    "year": 1997,
-    "text": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
-    "link": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak"
+    "year": 1970,
+    "text": "Polish soldiers fired at workers (memorial pictured) emerging from trains in Gdynia, beginning the government's crackdown on mass anti-communist protests across the country.",
+    "link": "https://en.wikipedia.org/wiki/December_1970_protests_in_Poland"
    },
    {
-    "year": 1997,
-    "text": "\"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
-    "link": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+    "year": 1967,
+    "text": "Harold Holt, the prime minister of Australia, disappeared while swimming near Portsea, Victoria; his body was never recovered.",
+    "link": "https://en.wikipedia.org/wiki/Harold_Holt"
    },
    {
-    "year": 1938,
-    "text": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
-    "link": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+    "year": 1948,
+    "text": "The Finnish Security Police was established to remove communist leadership from its predecessor, the State Police.",
+    "link": "https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service"
    },
    {
-    "year": 1901,
-    "text": "English writer Beatrix Potter (pictured) privately published 250 copies of The Tale of Peter Rabbit after several publishers' rejections.",
-    "link": "https://en.wikipedia.org/wiki/Beatrix_Potter"
+    "year": 1945,
+    "text": "The modern flag of Kurdistan was raised for the first time in Mahabad, Iran.",
+    "link": "https://en.wikipedia.org/wiki/Flag_of_Kurdistan"
    },
    {
-    "year": 1893,
-    "text": "Czech composer Antonín Dvořák's New World Symphony (audio featured) premiered at Carnegie Hall in New York City.",
-    "link": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k"
+    "year": 1918,
+    "text": "About 1,000 demonstrators marched on Government House in Darwin, Australia, where they burned an effigy of Administrator John Gilruth and demanded his resignation.",
+    "link": "https://en.wikipedia.org/wiki/Darwin_rebellion"
    },
    {
-    "year": 1850,
-    "text": "Settlers of the Canterbury Association aboard Randolph and Charlotte Jane arrived to establish a colony at Christchurch, New Zealand.",
-    "link": "https://en.wikipedia.org/wiki/Canterbury_Association"
-   },
-   {
-    "year": 1707,
-    "text": "The last recorded eruption of Japan's Mount Fuji released some 800 million m3 (28 billion cu ft) of volcanic ash.",
-    "link": "https://en.wikipedia.org/wiki/H%C5%8Dei_eruption"
-   },
-   {
-    "year": 1689,
-    "text": "The Parliament of England enacted the Bill of Rights, setting out basic civil rights and later influencing other documents such as the U.S. Bill of Rights and the Universal Declaration of Human Rights.",
-    "link": "https://en.wikipedia.org/wiki/Parliament_of_England"
-   },
-   {
-    "year": 1653,
-    "text": "Oliver Cromwell became Lord Protector of the Commonwealth of England.",
-    "link": "https://en.wikipedia.org/wiki/Oliver_Cromwell"
+    "year": 1790,
+    "text": "The Aztec sun stone (pictured), now a modern symbol of Mexican culture, was excavated in the Zócalo, the main square of Mexico City.",
+    "link": "https://en.wikipedia.org/wiki/Aztec_sun_stone"
    }
   ]
  },
- "prepared_for": "2026-12-16",
- "candidates_today": 179,
+ "prepared_for": "2026-12-17",
+ "candidates_today": 182,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 4,
+  "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
-  "https://www.goodgoodgood.co/articles/rss.xml": 5,
-  "https://www.sciencedaily.com/rss/top/science.xml": 31,
-  "https://www.sciencedaily.com/rss/top/health.xml": 26,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 22,
+  "https://www.goodgoodgood.co/articles/rss.xml": 4,
+  "https://www.sciencedaily.com/rss/top/science.xml": 34,
+  "https://www.sciencedaily.com/rss/top/health.xml": 27,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 20,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 2,
+  "https://news.mit.edu/rss/research": 1,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 6,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 7,
+  "https://www.carbonbrief.org/feed": 8,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 26,
+  "https://www.pewresearch.org/feed/": 24,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 10,
-  "https://www.sciencedaily.com/rss/space_time.xml": 13,
-  "https://phys.org/rss-feed/space-news/": 30,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 6,
+  "https://www.sciencedaily.com/rss/space_time.xml": 12,
+  "https://phys.org/rss-feed/space-news/": 23,
   "https://www.technologyreview.com/feed/": 10
  },
  "errors": []
