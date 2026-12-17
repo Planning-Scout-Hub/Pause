@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:24+00:00",
+ "updated": "2026-12-17T18:30+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1096,26 +1096,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "Robots Learn Faster with New Memory",
-     "story": "Researchers have found a new way to help robots learn complex skills by teaching them to remember key details about their surroundings. This method uses large models to train smaller ones, making robots more reactive and resourceful. The approach converts videos and spatial data into a kind of muscle memory, allowing robots to plan their moves quickly. In early tests, this method shows promise in improving robot performance.",
-     "why": "This could mean that robots become more helpful and efficient in everyday tasks, like household chores or factory work. It might also lead to robots that can adapt more quickly to changing situations, making them more useful in a variety of settings.",
-     "topic": "Mind & Brain",
-     "src_title": "A new form of memory helps robots learn complex skills",
-     "source": "MIT News",
      "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-     "published": "2026-12-01",
-     "written_by": "ai"
+     "src_title": "A new form of memory helps robots learn complex skills",
+     "headline": "Robots Learn Faster with New Memory"
     },
     {
-     "headline": "New cryptography breakthrough announced",
-     "story": "A company called Anthropic has made a breakthrough in a type of cryptography that could help secure data against quantum computer attacks. This breakthrough is in an area called lattice cryptography, which uses high-dimensional grids to hide secrets. The company found a faster way to solve certain math problems, but only for very large key sizes. This discovery doesn't have immediate practical consequences for current security systems.",
-     "why": "This could mean that the systems we use to secure our data, like those in healthcare and finance, may be better protected against future quantum computer attacks. However, the impact of this breakthrough is not immediate and is still being developed.",
-     "topic": "AI & Tech",
-     "src_title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-     "source": "MIT Technology Review",
      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-     "published": "2026-12-01",
-     "written_by": "ai"
+     "src_title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+     "headline": "New cryptography breakthrough announced"
     }
    ],
    "word": {
@@ -2448,59 +2436,160 @@
      }
     ]
    }
+  },
+  "2026-12-18": {
+   "headline": "Vitamin B3 Helps Kids with Rare Disease",
+   "story": "Researchers found that high-dose vitamin B3 may help children with a rare genetic disorder survive serious complications from common illnesses. This disorder can cause sudden health declines, especially after infections like influenza or COVID-19. In early tests, some children who received high doses of vitamin B3 survived episodes of fever and infection. The disorder often appears after a child gets a routine illness, despite seeming healthy at birth.",
+   "why": "This discovery could mean new hope for treating a condition that was once considered largely untreatable, and might improve the chances of survival for children with this rare genetic disorder. It highlights the importance of recognizing the disorder and starting treatment early to prevent life-threatening complications.",
+   "topic": "Health",
+   "src_title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+   "published": "2026-12-17",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "New AI Training Method Improves Learning",
+     "story": "Researchers have found a new way to help artificial intelligence learn from data, even when that data is incorrect or misleading. They've developed a method called Reference-Guided Training, which uses a reference model to identify which examples are most important for the AI to focus on. This approach helps the AI learn more effectively and makes better predictions. In early tests, it showed promising results in image classification and forecasting tasks.",
+     "why": "This could mean that AI systems become more reliable and accurate in real-world situations, which could have a positive impact on our daily lives. It's a step towards making AI more effective at learning from imperfect data, which is common in many areas of life.",
+     "topic": "AI & Tech",
+     "src_title": "A new way to transfer knowledge between AI models by guiding learning priorities",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-knowledge-ai-priorities.html",
+     "published": "2026-12-16",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Cooling Planet with Sunlight Reflection",
+     "story": "Scientists are exploring an idea to cool the planet by reflecting sunlight back into space. This concept, called solar geoengineering, involves releasing tiny particles into the stratosphere to achieve this effect. These particles would need to be continually released to maintain the cooling effect. Researchers are looking into using this method to offset the warming caused by methane.",
+     "why": "This approach could potentially complement cuts in emissions to help mitigate the effects of global warming. It may be particularly useful for addressing the impact of short-lived greenhouse gases like methane.",
+     "topic": "Space",
+     "src_title": "Solar geoengineering could complement emissions cuts by temporarily offsetting methane warming",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-solar-geoengineering-complement-emissions-temporarily.html",
+     "published": "2026-12-16",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Hope",
+    "meaning": "New treatments bring hope for healthier lives, what brings you hope today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-18",
+    "events": [
+     {
+      "year": 2023,
+      "text": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
+      "link": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests"
+     },
+     {
+      "year": 1996,
+      "text": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
+      "link": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District"
+     },
+     {
+      "year": 1969,
+      "text": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
+      "link": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)"
+     },
+     {
+      "year": 1966,
+      "text": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
+      "link": "https://en.wikipedia.org/wiki/Epimetheus_(moon)"
+     },
+     {
+      "year": 1958,
+      "text": "The United States launched SCORE (rocket pictured), the world's first communications satellite.",
+      "link": "https://en.wikipedia.org/wiki/SCORE_(satellite)"
+     },
+     {
+      "year": 1932,
+      "text": "Playing indoors at Chicago Stadium on a modified American football field, the Chicago Bears defeated the Portsmouth Spartans in the first playoff game of the National Football League.",
+      "link": "https://en.wikipedia.org/wiki/Chicago_Stadium"
+     },
+     {
+      "year": 1913,
+      "text": "The Jew's Christmas, the first American film to include a rabbi as a character, was released.",
+      "link": "https://en.wikipedia.org/wiki/The_Jew's_Christmas"
+     },
+     {
+      "year": 1792,
+      "text": "Thomas Paine (depicted) was found guilty of seditious libel for the publication of the second part of his book Rights of Man.",
+      "link": "https://en.wikipedia.org/wiki/Thomas_Paine"
+     },
+     {
+      "year": 1499,
+      "text": "Muslims in Granada began a rebellion against their Castilian rulers in response to forced conversions to Catholicism.",
+      "link": "https://en.wikipedia.org/wiki/Granada"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-17",
+  "date": "12-18",
   "events": [
    {
-    "year": 2010,
-    "text": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
-    "link": "https://en.wikipedia.org/wiki/Arab_Spring"
+    "year": 2023,
+    "text": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
+    "link": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests"
    },
    {
-    "year": 1970,
-    "text": "Polish soldiers fired at workers (memorial pictured) emerging from trains in Gdynia, beginning the government's crackdown on mass anti-communist protests across the country.",
-    "link": "https://en.wikipedia.org/wiki/December_1970_protests_in_Poland"
+    "year": 1996,
+    "text": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
+    "link": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District"
    },
    {
-    "year": 1967,
-    "text": "Harold Holt, the prime minister of Australia, disappeared while swimming near Portsea, Victoria; his body was never recovered.",
-    "link": "https://en.wikipedia.org/wiki/Harold_Holt"
+    "year": 1969,
+    "text": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
+    "link": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)"
    },
    {
-    "year": 1948,
-    "text": "The Finnish Security Police was established to remove communist leadership from its predecessor, the State Police.",
-    "link": "https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service"
+    "year": 1966,
+    "text": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
+    "link": "https://en.wikipedia.org/wiki/Epimetheus_(moon)"
    },
    {
-    "year": 1945,
-    "text": "The modern flag of Kurdistan was raised for the first time in Mahabad, Iran.",
-    "link": "https://en.wikipedia.org/wiki/Flag_of_Kurdistan"
+    "year": 1958,
+    "text": "The United States launched SCORE (rocket pictured), the world's first communications satellite.",
+    "link": "https://en.wikipedia.org/wiki/SCORE_(satellite)"
    },
    {
-    "year": 1918,
-    "text": "About 1,000 demonstrators marched on Government House in Darwin, Australia, where they burned an effigy of Administrator John Gilruth and demanded his resignation.",
-    "link": "https://en.wikipedia.org/wiki/Darwin_rebellion"
+    "year": 1932,
+    "text": "Playing indoors at Chicago Stadium on a modified American football field, the Chicago Bears defeated the Portsmouth Spartans in the first playoff game of the National Football League.",
+    "link": "https://en.wikipedia.org/wiki/Chicago_Stadium"
    },
    {
-    "year": 1790,
-    "text": "The Aztec sun stone (pictured), now a modern symbol of Mexican culture, was excavated in the Zócalo, the main square of Mexico City.",
-    "link": "https://en.wikipedia.org/wiki/Aztec_sun_stone"
+    "year": 1913,
+    "text": "The Jew's Christmas, the first American film to include a rabbi as a character, was released.",
+    "link": "https://en.wikipedia.org/wiki/The_Jew's_Christmas"
+   },
+   {
+    "year": 1792,
+    "text": "Thomas Paine (depicted) was found guilty of seditious libel for the publication of the second part of his book Rights of Man.",
+    "link": "https://en.wikipedia.org/wiki/Thomas_Paine"
+   },
+   {
+    "year": 1499,
+    "text": "Muslims in Granada began a rebellion against their Castilian rulers in response to forced conversions to Catholicism.",
+    "link": "https://en.wikipedia.org/wiki/Granada"
    }
   ]
  },
- "prepared_for": "2026-12-17",
- "candidates_today": 182,
+ "prepared_for": "2026-12-18",
+ "candidates_today": 184,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 3,
+  "https://reasonstobecheerful.world/feed/": 4,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
   "https://www.goodgoodgood.co/articles/rss.xml": 4,
-  "https://www.sciencedaily.com/rss/top/science.xml": 34,
-  "https://www.sciencedaily.com/rss/top/health.xml": 27,
+  "https://www.sciencedaily.com/rss/top/science.xml": 35,
+  "https://www.sciencedaily.com/rss/top/health.xml": 25,
   "https://www.sciencedaily.com/rss/top/technology.xml": 20,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
@@ -2509,16 +2598,16 @@
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 7,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 5,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 8,
+  "https://www.carbonbrief.org/feed": 10,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 24,
+  "https://www.pewresearch.org/feed/": 27,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
   "https://www.sciencedaily.com/rss/mind_brain.xml": 6,
-  "https://www.sciencedaily.com/rss/space_time.xml": 12,
-  "https://phys.org/rss-feed/space-news/": 23,
+  "https://www.sciencedaily.com/rss/space_time.xml": 11,
+  "https://phys.org/rss-feed/space-news/": 28,
   "https://www.technologyreview.com/feed/": 10
  },
  "errors": []
