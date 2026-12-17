@@ -1,0 +1,30 @@
+{
+ "name": "guess-old-2026-12-17",
+ "slides": [
+  {"type": "cover", "tag": "CAN YOU GUESS?", "title": "How old are bread, music, stories and writing?", "size": 80,
+   "body": "4 human firsts. Pick A or B before you swipe.<br>Keep score!", "emoji": "🏺"},
+  {"type": "item", "num": "Q1", "title": "The oldest bread we know of was baked…",
+   "body": "<b>A)</b> soon after people started farming<br><b>B)</b> about 4,000 years before farming", "emoji": "🍞"},
+  {"type": "item", "num": "B!", "title": "Before farming even began",
+   "body": "Archaeologists found charred flatbread in a 14,400-year-old fireplace at Shubayqa 1 in north-eastern Jordan. Hunter-gatherers baked it from wild cereals.",
+   "source": "PNAS (2018)"},
+  {"type": "item", "num": "Q2", "title": "The oldest known musical instrument is about…",
+   "body": "<b>A)</b> 40,000 years old<br><b>B)</b> 4,000 years old", "emoji": "🎶"},
+  {"type": "item", "num": "A!", "title": "Around 40,000 years old",
+   "body": "A flute carved from a griffon vulture's bone, with five finger holes, was found in Hohle Fels cave in southern Germany.",
+   "source": "Nature (2009)"},
+  {"type": "item", "num": "Q3", "title": "The oldest known picture that tells a story is at least…",
+   "body": "<b>A)</b> 51,200 years old<br><b>B)</b> 5,120 years old", "emoji": "🎨"},
+  {"type": "item", "num": "A!", "title": "At least 51,200 years old",
+   "body": "In a cave on the Indonesian island of Sulawesi, painted human-like figures interact with a wild pig. Dated in 2024, it's the earliest known storytelling in art.",
+   "source": "Nature (2024)"},
+  {"type": "item", "num": "Q4", "title": "One of the earliest written texts anywhere records…",
+   "body": "<b>A)</b> a king's great victory<br><b>B)</b> beer handed out to workers", "emoji": "📜"},
+  {"type": "item", "num": "B!", "title": "Beer rations",
+   "body": "A clay tablet from southern Iraq, made around 3100 to 3000 BC, records beer given to workers as part of their daily rations.",
+   "source": "British Museum"},
+  {"type": "cta", "tag": "YOUR TURN", "title": "How many did you get right?",
+   "body": "Comment your score out of 4. And save this to try on a friend later.",
+   "box": "One mystery, one piece of good news and a quiet page to write. Every day, free. pauskit.com · link in bio"}
+ ]
+}

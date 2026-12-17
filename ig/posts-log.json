@@ -160,6 +160,16 @@
    "hook": "4 old puzzles nobody has quite solved",
    "cta": "comment the number + your answer + save",
    "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "carousel (can you guess? A/B quiz)",
+   "topic": "Guess how old: human firsts - bread before farming (Shubayqa 1, PNAS 2018), 40,000-year-old vulture-bone flute (Hohle Fels, Nature 2009), 51,200-year-old Sulawesi picture story (Nature 2024), early writing records beer rations (British Museum) - all from FACTS_SOURCED in daily.js",
+   "files": "ig/guess-old-2026-12-17-*.jpg",
+   "caption": "ig/specs/guess-old-2026-12-17.caption.txt",
+   "hook": "How old are bread, music, stories and writing?",
+   "cta": "comment your score out of 4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
   }
  ]
 }
