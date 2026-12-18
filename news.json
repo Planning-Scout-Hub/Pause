@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:30+00:00",
+ "updated": "2026-12-18T18:13+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1190,26 +1190,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "AI and Humans Work Together",
-     "story": "Companies are thinking about how to use AI to help with customer service. Some tasks might be handled by AI alone, while others might need a human involved. A deliberate choice is made about how to handle each task. For example, a chatbot might either walk a customer through changing their settings or make the change itself.",
-     "why": "This could mean better service for customers and more efficient work for humans. By finding the right balance between AI assistance and autonomy, companies can improve how they handle tasks and make decisions.",
-     "topic": "AI & Tech",
-     "src_title": "Building for two complementary modes of AI work",
-     "source": "MIT Technology Review",
      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-     "published": "2026-12-03",
-     "written_by": "ai"
+     "src_title": "Building for two complementary modes of AI work",
+     "headline": "AI and Humans Work Together"
     },
     {
-     "headline": "New Material Boosts Solar Energy Efficiency",
-     "story": "Scientists found a special semiconductor that absorbs sunlight well and reduces energy loss. This material could lead to more efficient solar panels. It challenges a fundamental limitation of solar energy by combining strong light absorption with slower energy loss. The discovery is based on a material with an unusual electronic structure.",
-     "why": "This could mean more efficient solar panels, which might help us generate more electricity from sunlight. It's early research, but it could pave the way for new solar energy technology.",
-     "topic": "Climate",
-     "src_title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
-     "source": "ScienceDaily",
      "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-     "published": "2026-12-02",
-     "written_by": "ai"
+     "src_title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+     "headline": "New Material Boosts Solar Energy Efficiency"
     }
    ],
    "word": {
@@ -2527,88 +2515,181 @@
      }
     ]
    }
+  },
+  "2026-12-19": {
+   "headline": "Amino Acid Shows Promise",
+   "story": "Researchers found that an amino acid called arginine can reduce the buildup of toxic proteins in the brain in animal models of Alzheimer's disease. This amino acid is naturally occurring and widely available as a dietary supplement. In early tests, arginine also suppressed inflammation and improved behavioral performance in these models. The results are based on studies with animal models, not humans.",
+   "why": "This could mean a simpler and more affordable way to combat Alzheimer's disease, which is a leading cause of dementia worldwide. If effective in humans, it might help slow the progression of the disease, but more research is needed.",
+   "topic": "Longevity",
+   "src_title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+   "published": "2026-12-15",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "NASA Funds Innovative Space Concepts",
+     "story": "NASA has chosen 11 projects to receive further funding for their innovative ideas, which could lead to breakthroughs in space exploration. These projects include concepts like radiation-protection therapy for astronauts and hopping robots to explore Saturn's moons. The projects have already shown promise in early stages and will receive up to $750,000 each to continue development. This funding will help them explore potential applications within and beyond NASA.",
+     "why": "This research could help advance human exploration and scientific discovery in space, and potentially lead to new technologies that improve our understanding of the universe. It's early research, but these ideas could one day transform future NASA missions and beyond.",
+     "topic": "Space",
+     "src_title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+     "source": "NASA",
+     "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+     "published": "2026-12-18",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI Models Made Smaller",
+     "story": "Researchers found a way to make AI models use less memory, which is helpful for devices with limited computing power. They developed a method called LARS that summarizes the models' calculations, making them more concise. This approach reduces memory usage, making it possible to run AI models on smaller devices. It's an improvement over existing techniques that try to reduce memory usage.",
+     "why": "This could mean that AI models can be used on smaller devices like smartphones or health wearables, allowing them to respond in real-time without running out of memory. It's a step towards making AI more efficient and usable on a wider range of devices.",
+     "topic": "Mind & Brain",
+     "src_title": "To adapt an AI model to a small device, keep its training notes concise",
+     "source": "MIT News",
+     "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+     "published": "2026-12-17",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Healing",
+    "meaning": "Like arginine, small helpers can aid healing, what soothes you today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-19",
+    "events": [
+     {
+      "year": 2013,
+      "text": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+      "link": "https://en.wikipedia.org/wiki/European_Space_Agency"
+     },
+     {
+      "year": 1997,
+      "text": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
+      "link": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+     },
+     {
+      "year": 1985,
+      "text": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
+      "link": "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435"
+     },
+     {
+      "year": 1984,
+      "text": "China and the United Kingdom signed the Sino-British Joint Declaration, agreeing to the transfer of sovereignty of Hong Kong to China on 1 July 1997.",
+      "link": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration"
+     },
+     {
+      "year": 1983,
+      "text": "The Jules Rimet Trophy (replica pictured), awarded to the winner of the FIFA World Cup, was stolen from the offices of the Brazilian Football Confederation.",
+      "link": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy"
+     },
+     {
+      "year": 1843,
+      "text": "A Christmas Carol, a novella by Charles Dickens about the miser Ebenezer Scrooge and his transformation after being visited by ghosts, was published.",
+      "link": "https://en.wikipedia.org/wiki/A_Christmas_Carol"
+     },
+     {
+      "year": 1828,
+      "text": "Nullification crisis: American vice president John C. Calhoun's South Carolina Exposition and Protest, written to protest the Tariff of Abominations, was presented to the South Carolina House of Representatives.",
+      "link": "https://en.wikipedia.org/wiki/Nullification_crisis"
+     },
+     {
+      "year": 1776,
+      "text": "Thomas Paine published the first of a series of pamphlets titled The American Crisis, opening with the line: \"These are the times that try men's souls.\"",
+      "link": "https://en.wikipedia.org/wiki/Thomas_Paine"
+     },
+     {
+      "year": 1154,
+      "text": "Henry II (depicted) was crowned king of England in Westminster Abbey, London.",
+      "link": "https://en.wikipedia.org/wiki/Henry_II_of_England"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-18",
+  "date": "12-19",
   "events": [
    {
-    "year": 2023,
-    "text": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
-    "link": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests"
+    "year": 2013,
+    "text": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+    "link": "https://en.wikipedia.org/wiki/European_Space_Agency"
    },
    {
-    "year": 1996,
-    "text": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
-    "link": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District"
+    "year": 1997,
+    "text": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
+    "link": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
    },
    {
-    "year": 1969,
-    "text": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
-    "link": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)"
+    "year": 1985,
+    "text": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
+    "link": "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435"
    },
    {
-    "year": 1966,
-    "text": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
-    "link": "https://en.wikipedia.org/wiki/Epimetheus_(moon)"
+    "year": 1984,
+    "text": "China and the United Kingdom signed the Sino-British Joint Declaration, agreeing to the transfer of sovereignty of Hong Kong to China on 1 July 1997.",
+    "link": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration"
    },
    {
-    "year": 1958,
-    "text": "The United States launched SCORE (rocket pictured), the world's first communications satellite.",
-    "link": "https://en.wikipedia.org/wiki/SCORE_(satellite)"
+    "year": 1983,
+    "text": "The Jules Rimet Trophy (replica pictured), awarded to the winner of the FIFA World Cup, was stolen from the offices of the Brazilian Football Confederation.",
+    "link": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy"
    },
    {
-    "year": 1932,
-    "text": "Playing indoors at Chicago Stadium on a modified American football field, the Chicago Bears defeated the Portsmouth Spartans in the first playoff game of the National Football League.",
-    "link": "https://en.wikipedia.org/wiki/Chicago_Stadium"
+    "year": 1843,
+    "text": "A Christmas Carol, a novella by Charles Dickens about the miser Ebenezer Scrooge and his transformation after being visited by ghosts, was published.",
+    "link": "https://en.wikipedia.org/wiki/A_Christmas_Carol"
    },
    {
-    "year": 1913,
-    "text": "The Jew's Christmas, the first American film to include a rabbi as a character, was released.",
-    "link": "https://en.wikipedia.org/wiki/The_Jew's_Christmas"
+    "year": 1828,
+    "text": "Nullification crisis: American vice president John C. Calhoun's South Carolina Exposition and Protest, written to protest the Tariff of Abominations, was presented to the South Carolina House of Representatives.",
+    "link": "https://en.wikipedia.org/wiki/Nullification_crisis"
    },
    {
-    "year": 1792,
-    "text": "Thomas Paine (depicted) was found guilty of seditious libel for the publication of the second part of his book Rights of Man.",
+    "year": 1776,
+    "text": "Thomas Paine published the first of a series of pamphlets titled The American Crisis, opening with the line: \"These are the times that try men's souls.\"",
     "link": "https://en.wikipedia.org/wiki/Thomas_Paine"
    },
    {
-    "year": 1499,
-    "text": "Muslims in Granada began a rebellion against their Castilian rulers in response to forced conversions to Catholicism.",
-    "link": "https://en.wikipedia.org/wiki/Granada"
+    "year": 1154,
+    "text": "Henry II (depicted) was crowned king of England in Westminster Abbey, London.",
+    "link": "https://en.wikipedia.org/wiki/Henry_II_of_England"
    }
   ]
  },
- "prepared_for": "2026-12-18",
- "candidates_today": 184,
+ "prepared_for": "2026-12-19",
+ "candidates_today": 171,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 4,
+  "https://reasonstobecheerful.world/feed/": 5,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 4,
-  "https://www.goodgoodgood.co/articles/rss.xml": 4,
-  "https://www.sciencedaily.com/rss/top/science.xml": 35,
-  "https://www.sciencedaily.com/rss/top/health.xml": 25,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 20,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
+  "https://www.goodgoodgood.co/articles/rss.xml": 5,
+  "https://www.sciencedaily.com/rss/top/science.xml": 34,
+  "https://www.sciencedaily.com/rss/top/health.xml": 27,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 21,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 1,
+  "https://techxplore.com/rss-feed/breaking/": "failed: URLError",
+  "https://news.mit.edu/rss/research": 3,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 7,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 9,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 5,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 10,
+  "https://www.carbonbrief.org/feed": 11,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 27,
+  "https://www.pewresearch.org/feed/": 22,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 6,
-  "https://www.sciencedaily.com/rss/space_time.xml": 11,
-  "https://phys.org/rss-feed/space-news/": 28,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 7,
+  "https://www.sciencedaily.com/rss/space_time.xml": 9,
+  "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
- "errors": []
+ "errors": [
+  "Tech Xplore: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+ ]
 }
