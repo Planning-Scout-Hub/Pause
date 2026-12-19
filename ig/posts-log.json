@@ -170,6 +170,16 @@
    "hook": "How old are bread, music, stories and writing?",
    "cta": "comment your score out of 4 + save",
    "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-19",
+   "format": "carousel (food for thought: science mysteries)",
+   "topic": "4 night-sky mysteries for the winter solstice (21 Dec 2026, Royal Museums Greenwich): Olbers' paradox (Olbers 1823, Poe 1848), Wow! signal (Big Ear 1977; Méndez et al. 2024), Fermi's question (1950), Hubble tension (Riess et al., JWST 2024) - all from mysteries.js",
+   "files": "ig/nightsky-2026-12-19-*.jpg",
+   "caption": "ig/specs/nightsky-2026-12-19.caption.txt",
+   "hook": "4 mysteries for the longest night of the year",
+   "cta": "comment the number 1-4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
   }
  ]
 }
