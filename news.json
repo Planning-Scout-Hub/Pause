@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:43+00:00",
+ "updated": "2026-12-20T17:51+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1353,26 +1353,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "PVC Plastic Converted into Engine Lubricants",
-     "story": "Chemical engineers have found a way to turn polyvinyl chloride, a hard-to-recycle plastic, into a key component in engine oil. This process involves heating the plastic in a solvent with other chemicals to create a thick oil that can be processed into lubricant. The plastic used is the kind found in household items like plumbing and credit cards. This breakthrough could help reduce plastic waste and produce a valuable material in a more environmentally friendly way.",
-     "why": "This research could help address two environmental challenges: reducing long-lived plastic waste and producing industrial materials with less environmental impact. It could also provide a more sustainable way to meet the growing demand for lubricants like engine oil.",
-     "topic": "AI & Tech",
-     "src_title": "Hard to Recycle PVC Plastic Turned into Valuable Engine Lubricants",
-     "source": "Good News Network",
      "link": "https://www.goodnewsnetwork.org/hard-to-recycle-pvc-plastic-turned-into-valuable-engine-lubricants/",
-     "published": "2026-12-03",
-     "written_by": "ai"
+     "src_title": "Hard to Recycle PVC Plastic Turned into Valuable Engine Lubricants",
+     "headline": "PVC Plastic Converted into Engine Lubricants"
     },
     {
-     "headline": "AI Model Detects Emerging Risks Online",
-     "story": "A research team has developed an AI technology that can detect when an online account's behavior changes, even if it was previously used for legitimate transactions. This technology addresses a limitation of existing AI models that rely too heavily on past behavior. It can recognize new warning signs that may indicate fraud or other risks. The team tested this technology and found it improved performance in detecting these changes.",
-     "why": "This could help authorities and online platforms respond more quickly to fraud and the spread of misinformation, making the internet a safer place. It's a step towards better online security and protection against emerging risks.",
-     "topic": "AI & Tech",
-     "src_title": "Legitimate yesterday, fraudulent today: New AI model detects emerging risks",
-     "source": "Tech Xplore",
      "link": "https://techxplore.com/news/2026-12-legitimate-yesterday-fraudulent-today-ai.html",
-     "published": "2026-12-03",
-     "written_by": "ai"
+     "src_title": "Legitimate yesterday, fraudulent today: New AI model detects emerging risks",
+     "headline": "AI Model Detects Emerging Risks Online"
     }
    ],
    "word": {
@@ -2685,90 +2673,209 @@
      }
     ]
    }
+  },
+  "2026-12-21": {
+   "headline": "AI Helps Create Biology Theories",
+   "story": "A company called Anthropic used its AI model to generate hundreds of biological hypotheses. These hypotheses are ideas that can be tested, and the company is offering grants to scientists to help test them. The hypotheses were created by analyzing public genomics data and include ideas about various living things. Experimental testing of these hypotheses has already begun.",
+   "why": "This could lead to new discoveries in biology, which might help us better understand living things and potentially lead to new advancements. The company is seeking help from outside scientists to test these hypotheses, which could accelerate the validation process.",
+   "topic": "AI & Tech",
+   "src_title": "Anthropic offers up to $100 million in grants to help test hundreds of biology 'conjectures'",
+   "source": "Tech Xplore",
+   "link": "https://techxplore.com/news/2026-12-anthropic-million-grants-hundreds-biology.html",
+   "published": "2026-12-18",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "AI improves at spotting rare genetic disorders",
+     "story": "Researchers found that artificial intelligence can help doctors diagnose rare genetic diseases more accurately when it's trained on data from diverse ancestral backgrounds. This is because many AI systems were developed using data from mostly European or Western populations, which can lead to less accurate diagnoses for people from other backgrounds. In early tests, training the AI on more diverse data improved its accuracy. The AI tool can suggest possible diagnoses, but doesn't replace clinical assessments or genetic testing.",
+     "why": "This could mean more accurate diagnoses for people with rare genetic disorders, regardless of their ancestral background. It highlights the importance of diverse patient data in developing effective AI systems for healthcare.",
+     "topic": "Demographics",
+     "src_title": "Global patient data helps AI spot rare genetic disorders more accurately",
+     "source": "Medical Xpress",
+     "link": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+     "published": "2026-12-19",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Robotic Fish Swims Faster",
+     "story": "A soft robotic fish with a special skin made of tough-yet-flexible hydrogel can swim faster and more efficiently. This material allows the robot to bend and generate thrust without needing hinges. In tests, it outperformed robots with rigid bodies or soft tails. The robotic fish was able to swim faster and generate more thrust than other swimming machines.",
+     "why": "This development could lead to untethered robots that can swim longer distances, which may have practical applications in the future. The use of hydrogel in robotics provides a unique combination of flexibility and mechanical robustness.",
+     "topic": "Mind & Brain",
+     "src_title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-tough-hydrogels-soft-robotic-fish.html",
+     "published": "2026-12-18",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Discover",
+    "meaning": "Like scientists, explore new ideas today.",
+    "theme": "Curiosity",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-21",
+    "events": [
+     {
+      "year": 2018,
+      "text": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
+      "link": "https://en.wikipedia.org/wiki/Special_Boat_Service"
+     },
+     {
+      "year": 2012,
+      "text": "Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
+      "link": "https://en.wikipedia.org/wiki/Maya_civilization"
+     },
+     {
+      "year": 1995,
+      "text": "In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
+      "link": "https://en.wikipedia.org/wiki/Oslo_II_Accord"
+     },
+     {
+      "year": 1994,
+      "text": "Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
+      "link": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl"
+     },
+     {
+      "year": 1988,
+      "text": "The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.",
+      "link": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya"
+     },
+     {
+      "year": 1968,
+      "text": "Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.",
+      "link": "https://en.wikipedia.org/wiki/Apollo_8"
+     },
+     {
+      "year": 1965,
+      "text": "The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination.",
+      "link": "https://en.wikipedia.org/wiki/United_Nations"
+     },
+     {
+      "year": 1937,
+      "text": "Snow White and the Seven Dwarfs, the first full-length cel-animated feature in film history, premiered at the Carthay Circle Theatre in Los Angeles.",
+      "link": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)"
+     },
+     {
+      "year": 1934,
+      "text": "Lieutenant Kijé, the first film composition by Sergei Prokofiev (pictured), premiered.",
+      "link": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)"
+     },
+     {
+      "year": 1923,
+      "text": "Nepal and the United Kingdom signed the first treaty that defined the international status of Nepal as an independent and a sovereign nation.",
+      "link": "https://en.wikipedia.org/wiki/Nepal%E2%80%93Britain_Treaty_of_1923"
+     },
+     {
+      "year": 1911,
+      "text": "Moscow's Cathedral of the Immaculate Conception was consecrated.",
+      "link": "https://en.wikipedia.org/wiki/Cathedral_of_the_Immaculate_Conception_(Moscow)"
+     },
+     {
+      "year": 1879,
+      "text": "Henrik Ibsen's play A Doll's House premiered at the Royal Danish Theatre in Copenhagen, Denmark, with Betty Hennings in the role of Nora Helmer (pictured).",
+      "link": "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-20",
+  "date": "12-21",
   "events": [
    {
-    "year": 2007,
-    "text": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
-    "link": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+    "year": 2018,
+    "text": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
+    "link": "https://en.wikipedia.org/wiki/Special_Boat_Service"
    },
    {
-    "year": 2004,
-    "text": "£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.",
-    "link": "https://en.wikipedia.org/wiki/Northern_Bank_robbery"
+    "year": 2012,
+    "text": "Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
+    "link": "https://en.wikipedia.org/wiki/Maya_civilization"
    },
    {
-    "year": 1999,
-    "text": "Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.",
-    "link": "https://en.wikipedia.org/wiki/Handover_of_Macau"
+    "year": 1995,
+    "text": "In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
+    "link": "https://en.wikipedia.org/wiki/Oslo_II_Accord"
    },
    {
-    "year": 1984,
-    "text": "Twelve-year-old Jonelle Matthews disappeared from her home in Greeley, Colorado; her body was not discovered until 2019.",
-    "link": "https://en.wikipedia.org/wiki/Murder_of_Jonelle_Matthews"
+    "year": 1994,
+    "text": "Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
+    "link": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl"
    },
    {
-    "year": 1980,
-    "text": "NBC aired the American football match between the New York Jets and the Miami Dolphins without announcers.",
-    "link": "https://en.wikipedia.org/wiki/NBC"
+    "year": 1988,
+    "text": "The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.",
+    "link": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya"
    },
    {
-    "year": 1951,
-    "text": "Experimental Breeder Reactor I (EBR-I) near Arco, Idaho, U.S., became the world's first operating nuclear power plant, generating electricity to turn on four 200-watt light bulbs (pictured).",
-    "link": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
+    "year": 1968,
+    "text": "Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.",
+    "link": "https://en.wikipedia.org/wiki/Apollo_8"
    },
    {
-    "year": 1940,
-    "text": "The superhero Captain America made his first published appearance in the comic book Captain America Comics #1.",
-    "link": "https://en.wikipedia.org/wiki/Captain_America"
+    "year": 1965,
+    "text": "The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination.",
+    "link": "https://en.wikipedia.org/wiki/United_Nations"
    },
    {
-    "year": 1334,
-    "text": "Cardinal Jacques Fournier, a Cistercian monk, was elected Pope Benedict XII.",
-    "link": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
+    "year": 1937,
+    "text": "Snow White and the Seven Dwarfs, the first full-length cel-animated feature in film history, premiered at the Carthay Circle Theatre in Los Angeles.",
+    "link": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)"
    },
    {
-    "year": 1248,
-    "text": "Attempting to form an alliance with the Mongol Empire, Louis IX of France met with two of their envoys while en route to the Seventh Crusade.",
-    "link": "https://en.wikipedia.org/wiki/Franco-Mongol_alliance"
+    "year": 1934,
+    "text": "Lieutenant Kijé, the first film composition by Sergei Prokofiev (pictured), premiered.",
+    "link": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)"
+   },
+   {
+    "year": 1923,
+    "text": "Nepal and the United Kingdom signed the first treaty that defined the international status of Nepal as an independent and a sovereign nation.",
+    "link": "https://en.wikipedia.org/wiki/Nepal%E2%80%93Britain_Treaty_of_1923"
+   },
+   {
+    "year": 1911,
+    "text": "Moscow's Cathedral of the Immaculate Conception was consecrated.",
+    "link": "https://en.wikipedia.org/wiki/Cathedral_of_the_Immaculate_Conception_(Moscow)"
+   },
+   {
+    "year": 1879,
+    "text": "Henrik Ibsen's play A Doll's House premiered at the Royal Danish Theatre in Copenhagen, Denmark, with Betty Hennings in the role of Nora Helmer (pictured).",
+    "link": "https://en.wikipedia.org/wiki/Henrik_Ibsen"
    }
   ]
  },
- "prepared_for": "2026-12-20",
- "candidates_today": 171,
+ "prepared_for": "2026-12-21",
+ "candidates_today": 184,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 4,
+  "https://reasonstobecheerful.world/feed/": 3,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 3,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 2,
-  "https://www.goodgoodgood.co/articles/rss.xml": 8,
-  "https://www.sciencedaily.com/rss/top/science.xml": 30,
-  "https://www.sciencedaily.com/rss/top/health.xml": 20,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 17,
+  "https://www.goodgoodgood.co/articles/rss.xml": 7,
+  "https://www.sciencedaily.com/rss/top/science.xml": 22,
+  "https://www.sciencedaily.com/rss/top/health.xml": 16,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 12,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": "failed: URLError",
+  "https://techxplore.com/rss-feed/breaking/": 30,
   "https://news.mit.edu/rss/research": 4,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 5,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 5,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 6,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 4,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 9,
+  "https://www.carbonbrief.org/feed": 8,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 23,
+  "https://www.pewresearch.org/feed/": 19,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 4,
-  "https://www.sciencedaily.com/rss/space_time.xml": 7,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 3,
+  "https://www.sciencedaily.com/rss/space_time.xml": 5,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
- "errors": [
-  "Tech Xplore: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
- ]
+ "errors": []
 }
