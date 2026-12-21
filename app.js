@@ -45,6 +45,9 @@ const K = {
   astro: "pause_astro", demoUser: "pause_demo_user", demoEntries: "pause_demo_entries", demoProfile: "pause_demo_profile",
   lastUser: "pause_last_user", savedAt: "pause_saved_at", newsSeen: "pause_news_seen", newsUsed: "pause_news_used", writeMode: "pause_write_mode",
 };
+// A first visit on this device: checked before the app saves anything (no closed welcome, no account session, no earlier settings)
+const FIRST_VISIT = (() => { try { return !Object.keys(localStorage).some((k) => k === "pk_welcome_done" || k === "pk_seen_features" || k === "pk_sections" || k.startsWith("pause_") || k.startsWith("sb-")); } catch { return false; } })();
+if (FIRST_VISIT) store.set(K.astro, false); // astrology is opt-in for new visitors
 const inkKey = (date) => "ink:" + date; // handwritten page drafts live in IndexedDB (localdb.js), one per day
 try { navigator.storage?.persist?.(); } catch { /* ignore */ }
 
@@ -1671,9 +1674,7 @@ Sections.connectAccount({
   setAstro: (on) => api.setAstro(on),
 });
 (() => { // brand-new visitors start with everything marked as seen; regular visitors get a one-line note about new things
-  let fresh = false; // nothing from earlier visits on this device (no welcome closed, no account session, no drafts or settings)
-  try { fresh = !Object.keys(localStorage).some((k) => k === "pk_welcome_done" || k === "pk_seen_features" || k.startsWith("pause_") || k.startsWith("sb-")); } catch { /* ignore */ }
-  if (fresh) { Sections.markAllSeen(); store.set(K.astro, false); } // astrology is opt-in for new visitors
+  if (FIRST_VISIT) Sections.markAllSeen();
   Sections.showWhatsNew(() => { openSettings(); $("#setSections").classList.add("pulse"); setTimeout(() => $("#setSections").classList.remove("pulse"), 2500); });
 })();
 initNearby({ today: () => TODAY, track, openSettings, rerender: () => renderNearby(viewISO), isOn: Sections.isOn });
