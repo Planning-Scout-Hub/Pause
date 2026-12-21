@@ -27,21 +27,21 @@ export const SECTIONS = [
   ["plants", "🌿", "Plants & fungi near you", "What's flowering, fruiting or popping up near you right now", "around", false],
   ["space", "🪐", "Space", "NASA's astronomy picture of the day, explained", "curious", false],
   ["history", "🏺", "History's curiosities", "Strange, surprising and controversial moments from the past", "curious", false],
-  ["ancient", "🔥", "Ancient humans", "How our ancestors lived, hunted, built and survived", "curious", false],
-  ["countries", "🗺", "Countries & cultures", "Quirky places, customs and traditions around the world", "curious", false],
-  ["science", "🔬", "Science", "Discoveries, experiments and the scientists behind them", "curious", false],
-  ["body", "🫀", "Body & medicine", "The odd and amazing things the human body does", "curious", false],
+  ["past", "🔥", "How People Used to Live", "From ancient Egypt to 1800: how people slept, ate, loved, healed and travelled", "curious", false],
+  ["countries", "🗺", "Countries & cultures", "Surprising, shocking and curious things about countries", "curious", false],
+  ["science", "🔬", "Science", "Mind-blowing science, explained simply", "curious", false],
+  ["body", "🫀", "Body & medicine", "How your body works, and what science says is good for it", "curious", false],
   ["animals", "🐾", "Animal kingdom", "Wild facts about animals and plants worldwide", "curious", false],
-  ["mysteries", "🕯", "Mysteries & dark history", "Unexplained events, disasters and strange cases", "curious", false],
-  ["myths", "🐉", "Myths & legends", "Folklore, gods, monsters and superstitions", "curious", false],
-  ["inventions", "⚙", "Inventions & tech", "Machines, gadgets and how things came to be", "curious", false],
+  ["mysteries", "🕯", "Mysteries", "Vanished explorers, lost ships and planes, discoveries that don't add up", "curious", false],
+  ["myths", "🐉", "Myths & legends", "The funniest and strangest stories people told", "curious", false],
+  ["inventions", "⚙", "Inventions & tech", "The surprising stories behind everyday inventions", "curious", false],
   ["food", "🍜", "Food & drink", "The surprising stories behind what we eat", "curious", false],
   ["words", "💬", "Words & languages", "Where words, names and languages come from", "curious", false],
   ["movies", "🎬", "Movies & TV", "Behind-the-scenes surprises from the screen", "curious", false],
-  ["music", "🎵", "Music", "Songs, musicians and instruments with a story", "curious", false],
-  ["books", "📚", "Books & writers", "Literature, poets and the lives of authors", "curious", false],
+  ["music", "🎵", "Music", "Music history, instruments, creativity and the music industry", "curious", false],
+  ["books", "📚", "Books worth reading", "One acclaimed book a day: what it's about and who it's for", "curious", false],
   ["art", "🎨", "Art & architecture", "Paintings, buildings and the people who made them", "curious", false],
-  ["games", "🎮", "Games", "Video games, board games, toys and puzzles", "curious", false],
+  ["games", "🎮", "Games", "Gaming history, big launches, updates and what's coming", "curious", false],
   ["sport", "🏅", "Sport", "Odd records and unlikely stories from sport", "curious", false],
 ].map(([key, icon, name, blurb, group, def]) => ({ key, icon, name, blurb, group, def }));
 export const TOPIC_KEYS = SECTIONS.filter((s) => s.group === "curious" && s.key !== "space").map((s) => s.key);
@@ -58,7 +58,9 @@ export function connectAccount(a) { account = { ...account, ...a }; }
 
 export function defaults() { return Object.fromEntries(SECTIONS.map((s) => [s.key, s.def])); }
 export function prefs() {
-  const p = { ...defaults(), ...(ls.get(KEY) || {}), ...(account.get() || {}) };
+  const saved = { ...(ls.get(KEY) || {}), ...(account.get() || {}) };
+  for (const [from, to] of [["ancient", "past"]]) if (saved[from] !== undefined && saved[to] === undefined) saved[to] = saved[from]; // renamed sections
+  const p = { ...defaults(), ...saved };
   p.sky = account.astro();
   return p;
 }

@@ -28,24 +28,16 @@ SORT_PER_RUN = int(os.environ.get("SORT_PER_RUN", "800"))
 BATCH = 20
 MIN_SCORE = 3
 
+# Only these sections use Wikipedia's "Did you know" facts. The others (How People Used to Live, Countries,
+# Science, Body & medicine, Mysteries, Myths, Inventions, Music, Books, Games) are hand-written in curated.js.
 TOPICS = {
     "history": "curious, surprising or controversial events and people from history (roughly the last 2,000 years)",
-    "ancient": "prehistoric and ancient people: archaeology, early humans, how ancient people lived and survived",
-    "countries": "countries, cities, places and their customs, traditions and quirks",
-    "science": "science: physics, chemistry, earth science, maths, experiments, scientists",
-    "body": "the human body, medicine, health, human biology",
     "animals": "animals, plants, fungi and nature anywhere in the world",
     "movies": "films, television, actors and film-making",
-    "music": "music, songs, musicians, instruments",
-    "books": "books, literature, writers, poetry, comics",
     "art": "art, painting, sculpture, architecture, buildings, design, photography",
     "food": "food, drink, cooking, restaurants, recipes",
     "words": "words, names, languages, writing systems",
-    "myths": "myths, legends, folklore, religion stories, superstitions",
-    "inventions": "inventions, technology, engineering, ships, trains, cars, planes, computers",
-    "games": "video games, board games, card games, toys, puzzles",
     "sport": "sport and athletes",
-    "mysteries": "mysteries, unexplained events, disasters, crimes and dark history",
 }
 
 
@@ -188,6 +180,9 @@ def call_model(prompt, max_tokens=700):
 
 
 def sort_hooks(pool):
+    for h in pool["hooks"]:
+        if "topic" in h and h["topic"] not in TOPICS and h["topic"] != "none":
+            h.pop("topic", None); h.pop("score", None)
     todo = [h for h in pool["hooks"] if "topic" not in h]
     todo.sort(key=lambda h: h["month"], reverse=True)  # newest first
     todo = todo[:SORT_PER_RUN]

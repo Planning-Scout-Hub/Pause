@@ -103,7 +103,7 @@ const PLANTISH = ["Plantae", "Fungi"];
 
 async function getStandouts(place, month) {
   const key = `${r2(place.lat)},${r2(place.lon)},${month}`, c = store.get(K.nat);
-  if (c && c.v === 2 && c.key === key && Date.now() - c.at < 7 * 864e5) return c.list;
+  if (c && c.v === 3 && c.key === key && Date.now() - c.at < 7 * 864e5) return c.list;
   placeQ = { lat: r2(place.lat), lon: r2(place.lon) };
   const now = await inat("observations/species_counts", { month, per_page: 100 });
   const rows = (now.results || []).filter((x) => x.taxon && x.taxon.rank === "species" && x.taxon.name !== "Homo sapiens");
@@ -111,13 +111,13 @@ async function getStandouts(place, month) {
   const all = await inat("observations/species_counts", { taxon_id: rows.map((x) => x.taxon.id).join(","), per_page: 100 });
   const year = Object.fromEntries((all.results || []).map((x) => [x.taxon.id, x.count]));
   const sumNow = rows.reduce((a, x) => a + x.count, 0), sumYear = rows.reduce((a, x) => a + (year[x.taxon.id] || x.count), 0);
-  const list = rows.filter((x) => x.count >= 4).map((x) => ({
+  const list = rows.filter((x) => x.count >= (x.taxon.iconic_taxon_name === "Mammalia" ? 1 : 4)).map((x) => ({
     id: x.taxon.id, count: x.count, sci: x.taxon.name, name: cap(x.taxon.preferred_common_name || x.taxon.name), group: x.taxon.iconic_taxon_name || "",
     wiki: (x.taxon.wikipedia_url || "").replace(/^http:/, "https:"),
     photo: x.taxon.default_photo?.license_code ? { url: x.taxon.default_photo.square_url, by: x.taxon.default_photo.attribution } : null,
     lift: (x.count / sumNow) / ((year[x.taxon.id] || x.count) / sumYear),
   })).sort((a, b) => b.lift - a.lift);
-  store.set(K.nat, { v: 2, key, at: Date.now(), list });
+  store.set(K.nat, { v: 3, key, at: Date.now(), list });
   return list;
 }
 
@@ -129,9 +129,9 @@ function monthsText(ms) {
   const nm = (m) => MONTHS[m - 1].slice(0, 3);
   return runs.map(([a, b]) => (a === b ? MONTHS[a - 1] : `${nm(a)}–${nm(b)}`)).join(" and ");
 }
-const STAGE = { Flowering: "In flower right now", Fruiting: "Fruiting right now", "Flower Budding": "In bud right now",
-  Larva: "Mostly seen as larvae (the young stage) this month", Pupa: "Mostly seen as pupae this month", Egg: "Mostly seen as eggs this month",
-  Juvenile: "Lots of young ones this month", Nymph: "Mostly seen as nymphs (the young stage) this month" };
+const STAGE = { Flowering: "in flower", Fruiting: "fruiting", "Flower Budding": "in bud",
+  Larva: "mostly seen as larvae (the young stage)", Pupa: "mostly seen as pupae", Egg: "mostly seen as eggs",
+  Juvenile: "lots of young ones about", Nymph: "mostly seen as nymphs (the young stage)" };
 async function whatNow(t, month) {
   const out = [];
   try {
@@ -139,7 +139,7 @@ async function whatNow(t, month) {
     const m = h.results?.month_of_year || {}, tot = Object.values(m).reduce((a, b) => a + b, 0);
     if (tot >= 12) {
       const peak = Object.keys(m).map(Number).filter((k) => m[k] >= 1.5 * tot / 12);
-      if (peak.length && peak.length <= 6 && peak.includes(month)) out.push(`Seasonal: people here spot it mostly in ${monthsText(peak.sort((a, b) => a - b))}, so now is its time.`);
+      if (peak.length && peak.length <= 6 && peak.includes(month)) out.push(`it's in season here: people spot it mostly in ${monthsText(peak.sort((a, b) => a - b))}.`);
     }
   } catch { /* optional */ }
   try {
@@ -150,7 +150,7 @@ async function whatNow(t, month) {
       if (r.controlled_attribute?.label !== (PLANTISH.includes(t.group) ? "Flowers and Fruits" : "Life Stage")) continue;
       total += n; if (STAGE[label] && (!best || n > best.n)) best = { label, n };
     }
-    if (best && best.n >= 5 && best.n >= total * 0.5) out.push(`${STAGE[best.label]}: ${Math.round(100 * best.n / total)}% of this month's photos near here show it.`);
+    if (best && best.n >= 5 && best.n >= total * 0.5) out.push(`${STAGE[best.label]} (${Math.round(100 * best.n / total)}% of this month's photos near here show it).`);
   } catch { /* optional */ }
   return out;
 }
@@ -189,17 +189,50 @@ async function funFact(t, month, lat) {
   } catch { return null; }
 }
 
+// What common European mammals are doing in each month (northern hemisphere; checked against Wikipedia)
+const MAMMAL_SEASONS = {
+  "Sus scrofa": [[[11, 12, 1], "Mating season (the rut): males roam widely and fight rivals, so wild boar are on the move."]],
+  "Vulpes vulpes": [[[12, 1, 2], "Mating season: on winter nights you may hear vixens' eerie screams as foxes look for partners."]],
+  "Erinaceus europaeus": [[[11, 12, 1, 2, 3], "Hibernating: hedgehogs sleep through the cold months, so any sighting now is special."]],
+  "Sciurus vulgaris": [[[12, 1, 2], "It doesn't hibernate: it lives off nuts and seeds it hid in autumn, and late winter brings mating chases through the trees."]],
+  "Meles meles": [[[1, 2, 3], "Cub season: badger cubs are born underground in late winter, thanks to a pause in pregnancy called delayed implantation."]],
+  "Capreolus capreolus": [[[11, 12], "Bucks are shedding their antlers and will grow new ones over the winter."], [[7, 8], "Rutting season: bucks chase does in circles through the summer meadows."]],
+  "Cervus elaphus": [[[9, 10], "Rutting season: stags roar to warn off rivals and win females."]],
+  "Pipistrellus pipistrellus": [[[11, 12, 1, 2, 3], "Hibernating: these tiny bats spend the cold months tucked away in buildings and trees."]],
+  "Oryctolagus cuniculus": [[[2, 3, 4, 5, 6, 7, 8], "Breeding season: rabbits can raise several litters in one year."]],
+};
+function mammalNow(t, month, lat) {
+  const m = lat >= 0 ? month : ((month + 5) % 12) + 1;
+  const hit = (MAMMAL_SEASONS[t.sci] || []).find(([ms]) => ms.includes(m));
+  return hit ? hit[1] : null;
+}
+
 async function dayPicks(place, iso, plants) {
   const month = +iso.slice(5, 7), ck = `pk_nat_day_${plants ? "p" : "a"}`, key = `${r2(place.lat)},${r2(place.lon)},${iso}`;
   const c = store.get(ck);
-  if (c && c.v === 3 && c.key === key) return c.items;
+  if (c && c.v === 4 && c.key === key) return c.items;
   placeQ = { lat: r2(place.lat), lon: r2(place.lon) };
   const list = (await getStandouts(place, month)).filter((x) => PLANTISH.includes(x.group) === plants);
-  const top = list.slice(0, 12), n = dayNum(iso), picks = [];
-  for (let i = 0; picks.length < 5 && i < top.length; i++) picks.push(top[(n * 3 + i) % top.length]);
-  const all = await Promise.all(picks.map(async (t) => ({ ...t, now: await whatNow(t, month), fun: await funFact(t, month, place.lat) })));
-  const items = all.map((x, i) => ({ x, i, s: x.now.length * 2 + (x.fun ? 2 : 0) })).sort((a, b) => b.s - a.s || a.i - b.i).slice(0, 3).map((o) => o.x);
-  store.set(ck, { v: 3, key, items });
+  const n = dayNum(iso), picks = [];
+  if (!plants) {
+    // Mostly mammals: up to 3, those with something seasonal to tell first, then the most seen; rotate daily
+    const mam = list.filter((x) => x.group === "Mammalia").sort((a, b) => (mammalNow(b, month, place.lat) ? 1 : 0) - (mammalNow(a, month, place.lat) ? 1 : 0) || b.count - a.count).slice(0, 8);
+    for (let i = 0; picks.length < Math.min(3, mam.length) && i < mam.length; i++) picks.push(mam[(n + i) % mam.length]);
+    const others = list.filter((x) => x.group !== "Mammalia" && x.count >= 4).slice(0, 12);
+    for (let i = 0; picks.length < (mam.length >= 3 ? 4 : 5) && i < others.length; i++) picks.push(others[(n * 3 + i) % others.length]);
+  } else {
+    const top = list.slice(0, 12);
+    for (let i = 0; picks.length < 5 && i < top.length; i++) picks.push(top[(n * 3 + i) % top.length]);
+  }
+  const all = await Promise.all(picks.map(async (t) => {
+    const season = t.group === "Mammalia" ? mammalNow(t, month, place.lat) : null;
+    const now = season ? [season] : await whatNow(t, month);
+    return { ...t, now, seasonSrc: !!season, fun: await funFact(t, month, place.lat) };
+  }));
+  // keep 3, mammals first; within each group, the ones with the most to say
+  const items = all.map((x, i) => ({ x, i, s: (x.group === "Mammalia" ? 10 : 0) + x.now.length * 2 + (x.fun ? 2 : 0) }))
+    .sort((a, b) => b.s - a.s || a.i - b.i).slice(0, 3).map((o) => o.x);
+  store.set(ck, { v: 4, key, items });
   return items;
 }
 async function getRecent(place, todayISO) {
@@ -268,7 +301,7 @@ function speciesCard(s) {
   return el("div", { className: "sp" },
     s.photo ? el("img", { src: s.photo.url, alt: s.name, loading: "lazy", width: 64, height: 64, title: s.photo.by }) : el("span", { className: "sp-ph", textContent: PLANTISH.includes(s.group) ? "🌿" : s.group === "Aves" ? "🐦" : "🐾" }),
     el("div", {}, el("b", { textContent: s.name }), " ", el("i", { textContent: s.sci }),
-      ...s.now.map((t) => el("p", { className: "sp-now", textContent: t })),
+      ...s.now.map((t) => el("p", { className: "sp-now" }, el("b", { textContent: "Right now: " }), t)),
       s.fun ? el("p", { className: "sp-fun", textContent: s.fun.text }) : "",
       el("span", { className: "sp-links" }, s.fun ? link(s.fun.url, "Wikipedia ↗") : s.wiki ? link(s.wiki, "Wikipedia ↗") : "", " · ", link(`https://www.inaturalist.org/taxa/${s.id}`, "Photos & map ↗"))));
 }
@@ -281,29 +314,29 @@ async function renderLocal(iso, plants) {
   const k = plants ? "plants" : "wildlife", sec = $(`[data-sec="${k}"]`); if (!sec) return;
   sec.hidden = !ctx.isOn(k); if (sec.hidden) return;
   const place = getPlace(), lead = $(`#${k}Lead`), body = $(`#${k}Body`), seq = (seqs[k] = (seqs[k] || 0) + 1);
-  const month = +iso.slice(5, 7), moon = moonFor(iso), parts = [];
+  const month = +iso.slice(5, 7), moon = moonFor(iso), parts = [], extra = [];
   if (!plants) {
     const notes = MOON_NOTES.filter((x) => x.on.includes(moon.key));
-    parts.push(el("div", { className: "moon-box" }, el("p", { className: "moon-now", textContent: `${moon.icon} ${moon.name} tonight · ${moon.lit}% lit` }), note(notes[dayNum(iso) % notes.length])));
+    extra.push(el("div", { className: "moon-box" }, el("p", { className: "moon-now", textContent: `${moon.icon} ${moon.name} tonight · ${moon.lit}% lit` }), note(notes[dayNum(iso) % notes.length])));
   }
   lead.textContent = place
     ? (plants ? `What's flowering, fruiting and popping up around ${placeShort(place)} this ${MONTHS[month - 1]}` : `${moon.icon} ${moon.name} · who's busy around ${placeShort(place)} this ${MONTHS[month - 1]}`)
     : (plants ? "Add your town to see what's in flower near you." : `${moon.icon} ${moon.name} · how animals live by the moon`);
-  if (!place) { const b = el("div"); needPlace(b, plants ? "what's growing near you" : "the animals around you"); body.replaceChildren(...parts, b); return; }
-  body.replaceChildren(...parts, el("p", { className: "fine", textContent: `Looking around ${placeShort(place)}…` }));
+  if (!place) { const b = el("div"); needPlace(b, plants ? "what's growing near you" : "the animals around you"); body.replaceChildren(...extra, b); return; }
+  body.replaceChildren(el("p", { className: "fine", textContent: `Looking around ${placeShort(place)}…` }));
   if (!plants) {
     try {
       const w = await getWeather(place), i = w.daily.time.indexOf(iso);
       if (i >= 0) {
         const cold = w.current_units?.temperature_2m === "°F" ? w.daily.temperature_2m_min[i] <= 39 : w.daily.temperature_2m_min[i] <= 4;
-        if (isRain(w.daily.weather_code[i]) || (w.daily.precipitation_probability_max?.[i] ?? 0) >= 60) parts.push(note(WEATHER_NOTES.rain));
-        else if (cold) parts.push(note(WEATHER_NOTES.cold));
+        if (isRain(w.daily.weather_code[i]) || (w.daily.precipitation_probability_max?.[i] ?? 0) >= 60) extra.push(note(WEATHER_NOTES.rain));
+        else if (cold) extra.push(note(WEATHER_NOTES.cold));
       }
     } catch { /* weather is optional here */ }
   }
   try {
     const items = await dayPicks(place, iso, plants); if (seq !== seqs[k]) return;
-    if (items.length) parts.push(el("h3", { className: "nature-h", textContent: plants ? `Standing out near you in ${MONTHS[month - 1]}` : `Busy near you in ${MONTHS[month - 1]}` }),
+    if (items.length) parts.push(el("h3", { className: "nature-h", textContent: plants ? `Standing out near you in ${MONTHS[month - 1]}` : `What local animals are up to this ${MONTHS[month - 1]}` }),
       el("div", { className: "species" }, ...items.map(speciesCard)));
     else parts.push(el("p", { className: "fine", textContent: "Not enough local sightings for this month yet. Naturalists near you can add some on iNaturalist." }));
     if (iso === ctx.today()) {
@@ -311,8 +344,9 @@ async function renderLocal(iso, plants) {
       if (recent.length) parts.push(el("h3", { className: "nature-h", textContent: "Spotted near you this week" }),
         el("ul", { className: "recent" }, ...recent.map((o) => el("li", {}, link(o.url, o.name), ` · ${new Date(o.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}`))));
     }
-    parts.push(credit(place, month));
+    parts.push(...extra, credit(place, month));
   } catch {
+    parts.push(...extra);
     parts.push(el("p", { className: "fine", textContent: "Couldn't load local nature just now. Try again later." }));
   }
   if (seq === seqs[k]) body.replaceChildren(...parts);

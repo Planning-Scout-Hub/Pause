@@ -3,6 +3,7 @@ import { THOUGHTS, PROMPTS, FACTS } from "./content.js";
 import { MYSTERIES, MYSTERIES_START, MYSTERY_LINKS } from "./mysteries.js";
 import { renderNearby, initNearby, refreshNearbySettings } from "./nearby.js";
 import * as Sections from "./sections.js";
+import { CURATED, CURATED_START } from "./curated.js";
 import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START, FACTS_SOURCED, FACTS_SOURCED_START } from "./daily.js";
 import * as Astro from "./astro.js";
 import { InkPad, inkCanvas, hasInk } from "./notebook.js";
@@ -364,6 +365,13 @@ function renderCuriosities(iso) {
   const items = [];
   for (const s of on) {
     if (s.key === "space") { items.push(spaceSec(s, iso)); continue; }
+    // Hand-written, checked items come first (Day N after CURATED_START shows item N)
+    const cur = CURATED[s.key];
+    if (cur) {
+      const n = Math.round((Date.parse(iso) - Date.parse(CURATED_START)) / 864e5), x = n >= 0 ? cur[n] : null;
+      if (x) { items.push(curatedSec(s, x)); continue; }
+      if (CURATED_ONLY.has(s.key)) { items.push(curioSec(s, "Today's one is on its way: check back a little later.", [])); continue; }
+    }
     // the day's own item; if the reader's date isn't prepared yet (time zones), the latest earlier one
     const days = topics?.days || {};
     const d = [iso, ...Object.keys(days).filter((k) => k < iso).sort().reverse()].find((k) => days[k]?.[s.key]);
@@ -376,6 +384,20 @@ function renderCuriosities(iso) {
   }
   for (const d of items) if (openNow.has(d.dataset.sec)) d.open = true;
   box.replaceChildren(...items);
+}
+// Sections written by hand only (Wikipedia's "Did you know" facts weren't catchy enough here)
+const CURATED_ONLY = new Set(["past", "countries", "science", "body", "mysteries", "myths", "inventions", "music", "books", "games"]);
+function curatedSec(s, x) {
+  const go = el("p", { className: "deeper" }, el("b", { textContent: "Go deeper:" }), " ", outLink(x.source.url, x.source.name + " ↗", "curio_link_" + s.key));
+  if (x.book) {
+    const b = x.book;
+    const d = curioSec(s, `${b.title}, by ${b.author} (${b.year}). ${x.text}`, [
+      el("p", { className: "book-meta" }, el("span", { textContent: b.genre }), el("span", { textContent: "For: " + b.forWho })),
+      el("p", {}, el("b", { textContent: "What it's about: " }), x.more),
+      el("p", {}, el("b", { textContent: "Why it's loved: " }), x.why), go]);
+    return d;
+  }
+  return curioSec(s, x.text, [el("p", { textContent: x.more }), el("p", { className: "why" }, el("b", { textContent: "Why it matters: " }), x.why), go]);
 }
 // NASA Astronomy Picture of the Day (dated in US time, so early in Europe we show yesterday's)
 const apodCache = store.get("pk_apod") || {};
@@ -1077,7 +1099,7 @@ $("#setNameSave").onclick = async () => {
 $("#setName").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("#setNameSave").click(); } });
 document.querySelectorAll("[data-open-settings]").forEach((b) => (b.onclick = (e) => { e.preventDefault(); openSettings(); }));
 $("#setSections").onclick = () => { close("#settingsModal"); openSections("settings"); };
-$("#editSections").onclick = () => openSections("page");
+
 const closeSettingsThen = (fn) => () => { close("#settingsModal"); fn(); };
 $("#setChart").onclick = closeSettingsThen(() => $("#chartBtn").click());
 $("#setJournal").onclick = closeSettingsThen(() => $("#journalBtn").click());
@@ -1652,9 +1674,8 @@ Sections.connectAccount({
   let fresh = false; // nothing from earlier visits on this device (no welcome closed, no account session, no drafts or settings)
   try { fresh = !Object.keys(localStorage).some((k) => k === "pk_welcome_done" || k === "pk_seen_features" || k.startsWith("pause_") || k.startsWith("sb-")); } catch { /* ignore */ }
   if (fresh) { Sections.markAllSeen(); store.set(K.astro, false); } // astrology is opt-in for new visitors
-  Sections.showWhatsNew(() => openSections("whatsnew"));
+  Sections.showWhatsNew(() => { openSettings(); $("#setSections").classList.add("pulse"); setTimeout(() => $("#setSections").classList.remove("pulse"), 2500); });
 })();
-$("#welcomeTopics").onclick = () => { hideWelcome(); openSections("welcome"); };
 initNearby({ today: () => TODAY, track, openSettings, rerender: () => renderNearby(viewISO), isOn: Sections.isOn });
 renderPage();
 showOldDrafts();
