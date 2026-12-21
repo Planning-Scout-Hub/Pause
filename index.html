@@ -279,6 +279,7 @@
       <h2 class="hand big" id="authTitle">Keep this entry</h2>
       <p id="authMsg" class="muted"></p>
       <form id="authForm" novalidate>
+        <label id="suNameRow">Your name <span class="opt">(what PausKIT will call you)</span><input type="text" id="suName" maxlength="40" autocomplete="nickname"></label>
         <label>Email<input type="email" id="email" required autocomplete="email"></label>
         <label>Password<input type="password" id="password" required minlength="6" autocomplete="new-password" placeholder="At least 6 characters"></label>
         <label class="switch-row" id="astroRow"><span><b>Include astrology ✦</b><small>A daily horoscope, your birth chart and friend matches. You can change this anytime in Settings.</small></span><input type="checkbox" id="astroOpt" role="switch" checked><i class="sw" aria-hidden="true"></i></label>
@@ -467,6 +468,10 @@
       <button class="x" data-close aria-label="Close">×</button>
       <h2 class="hand big" id="settingsTitle">Settings</h2>
       <p class="muted" id="setWho"></p>
+      <div class="name-row" id="nameRow" hidden>
+        <label for="setName"><b>Your name</b><small>What PausKIT and your friends see. Your email stays private.</small></label>
+        <div class="name-edit"><input type="text" id="setName" maxlength="40" autocomplete="nickname" placeholder="e.g. Inga"><button type="button" class="save" id="setNameSave">Save</button></div>
+      </div>
       <label class="switch-row"><span><b>Astrology ✦</b><small>Show Today in the Sky, your birth chart and friend matches.</small></span><input type="checkbox" id="astroToggle" role="switch"><i class="sw" aria-hidden="true"></i></label>
       <div class="set-list">
         <button type="button" id="setChart" data-astro>✦ My birth chart</button>

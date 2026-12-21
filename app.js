@@ -722,6 +722,7 @@ function setAuthMode(mode) {
   const reset = mode === "reset";
   $("#password").closest("label").hidden = reset;
   $("#astroRow").hidden = mode !== "signup";
+  $("#suNameRow").hidden = mode !== "signup";
   $("#forgotRow").hidden = mode !== "login";
   if (reset) {
     $("#authTitle").textContent = "Reset your password";
@@ -779,6 +780,8 @@ $("#authForm").addEventListener("submit", async (e) => {
   $("#authSubmit").disabled = true;
   try {
     if (authMode === "signup") {
+      const chosen = $("#suName").value.trim().slice(0, 40);
+      if (chosen) store.set("pause_pending_name", chosen); // set as your name once the account is ready (also after email confirmation)
       const { needsConfirm } = await api.signUp(email, password, $("#astroOpt").checked); track("signup", $("#astroOpt").checked ? "astro" : "no-astro");
       if (needsConfirm) {
         $("#authTitle").textContent = "Check your inbox";
@@ -795,9 +798,13 @@ $("#authForm").addEventListener("submit", async (e) => {
 
 async function onAuthChanged() {
   $("#authBtn").textContent = user ? "Sign out" : "Log in";
-  $("#authBtn").title = user ? user.email : "";
+  $("#authBtn").title = "";
   if (user) {
     if (!user.offline) { try { profile = await api.getProfile(); } catch { profile = null; } await loadFriends(); }
+    if (!user.offline && !profile?.display_name && store.get("pause_pending_name")) {
+      try { await saveMyName(store.get("pause_pending_name")); store.del("pause_pending_name"); } catch { /* try again next time */ }
+    }
+    showName();
     try {
       const guest = await guestItems();
       for (const it of guest) await outbox.put({ ...it, user_id: user.id });
@@ -914,9 +921,34 @@ $("#pushOff").onclick = pushTurnOff;
   }, 600);
 })();
 
+// ── Your name (chosen by you; the login email is never shown) ──
+const NAME_KEY = "pause_my_name";
+function myName() {
+  if (!user) return "";
+  const n = (profile?.display_name || "").trim();
+  if (n) { const c = store.get(NAME_KEY) || {}; if (c[user.id] !== n) store.set(NAME_KEY, { ...c, [user.id]: n }); return n; }
+  return (store.get(NAME_KEY) || {})[user.id] || ""; // remembered on this device, for offline
+}
+function showName() {
+  const n = myName();
+  $("#authBtn").title = n;
+  if (!$("#settingsModal").hidden) $("#setWho").textContent = !user ? "You're using PausKIT as a guest. Create a free account to keep your journal." : n ? `Signed in as ${n}` : "Signed in. Add your name below so PausKIT knows what to call you.";
+}
+async function saveMyName(name) {
+  name = (name || "").trim().replace(/\s+/g, " ").slice(0, 40);
+  if (!name) throw new Error("Please type a name.");
+  if (user?.offline || navigator.onLine === false) throw new Error("You're offline. Try again when you're back online.");
+  profile = await api.saveProfile({ ...(profile || {}), display_name: name });
+  const c = store.get(NAME_KEY) || {}; store.set(NAME_KEY, { ...c, [user.id]: name });
+  showName();
+  return name;
+}
+
 // ── Settings ─────────────────────────────────────────────────
 function openSettings() {
-  $("#setWho").textContent = user ? `Signed in as ${user.email}` : "You're using PausKIT as a guest. Create a free account to keep your journal.";
+  $("#setWho").textContent = !user ? "You're using PausKIT as a guest. Create a free account to keep your journal." : myName() ? `Signed in as ${myName()}` : "Signed in. Add your name below so PausKIT knows what to call you.";
+  $("#nameRow").hidden = !user;
+  $("#setName").value = myName();
   $("#astroToggle").checked = astroOn();
   $("#setAuth").textContent = user ? "Sign out" : "Log in or create an account";
   $("#setInstall").hidden = standalone;
@@ -924,6 +956,13 @@ function openSettings() {
   open("#settingsModal");
 }
 $("#settingsBtn").onclick = openSettings;
+$("#setNameSave").onclick = async () => {
+  const b = $("#setNameSave"); b.disabled = true;
+  try { const n = await saveMyName($("#setName").value); toast(`Nice to meet you, ${n} ✎`); track("name_set"); }
+  catch (ex) { toast(ex.message || "Couldn't save your name."); }
+  finally { b.disabled = false; }
+};
+$("#setName").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("#setNameSave").click(); } });
 document.querySelectorAll("[data-open-settings]").forEach((b) => (b.onclick = (e) => { e.preventDefault(); openSettings(); }));
 $("#astroToggle").onchange = async () => {
   const on = $("#astroToggle").checked;
@@ -947,7 +986,7 @@ function openBirth() {
   $("#birthTitle").textContent = "Your birth chart";
   $("#birthMsg").textContent = "Your birth date, time and place make your daily reading personal. Only you and friends you accept can see this.";
   const p = profile;
-  $("#bName").value = p?.display_name || "";
+  $("#bName").value = p?.display_name || myName();
   $("#bDate").value = p?.birth_date || "";
   $("#bTime").value = p?.birth_time ? p.birth_time.slice(0, 5) : "";
   $("#bNoTime").checked = !!p && !p.birth_time;
@@ -988,7 +1027,7 @@ $("#birthForm").addEventListener("submit", async (e) => {
   if (!picked) { err.textContent = "Please choose the birth place from the list (it's needed to work out the time zone)."; err.hidden = false; return; }
   $("#birthSubmit").disabled = true;
   try {
-    profile = await api.saveProfile({ display_name: name, birth_date: date, birth_time: time, birth_place: picked.name, lat: picked.lat, lon: picked.lon, tz: picked.tz });
+    profile = await api.saveProfile({ ...(profile || {}), display_name: name, birth_date: date, birth_time: time, birth_place: picked.name, lat: picked.lat, lon: picked.lon, tz: picked.tz });
     close("#birthModal");
     renderPage();
     if (store.get(K.invite) && store.get(K.invite + "_ok")) return continueInvite();
@@ -1219,7 +1258,7 @@ function renderEntries() {
   const list = entriesCache.filter((e) => !q || [e.body, e.prompt, e.theme].some((t) => (t || "").toLowerCase().includes(q)));
   const box = $("#entries");
   box.innerHTML = "";
-  $("#journalMeta").textContent = `${entriesCache.length} entr${entriesCache.length === 1 ? "y" : "ies"} · ${user ? user.email : "on this device"}`;
+  $("#journalMeta").textContent = `${entriesCache.length} entr${entriesCache.length === 1 ? "y" : "ies"} · ${user ? (myName() || "your journal") : "on this device"}`;
   if (journalNote) box.append(el("p", { className: "fine offline-note", textContent: journalNote }));
   if (!user) box.append(el("button", { className: "save wide", type: "button", textContent: "Create a free account to back up", onclick: () => { close("#journalModal"); openAuth("signup", "keep"); } }));
   if (!list.length) { box.append(el("p", { className: "empty", textContent: entriesCache.length ? "No entries match that search." : journalNote ? "" : "Your first page is waiting. Today's journal idea is a good place to start." })); return; }

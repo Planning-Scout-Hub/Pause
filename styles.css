@@ -534,3 +534,11 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 
 /* Logo mark next to the name */
 .brand-mark { height: 1.15em; width: 1.15em; align-self: center; margin-right: -2px; transform: translateY(3px); filter: drop-shadow(0 2px 3px rgba(90,40,10,.18)); }
+
+/* Settings: your name */
+.name-row { margin: 6px 0 14px; padding: 12px 14px; border: 1px solid #EADFCD; border-radius: 12px; background: #FFFAF0; }
+.name-row label { display: block; margin-bottom: 8px; }
+.name-row small { display: block; color: var(--muted); font-size: 13px; }
+.name-edit { display: flex; gap: 8px; }
+.name-edit input { flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid #D9C9AE; border-radius: 10px; font: inherit; font-size: 16px; background: #fff; }
+.name-edit .save { margin: 0; padding: 8px 16px; }
