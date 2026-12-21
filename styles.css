@@ -520,3 +520,17 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 #remAdd { width: 100%; padding: 10px; border: 1px solid #d9c9ae; border-radius: 10px; background: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .linkish { background: none; border: 0; padding: 4px 0; color: var(--muted); text-decoration: underline; font: inherit; font-size: 13px; cursor: pointer; }
 #reminderModal label { display: flex; gap: 10px; align-items: center; }
+
+/* Editing a saved journal page */
+.entry-actions { display: flex; gap: 12px; }
+.entry-edit { margin-top: 8px; }
+.entry-edit-text { width: 100%; min-height: 120px; resize: vertical; border: 1px solid #DDD2C1; border-radius: 10px; padding: 10px 12px; font: inherit; font-size: 16px; line-height: 1.5; background: #FFFDF7; color: inherit; }
+.entry-edit-text:focus { outline: 2px solid #E39A5E; outline-offset: 1px; }
+.entry-inkpad { margin: 10px 0 0; }
+.entry-inkpad .ink-tools { padding: 6px 0 8px; }
+.entry-edit-actions { display: flex; align-items: center; gap: 14px; margin-top: 10px; }
+.entry-edit-actions .save { margin: 0; }
+.entry.editing .entry-prompt { margin-bottom: 4px; }
+
+/* Logo mark next to the name */
+.brand-mark { height: 1.15em; width: 1.15em; align-self: center; margin-right: -2px; transform: translateY(3px); filter: drop-shadow(0 2px 3px rgba(90,40,10,.18)); }

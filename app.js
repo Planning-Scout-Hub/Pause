@@ -163,6 +163,13 @@ const api = {
     if (error) throw error;
     return data;
   },
+  async updateEntry(id, patch) {
+    if (DEMO) { const all = store.get(K.demoEntries) || []; const i = all.findIndex((e) => e.id === id); if (i >= 0) { all[i] = { ...all[i], ...patch }; store.set(K.demoEntries, all); return all[i]; } return null; }
+    if (!sb || user?.offline || navigator.onLine === false) throw offlineError();
+    const { data, error } = await sb.from("entries").update(patch).eq("id", id).select().single();
+    if (error) throw error;
+    return data;
+  },
   async removeEntry(id) {
     if (DEMO) { store.set(K.demoEntries, (store.get(K.demoEntries) || []).filter((e) => e.id !== id)); return; }
     const { error } = await sb.from("entries").delete().eq("id", id);
@@ -1186,7 +1193,7 @@ $("#journalBtn").onclick = async () => {
     return renderEntries();
   }
   open("#journalModal");
-  $("#search").value = "";
+  $("#search").value = ""; editingEntry = null;
   $("#entries").innerHTML = `<p class="empty">Opening your journal…</p>`;
   journalNote = "";
   // Pages saved on this device that haven't reached the journal yet are shown too, marked as waiting
@@ -1235,11 +1242,64 @@ function renderEntries() {
         entriesCache = entriesCache.filter((x) => x.id !== e.id); renderEntries(); updateSyncNote();
       } catch (ex) { toast("Couldn't delete: " + (isNetErr(ex) ? "you're offline. Try again when you're back online." : ex.message)); }
     };
-    card.append(el("div", { className: "entry-head" }, left, del), el("p", { className: "entry-prompt", textContent: e.prompt || "" }));
+    const edit = el("button", { className: "del", type: "button", textContent: "Edit" });
+    edit.onclick = (ev) => { ev.stopPropagation(); editEntry(e, card, inkW); };
+    card.append(el("div", { className: "entry-head" }, left, el("div", { className: "entry-actions" }, edit, del)), el("p", { className: "entry-prompt", textContent: e.prompt || "" }));
     if (e.body) card.append(el("p", { className: "entry-body", textContent: e.body, title: "Tap to read the whole entry", onclick: () => card.classList.toggle("expanded") }));
     if (e.ink && hasInk(e.ink)) { try { card.append(el("div", { className: "entry-ink" }, inkCanvas(e.ink, inkW))); } catch { /* skip a page that can't be drawn */ } }
     box.append(card);
   });
+}
+// Editing a saved page: the typed text in a box, and handwriting on its own pad (same tools as the day's page)
+let editingEntry = null;
+function editEntry(e, card, inkW) {
+  if (editingEntry && editingEntry !== e.id) { toast("Finish the page you're editing first."); return; }
+  editingEntry = e.id;
+  const hadInk = !!(e.ink && hasInk(e.ink));
+  [...card.querySelectorAll(".entry-body, .entry-ink")].forEach((n) => n.remove());
+  const box = el("div", { className: "entry-edit" });
+  const text = el("textarea", { className: "entry-edit-text", value: e.body || "", placeholder: hadInk ? "Add or change typed notes (optional)…" : "Your page…", rows: 6 });
+  text.setAttribute("aria-label", "Edit this journal entry");
+  box.append(text);
+  let pad = null;
+  if (hadInk) {
+    const host = el("div", { className: "inkpad entry-inkpad" });
+    box.prepend(host);
+    pad = new InkPad(host, {});
+    pad.load(e.ink);
+  }
+  const done = () => { editingEntry = null; renderEntries(); };
+  const saveB = el("button", { className: "save", type: "button", textContent: "Save changes" });
+  const cancelB = el("button", { className: "link", type: "button", textContent: "Cancel", onclick: done });
+  saveB.onclick = async () => {
+    const body = text.value.trim();
+    const ink = pad ? pad.value : null;
+    if (!body && !(ink && hasInk(ink))) { toast("This page is now empty. To remove it, use Delete instead."); return; }
+    const patch = { body };
+    if (pad) patch.ink = ink && hasInk(ink) ? ink : null;
+    saveB.disabled = true; saveB.textContent = "Saving…";
+    try {
+      if (e._waiting) {
+        // Not in the online journal yet: update the copy waiting on this device
+        const rec = (await outbox.all()).find((x) => x.id === e.id);
+        if (rec) await outbox.put({ ...rec, entry: { ...rec.entry, ...patch } });
+      } else {
+        await withTimeout(api.updateEntry(e.id, patch), 12000);
+      }
+      Object.assign(e, patch, { edited: true });
+      track("entry_edited", pad ? "ink" : "");
+      toast("Changes saved ✎");
+      done();
+    } catch (ex) {
+      saveB.disabled = false; saveB.textContent = "Save changes";
+      toast("Couldn't save the changes: " + (isNetErr(ex) || ex.offline ? "you're offline. Your edit is still here, try again when you're back online." : ex.message));
+    }
+  };
+  box.append(el("div", { className: "entry-edit-actions" }, saveB, cancelB));
+  card.append(box);
+  card.classList.add("editing");
+  setTimeout(() => { text.focus(); text.style.height = "auto"; text.style.height = Math.max(120, text.scrollHeight) + "px"; }, 0);
+  text.addEventListener("input", () => { text.style.height = "auto"; text.style.height = Math.max(120, text.scrollHeight) + "px"; });
 }
 $("#signOutBtn").onclick = async () => { await api.signOut(); close("#journalModal"); onAuthChanged(); toast("Signed out"); };
 
