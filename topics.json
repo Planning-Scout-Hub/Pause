@@ -71,16 +71,6 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-11)"
    },
-   "music": {
-    "id": "ec2a9950e32f",
-    "text": "The Red Bottoms Tour performer Adéla promoted her debut EP by appearing nude in a music video.",
-    "more": "The Red Bottoms Tour is a concert tour by Slovak singer-songwriter Adéla in support of her debut studio album, Prima (2026). It began on 25 August 2026, in London, and it is set to conclude in Melbourne on 16 February 2027, comprising 41 shows across Australia, Europe, and North America.",
-    "link": {
-     "name": "The Red Bottoms Tour",
-     "url": "https://en.wikipedia.org/wiki/The_Red_Bottoms_Tour"
-    },
-    "from": "Wikipedia's 'Did you know' (2026-11)"
-   },
    "books": {
     "id": "0bad97f9b514",
     "text": "A reviewer of The Synarchy of Molten Bones likened one of its passages to \"someone playing a record backwards and forwards simultaneously\".",
@@ -170,6 +160,16 @@
      "url": "https://en.wikipedia.org/wiki/2019_Toronto_feces_attacks"
     },
     "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "music": {
+    "id": "dd81eabfb847",
+    "text": "Shirogane Noel once rapped with a prefectural governor.",
+    "more": "Shirogane Noel  is a Japanese virtual YouTuber and singer affiliated with Cover Corporation's Hololive Production agency. She debuted in August 2019 as part of Hololive's 3rd Generation. Her streams include video games and ASMR content, and several of her collaborations are related to the beef dish gyūdon, of which she is fond, and her native Ōita Prefecture.",
+    "link": {
+     "name": "Shirogane Noel",
+     "url": "https://en.wikipedia.org/wiki/Shirogane_Noel"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
    }
   },
   "2026-12-22": {
@@ -232,16 +232,6 @@
      "url": "https://en.wikipedia.org/wiki/Sea_balls"
     },
     "from": "Wikipedia's 'Did you know' (2026-10)"
-   },
-   "movies": {
-    "id": "f2e96bef504e",
-    "text": "Wednesday Addams (cosplayer pictured) has been described as \"the embodiment of a zeitgeist in which dark aesthetics have become a form of self-expression for an entire generation\".",
-    "more": "Wednesday Addams is the title character and protagonist of the Netflix television series Wednesday. Based on the character of the same name by Charles Addams, she is portrayed by Jenna Ortega. A psychic student at Nevermore Academy, Wednesday uses her powers to investigate murders and prevent foreseen deaths.",
-    "link": {
-     "name": "Wednesday Addams (Wednesday)",
-     "url": "https://en.wikipedia.org/wiki/Wednesday_Addams_(Wednesday)"
-    },
-    "from": "Wikipedia's 'Did you know' (2026-11)"
    },
    "music": {
     "id": "1b2217538704",
@@ -313,16 +303,6 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-11)"
    },
-   "games": {
-    "id": "9478708bc72a",
-    "text": "Players of Big Walk are rewarded with \"nipples\".",
-    "more": "Big Walk is a 2026 cooperative adventure video game developed by Australian studio House House and published by Panic. It is an exploration-focused game in which players trek through an open-world bushland area and solve puzzles, communicating in many different ways.",
-    "link": {
-     "name": "Big Walk",
-     "url": "https://en.wikipedia.org/wiki/Big_Walk"
-    },
-    "from": "Wikipedia's 'Did you know' (2026-11)"
-   },
    "sport": {
     "id": "17e5b95e095d",
     "text": "Actor Pierce Wallace was inducted into ESPN's Fan Hall of Fame for attending college football games dressed as the Joker.",
@@ -342,6 +322,26 @@
      "url": "https://en.wikipedia.org/wiki/Cornell_University_pumpkin_prank"
     },
     "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "movies": {
+    "id": "880940ee8a21",
+    "text": "A Haunting of Hill House episode made a journalist go to bed with the lights on for the first time in years.",
+    "more": "\"The Bent-Neck Lady\" is the fifth episode of the American supernatural horror drama miniseries The Haunting of Hill House. The episode follows Nell, the deceased youngest child of the Crain family. The nonlinear narrative depicts her struggles with an apparition known as the Bent-Neck Lady as a child and adult that ultimately lead to her death.",
+    "link": {
+     "name": "The Bent-Neck Lady",
+     "url": "https://en.wikipedia.org/wiki/The_Bent-Neck_Lady"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "games": {
+    "id": "0e24a32c604f",
+    "text": "Faker celebrated winning the 2015 League of Legends World Championship by eating a raw broccoli stalk on stage.",
+    "more": "Lee Sang-hyeok, better known as Faker, is a South Korean professional League of Legends player. Debuting in 2013, he has played as the mid-laner for T1 for his entire career. He has won a record 10 League of Legends Champions Korea (LCK) titles, two Mid-Season Invitational (MSI) titles, and a record six World Championship titles.",
+    "link": {
+     "name": "Faker (gamer)",
+     "url": "https://en.wikipedia.org/wiki/Faker_(gamer)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
    }
   }
  },
@@ -349,6 +349,7 @@
   "00e4628d1e51",
   "08faef04bdb4",
   "0bad97f9b514",
+  "0e24a32c604f",
   "14c8fc6ad23a",
   "16ab1bc725c6",
   "17e5b95e095d",
@@ -369,18 +370,20 @@
   "601a4ef89909",
   "77ff94c32c3e",
   "78d127be826a",
+  "880940ee8a21",
   "88ed682c72b5",
   "8d16046b56d4",
   "9478708bc72a",
   "a64a6ff9cfcd",
   "cfc01522cece",
   "d54ad4880fc5",
+  "dd81eabfb847",
   "df2fc79a60ad",
   "e16c20ac6593",
   "ec2a9950e32f",
   "f2e96bef504e",
   "fcdf14f31306"
  ],
- "updated": "2026-12-21T20:29+01:00",
+ "updated": "2026-12-21T20:34+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
