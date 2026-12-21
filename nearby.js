@@ -11,6 +11,7 @@ const store = {
 };
 const K = { place: "pk_place", wxOn: "pk_weather_on", natOn: "pk_nature_on", wx: "pk_wx_cache", nat: "pk_nat_cache", recent: "pk_nat_recent" };
 const link = (href, text) => el("a", { href, target: "_blank", rel: "noopener", textContent: text });
+const cap = (t) => (t ? t[0].toUpperCase() + t.slice(1) : t);
 const r2 = (x) => Math.round(x * 100) / 100;
 const dayNum = (iso) => Math.floor(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5);
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -100,7 +101,7 @@ async function getSeasonal(place, month) {
   const q = new URLSearchParams({ lat: r2(place.lat), lng: r2(place.lon), radius: RADIUS_KM, month, quality_grade: "research", per_page: 80, locale: "en" });
   const r = await fetch(`https://api.inaturalist.org/v1/observations/species_counts?${q}`).then((x) => { if (!x.ok) throw new Error("inat"); return x.json(); });
   const list = (r.results || []).filter((x) => x.taxon && x.taxon.name !== "Homo sapiens" && x.taxon.rank === "species").map((x) => ({
-    id: x.taxon.id, count: x.count, sci: x.taxon.name, name: x.taxon.preferred_common_name || x.taxon.name, group: x.taxon.iconic_taxon_name || "",
+    id: x.taxon.id, count: x.count, sci: x.taxon.name, name: cap(x.taxon.preferred_common_name || x.taxon.name), group: x.taxon.iconic_taxon_name || "",
     wiki: x.taxon.wikipedia_url || "", photo: x.taxon.default_photo?.license_code ? { url: x.taxon.default_photo.square_url, by: x.taxon.default_photo.attribution } : null }));
   store.set(K.nat, { key, at: Date.now(), list });
   return list;
@@ -114,7 +115,7 @@ async function getRecent(place, todayISO) {
   const seen = new Set(), list = [];
   for (const o of r.results || []) {
     const t = o.taxon; if (!t || t.name === "Homo sapiens" || seen.has(t.id)) continue;
-    seen.add(t.id); list.push({ name: t.preferred_common_name || t.name, sci: t.name, date: o.observed_on, url: `https://www.inaturalist.org/observations/${o.id}` });
+    seen.add(t.id); list.push({ name: cap(t.preferred_common_name || t.name), sci: t.name, date: o.observed_on, url: `https://www.inaturalist.org/observations/${o.id}` });
     if (list.length >= 4) break;
   }
   store.set(K.recent, { key, at: Date.now(), list });
