@@ -1649,7 +1649,8 @@ Sections.connectAccount({
   setAstro: (on) => api.setAstro(on),
 });
 (() => { // brand-new visitors start with everything marked as seen; regular visitors get a one-line note about new things
-  let fresh = false; try { fresh = !localStorage.getItem("pk_welcome_done") && !localStorage.getItem("pk_seen_features") && !localStorage.getItem(K.astro); } catch { /* ignore */ }
+  let fresh = false; // nothing from earlier visits on this device (no welcome closed, no account session, no drafts or settings)
+  try { fresh = !Object.keys(localStorage).some((k) => k === "pk_welcome_done" || k === "pk_seen_features" || k.startsWith("pause_") || k.startsWith("sb-")); } catch { /* ignore */ }
   if (fresh) { Sections.markAllSeen(); store.set(K.astro, false); } // astrology is opt-in for new visitors
   Sections.showWhatsNew(() => openSections("whatsnew"));
 })();

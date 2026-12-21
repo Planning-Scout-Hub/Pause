@@ -155,32 +155,51 @@ async function whatNow(t, month) {
   return out;
 }
 
-// A fun fact from the species' Wikipedia article: the most surprising sentence of its summary
-const FUN = /\b(only|can|could|known for|famous|unusual|unlike|largest|smallest|longest|fastest|oldest|record|able to|despite|although|invasive|introduced|escaped|migrat|hibernat|nocturnal|toxic|poison|venom|edible|medicin|named after|nickname|symbol|sacred|legend|believed|mimic|sings?|song|nest|colon|live up to|lifespan|years|winter|summer|spring|autumn)\b/i;
-async function funFact(t) {
+// A fun fact from the species' Wikipedia article: the most surprising sentence, preferring ones about
+// what it does at this time of year. The sentence is quoted as Wikipedia wrote it (accuracy first).
+const FUN = /\b(only|known for|famous|unusual|unlike|largest|smallest|longest|fastest|oldest|record|able to|despite|invasive|introduced|escaped|toxic|poison|venom|edible|medicin|named after|nickname|symbol|sacred|legend|folklore|believed|mimic|courtship|display|swarm|flock|roost|nests? (in|on|under)|communal|colon(y|ies)|hoard|cache|stores?|disguise|camouflag|lives? (up to|for)|lifespan)\b/i;
+const DULL = /\b(genus|subspecies|taxonom|described by|Linnaeus|classified|phylogen|IUCN|binomial|clade|synonym|family [A-Z])\b/;
+function seasonWords(month, lat) {
+  const north = lat >= 0, m = north ? month : ((month + 5) % 12) + 1; // southern hemisphere: shift 6 months
+  const w = [MONTHS[month - 1]];
+  if ([12, 1, 2].includes(m)) w.push("winter", "wintering", "hibernat", "overwinter", "cold");
+  if ([3, 4, 5].includes(m)) w.push("spring", "breed", "nest", "courtship", "arriv", "flower", "blossom", "bloom");
+  if ([6, 7, 8].includes(m)) w.push("summer", "breed", "chicks", "young", "flower", "bloom");
+  if ([9, 10, 11].includes(m)) w.push("autumn", "fall", "migrat", "fruit", "berries", "seed", "mushroom", "fruiting");
+  if ([12, 1, 2, 9, 10, 11].includes(m)) w.push("migrat");
+  return new RegExp(`\\b(${w.join("|")})`, "i");
+}
+async function funFact(t, month, lat) {
   if (!t.wiki) return null;
-  const title = decodeURIComponent(t.wiki.split("/wiki/")[1] || "");
+  const title = decodeURIComponent(t.wiki.split("/wiki/")[1] || "").replace(/_/g, " ");
   if (!title) return null;
   try {
-    const d = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`).then((r) => (r.ok ? r.json() : null));
-    if (!d?.extract) return null;
-    const sents = d.extract.split(/(?<=[.!?])\s+(?=[A-Z])/).filter((x) => x.length > 30 && x.length < 260);
-    const scored = sents.map((x, i) => ({ x, s: (FUN.test(x) ? 3 : 0) + (/\d/.test(x) ? 1 : 0) - (i === 0 && /\bis a (species|genus|plant|bird|tree|shrub|moth|butterfly)\b/i.test(x) ? 4 : 0) }));
+    const q = new URLSearchParams({ action: "query", prop: "extracts", explaintext: 1, exsectionformat: "plain", exchars: 9000, redirects: 1, format: "json", formatversion: 2, origin: "*", titles: title });
+    const d = await fetch(`https://en.wikipedia.org/w/api.php?${q}`).then((r) => (r.ok ? r.json() : null));
+    const page = d?.query?.pages?.[0];
+    if (!page?.extract) return null;
+    const season = seasonWords(month, lat);
+    const sents = page.extract.split(/\n+/).filter((l) => l.length > 60).join(" ")
+      .split(/(?<=[.!?])\s+(?=[A-Z])/).map((x) => x.trim()).filter((x) => x.length > 45 && x.length < 240 && !DULL.test(x) && !/[=]{2}|\(\s*\)/.test(x));
+    const scored = sents.map((x, i) => ({ x, s: (season.test(x) ? 4 : 0) + (FUN.test(x) ? 3 : 0) + (/\d/.test(x) ? 1 : 0) - (i < 2 ? 2 : 0) }));
     scored.sort((a, b) => b.s - a.s);
-    return { text: scored[0]?.x || sents[0], url: d.content_urls?.desktop?.page || t.wiki };
+    const best = scored[0];
+    if (!best || best.s < 3) return null; // nothing genuinely interesting: show no fun fact rather than a dull one
+    return { text: best.x, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, "_"))}` };
   } catch { return null; }
 }
 
 async function dayPicks(place, iso, plants) {
   const month = +iso.slice(5, 7), ck = `pk_nat_day_${plants ? "p" : "a"}`, key = `${r2(place.lat)},${r2(place.lon)},${iso}`;
   const c = store.get(ck);
-  if (c && c.key === key) return c.items;
+  if (c && c.v === 3 && c.key === key) return c.items;
   placeQ = { lat: r2(place.lat), lon: r2(place.lon) };
   const list = (await getStandouts(place, month)).filter((x) => PLANTISH.includes(x.group) === plants);
   const top = list.slice(0, 12), n = dayNum(iso), picks = [];
-  for (let i = 0; picks.length < 3 && i < top.length; i++) picks.push(top[(n * 3 + i) % top.length]);
-  const items = await Promise.all(picks.map(async (t) => ({ ...t, now: await whatNow(t, month), fun: await funFact(t) })));
-  store.set(ck, { key, items });
+  for (let i = 0; picks.length < 5 && i < top.length; i++) picks.push(top[(n * 3 + i) % top.length]);
+  const all = await Promise.all(picks.map(async (t) => ({ ...t, now: await whatNow(t, month), fun: await funFact(t, month, place.lat) })));
+  const items = all.map((x, i) => ({ x, i, s: x.now.length * 2 + (x.fun ? 2 : 0) })).sort((a, b) => b.s - a.s || a.i - b.i).slice(0, 3).map((o) => o.x);
+  store.set(ck, { v: 3, key, items });
   return items;
 }
 async function getRecent(place, todayISO) {
