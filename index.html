@@ -143,7 +143,7 @@
       <button id="chartBtn" class="tab" data-astro>My chart</button>
       <button id="friendsBtn" class="tab" data-astro>Friends</button>
       <button id="journalBtn" class="tab">My journal</button>
-      <button id="settingsBtn" class="tab" aria-label="Settings">⚙ Settings</button>
+      <button id="settingsBtn" class="tab" aria-label="Settings">⚙ Settings<i class="dot" id="setDot" hidden></i></button>
       <button id="authBtn" class="tab">Log in</button>
     </nav>
   </header>
@@ -153,13 +153,15 @@
     <section class="page left" aria-label="Today's page">
       <h1 class="title" id="title"></h1>
       <nav class="day-strip" id="dayStrip" aria-label="Browse the last and next 5 pages"></nav>
+      <div class="whatsnew" id="whatsNew" role="status" hidden></div>
       <div class="welcome" id="welcome" hidden>
         <button class="x" type="button" id="welcomeX" aria-label="Close">×</button>
         <p class="welcome-title">Your quiet page for today</p>
         <p>Read one good thing, then write a few lines. No sign-up: your page is saved on this device.</p>
         <button type="button" class="save" id="welcomeGo">Write today's page ✎</button>
+        <button type="button" class="link" id="welcomeTopics">or first pick what you'd like to read each day</button>
       </div>
-      <div class="wotd" id="wotd">
+      <div class="wotd" id="wotd" data-sec="word">
         <span class="wotd-label">Word of the day</span>
         <strong class="wotd-word" id="word">…</strong>
         <div class="wotd-actions"><button class="share-btn small" data-share="word" type="button">Share</button></div>
@@ -235,14 +237,24 @@
           <button class="share-btn" data-share="fact" type="button">Share this</button>
         </div>
       </details>
-      <details class="sec" data-sec="nature" hidden>
+      <details class="sec" data-sec="wildlife" hidden>
         <summary>
-          <h2 class="hand"><span class="ico" aria-hidden="true">❦</span> Nature Near You</h2>
-          <p class="lead" id="natureLead"></p>
-          <span class="more-link">the moon, the season &amp; what's around</span>
+          <h2 class="hand"><span class="ico" aria-hidden="true">❦</span> Wildlife Near You</h2>
+          <p class="lead" id="wildlifeLead"></p>
+          <span class="more-link">the moon, the season &amp; who's busy</span>
         </summary>
-        <div class="more" id="natureBody"></div>
+        <div class="more" id="wildlifeBody"></div>
       </details>
+      <details class="sec" data-sec="plants" hidden>
+        <summary>
+          <h2 class="hand"><span class="ico" aria-hidden="true">✿</span> Plants &amp; Fungi Near You</h2>
+          <p class="lead" id="plantsLead"></p>
+          <span class="more-link">what's growing now</span>
+        </summary>
+        <div class="more" id="plantsBody"></div>
+      </details>
+      <div id="curiosities"></div>
+      <p class="sections-hint"><button type="button" class="link" id="editSections">✎ Choose your sections</button></p>
     </section>
 
     <!-- RIGHT PAGE -->
@@ -300,7 +312,6 @@
         <label id="suNameRow">Your name <span class="opt">(what PausKIT will call you)</span><input type="text" id="suName" maxlength="40" autocomplete="nickname"></label>
         <label>Email<input type="email" id="email" required autocomplete="email"></label>
         <label>Password<input type="password" id="password" required minlength="6" autocomplete="new-password" placeholder="At least 6 characters"></label>
-        <label class="switch-row" id="astroRow"><span><b>Include astrology ✦</b><small>A daily horoscope, your birth chart and friend matches. You can change this anytime in Settings.</small></span><input type="checkbox" id="astroOpt" role="switch" checked><i class="sw" aria-hidden="true"></i></label>
         <p id="authErr" class="err" hidden></p>
         <button class="save wide" type="submit" id="authSubmit">Create account</button>
       </form>
@@ -310,6 +321,16 @@
   </div>
 
   <!-- Birth details (used for My chart and for friends) -->
+  <div class="modal" id="sectionsModal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sectionsTitle">
+      <button class="x" data-close aria-label="Close">×</button>
+      <h2 class="hand big" id="sectionsTitle">Make PausKIT yours</h2>
+      <p class="muted" id="sectionsMsg">Tap to choose what you'd like on your page each day. Each one brings something new daily. You can change this anytime in Settings.</p>
+      <div id="chooser"></div>
+      <button type="button" class="save wide" id="sectionsDone">Done</button>
+    </div>
+  </div>
+
   <div class="modal" id="birthModal" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="birthTitle">
       <button class="x" data-close aria-label="Close">×</button>
@@ -490,16 +511,14 @@
         <label for="setName"><b>Your name</b><small>What PausKIT and your friends see. Your email stays private.</small></label>
         <div class="name-edit"><input type="text" id="setName" maxlength="40" autocomplete="nickname" placeholder="e.g. Inga"><button type="button" class="save" id="setNameSave">Save</button></div>
       </div>
-      <label class="switch-row"><span><b>Astrology ✦</b><small>Show Today in the Sky, your birth chart and friend matches.</small></span><input type="checkbox" id="astroToggle" role="switch"><i class="sw" aria-hidden="true"></i></label>
+      <button type="button" class="sections-btn" id="setSections"><span class="cc-ico" aria-hidden="true">▦</span><span><b>Your sections</b><small id="setSectionsSub">Choose what you see each day</small></span><span aria-hidden="true">›</span></button>
       <div class="place-set">
-        <b>📍 Your place</b><small>For local weather and the nature around you. Kept only on this device.</small>
+        <b>📍 Your place</b><small>For your local weather, wildlife and plants. Kept only on this device.</small>
         <p class="muted" id="placeNow"></p>
         <div class="name-edit"><input type="search" id="placeSearch" placeholder="Type your town or city…" autocomplete="off" aria-label="Search for your town"><button type="button" class="save" id="placeGeo" title="Use my current location">Near me</button></div>
         <div id="placeOpts" class="place-results"></div>
         <button type="button" class="link" id="placeClear" hidden>Remove my place</button>
       </div>
-      <label class="switch-row"><span><b>Weather ☂</b><small>Today's weather and the week ahead where you are.</small></span><input type="checkbox" id="wxToggle" role="switch"><i class="sw" aria-hidden="true"></i></label>
-      <label class="switch-row"><span><b>Nature near you ❦</b><small>The moon tonight, and plants and animals spotted around you this season.</small></span><input type="checkbox" id="natToggle" role="switch"><i class="sw" aria-hidden="true"></i></label>
       <div class="set-list">
         <button type="button" id="setChart" data-astro>✦ My birth chart</button>
         <button type="button" id="setJournal">✎ My journal</button>
@@ -518,7 +537,7 @@
     <button type="button" data-nav="write"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg><span>Write</span></button>
     <button type="button" data-nav="journal"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><span>Journal</span></button>
     <button type="button" data-nav="friends" data-astro><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2A5 5 0 0 1 21 19"/></svg><span>Friends</span><i class="dot" id="navDot" hidden></i></button>
-    <button type="button" data-nav="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Me</span></button>
+    <button type="button" data-nav="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Me</span><i class="dot" id="meDot" hidden></i></button>
   </nav>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script type="module" src="app.js"></script>

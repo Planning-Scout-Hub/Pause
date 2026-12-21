@@ -2,6 +2,7 @@ import { CONFIG } from "./config.js";
 import { THOUGHTS, PROMPTS, FACTS } from "./content.js";
 import { MYSTERIES, MYSTERIES_START, MYSTERY_LINKS } from "./mysteries.js";
 import { renderNearby, initNearby, refreshNearbySettings } from "./nearby.js";
+import * as Sections from "./sections.js";
 import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START, FACTS_SOURCED, FACTS_SOURCED_START } from "./daily.js";
 import * as Astro from "./astro.js";
 import { InkPad, inkCanvas, hasInk } from "./notebook.js";
@@ -304,7 +305,9 @@ function renderPage() {
   renderWriter();
   renderNews();
   renderOnThisDay();
+  applySections();
   renderNearby(viewISO);
+  renderCuriosities(viewISO);
   if (DEMO) $("#demoBanner").hidden = false;
 }
 
@@ -322,7 +325,102 @@ async function loadNews() {
   if (fresh) news = fresh; else news = news || { days: {} };
   if (changed) renderPage();
 }
-function refreshNewsIfOld(minutes = 10) { if (Date.now() - newsFetchedAt > minutes * 60000) loadNews(); }
+function refreshNewsIfOld(minutes = 10) { if (Date.now() - newsFetchedAt > minutes * 60000) { loadNews(); loadTopics(); } }
+
+// ── Your sections: what each person chose to see ─────────────
+function applySections() {
+  for (const s of Sections.SECTIONS) {
+    if (s.key === "sky" || s.group === "curious") continue; // sky follows the astrology setting; curiosities are built below
+    const e = document.querySelector(`[data-sec="${s.key}"]`);
+    if (e) e.hidden = !Sections.isOn(s.key);
+  }
+  const n = Sections.SECTIONS.filter((s) => Sections.isOn(s.key)).length;
+  if ($("#setSectionsSub")) $("#setSectionsSub").textContent = `${n} on · choose what you see each day`;
+}
+
+// ── Curiosities (one verified fact per topic per day → topics.json; Space from NASA) ──
+let topics = store.get("pk_topics_cache") || null;
+async function loadTopics() {
+  try {
+    const t = await withTimeout(fetch("topics.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), 8000);
+    const changed = !topics || t.updated !== topics.updated;
+    topics = t; store.set("pk_topics_cache", { days: Object.fromEntries(Object.entries(t.days || {}).slice(-4)), updated: t.updated });
+    if (changed) renderCuriosities(viewISO);
+  } catch { /* keep what we have */ }
+}
+function curioSec(s, lead, bodyKids) {
+  const d = el("details", { className: "sec curio" },
+    el("summary", {}, el("h2", { className: "hand" }, el("span", { className: "ico", ariaHidden: "true", textContent: s.icon }), " " + s.name),
+      el("p", { className: "lead", textContent: lead }), el("span", { className: "more-link", textContent: "tell me more" })),
+    el("div", { className: "more" }, ...bodyKids));
+  d.dataset.sec = s.key;
+  return d;
+}
+const outLink = (href, text, ev) => el("a", { href, target: "_blank", rel: "noopener", textContent: text, onclick: () => track(ev || "curio_link") });
+function renderCuriosities(iso) {
+  const box = $("#curiosities"); if (!box) return;
+  const on = Sections.SECTIONS.filter((s) => s.group === "curious" && Sections.isOn(s.key));
+  const openNow = new Set([...box.querySelectorAll("details[open]")].map((d) => d.dataset.sec));
+  const items = [];
+  for (const s of on) {
+    if (s.key === "space") { items.push(spaceSec(s, iso)); continue; }
+    // the day's own item; if the reader's date isn't prepared yet (time zones), the latest earlier one
+    const days = topics?.days || {};
+    const d = [iso, ...Object.keys(days).filter((k) => k < iso).sort().reverse()].find((k) => days[k]?.[s.key]);
+    const it = d && days[d][s.key];
+    if (!it) { items.push(curioSec(s, "Your first one arrives soon: new facts are added every day.", [el("p", { className: "fine", textContent: "Facts come from Wikipedia's 'Did you know' section, where editors check each one against a source." })])); continue; }
+    items.push(curioSec(s, it.text, [
+      el("p", { textContent: it.more }),
+      el("p", { className: "deeper" }, el("b", { textContent: "Go deeper:" }), " ", outLink(it.link.url, `Wikipedia: ${it.link.name} ↗`, "curio_link_" + s.key)),
+      el("p", { className: "fine", textContent: `From ${it.from}, where editors check each fact against a cited source.` })]));
+  }
+  for (const d of items) if (openNow.has(d.dataset.sec)) d.open = true;
+  box.replaceChildren(...items);
+}
+// NASA Astronomy Picture of the Day (dated in US time, so early in Europe we show yesterday's)
+const apodCache = store.get("pk_apod") || {};
+function spaceSec(s, iso) {
+  const sec = curioSec(s, "Loading NASA's picture of the day…", []);
+  const body = sec.querySelector(".more");
+  const show = (a) => {
+    sec.querySelector(".lead").textContent = a.title;
+    const sents = (a.explanation || "").split(/(?<=[.!?])\s+(?=[A-Z])/).slice(0, 3).join(" ");
+    const img = a.media_type === "image" ? a.url : a.thumbnail_url;
+    const page = `https://apod.nasa.gov/apod/ap${a.date.slice(2, 4)}${a.date.slice(5, 7)}${a.date.slice(8, 10)}.html`;
+    body.replaceChildren(img ? el("img", { className: "apod", src: img, alt: a.title, loading: "lazy" }) : "", el("p", { textContent: sents }),
+      el("p", { className: "deeper" }, el("b", { textContent: "Go deeper:" }), " ", outLink(page, "NASA: today's picture, full story ↗", "apod_link")),
+      el("p", { className: "fine", textContent: `NASA Astronomy Picture of the Day, ${a.date}${a.copyright ? ` · Image: ${a.copyright.trim()}` : ""}` }));
+  };
+  const get = async (d, tries) => {
+    if (apodCache[d]) return show(apodCache[d]);
+    try {
+      const r = await fetch(`https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&thumbs=true&date=${d}`);
+      if (!r.ok) { if (tries > 0) return get(addDays(d, -1), tries - 1); throw new Error(r.status); }
+      const a = await r.json(); apodCache[d] = a;
+      const keys = Object.keys(apodCache).sort(); while (keys.length > 6) delete apodCache[keys.shift()];
+      store.set("pk_apod", apodCache); show(a);
+    } catch { sec.querySelector(".lead").textContent = "Couldn't reach NASA just now. Try again later."; }
+  };
+  get(iso > TODAY ? TODAY : iso, 1);
+  return sec;
+}
+
+// ── The section chooser ───────────────────────────────────────
+let chooserFrom = "";
+function openSections(from = "settings") {
+  chooserFrom = from; store.del("pk_choose_after_signup");
+  $("#sectionsTitle").textContent = from === "signup" ? "Welcome! Make PausKIT yours" : "Make PausKIT yours";
+  let timer;
+  Sections.renderChooser($("#chooser"), (p) => {
+    clearTimeout(timer);
+    timer = setTimeout(async () => { await Sections.setPrefs(p); applyAstro(); renderPage(); }, 250);
+  });
+  open("#sectionsModal"); track("sections_open", from);
+}
+$("#sectionsDone").onclick = () => {
+  close("#sectionsModal"); track("sections_done", Sections.SECTIONS.filter((s) => Sections.isOn(s.key)).map((s) => s.key).join(","));
+  if (chooserFrom === "signup") toast("Your page is ready ✎");
+};
 
 // One story per day, picked by the reader's own date. If that date has no story on this device yet
 // (offline, or the reader's midnight came before Spain's), PausKIT shows a recent story this device
@@ -729,7 +827,6 @@ function setAuthMode(mode) {
   const up = mode === "signup";
   const reset = mode === "reset";
   $("#password").closest("label").hidden = reset;
-  $("#astroRow").hidden = mode !== "signup";
   $("#suNameRow").hidden = mode !== "signup";
   $("#forgotRow").hidden = mode !== "login";
   if (reset) {
@@ -790,15 +887,18 @@ $("#authForm").addEventListener("submit", async (e) => {
     if (authMode === "signup") {
       const chosen = $("#suName").value.trim().slice(0, 40);
       if (chosen) store.set("pause_pending_name", chosen); // set as your name once the account is ready (also after email confirmation)
-      const { needsConfirm } = await api.signUp(email, password, $("#astroOpt").checked); track("signup", $("#astroOpt").checked ? "astro" : "no-astro");
+      const { needsConfirm } = await api.signUp(email, password, Sections.isOn("sky")); track("signup");
+      store.set("pk_choose_after_signup", 1);
       if (needsConfirm) {
         $("#authTitle").textContent = "Check your inbox";
         $("#authMsg").textContent = `We've sent a confirmation link to ${email}. Click it and you'll come back here${store.get(K.pending) ? ", and your entry will be saved automatically" : ""}${store.get(K.invite) ? ", and you can finish accepting the invite" : ""}.`;
         $("#authForm").hidden = true; $("#switchRow").hidden = true;
+        $("#authMsg").append(" ", el("button", { type: "button", className: "link", textContent: "While you wait, choose what you'd like to read each day ›", onclick: () => { close("#authModal"); openSections("signup"); } }));
         return;
       }
     } else await api.signIn(email, password);
     close("#authModal");
+    if (store.get("pk_choose_after_signup")) { store.del("pk_choose_after_signup"); openSections("signup"); }
     if (DEMO) onAuthChanged();
   } catch (ex) { err.textContent = ex.message || "Something went wrong. Please try again."; err.hidden = false; }
   finally { $("#authSubmit").disabled = false; }
@@ -813,6 +913,9 @@ async function onAuthChanged() {
       try { await saveMyName(store.get("pause_pending_name")); store.del("pause_pending_name"); } catch { /* try again next time */ }
     }
     showName();
+    if (!user.offline && !DEMO && !user.user_metadata?.sections && store.get("pk_sections")) {
+      try { await Sections.setPrefs(store.get("pk_sections")); } catch { /* next time */ }
+    }
     try {
       const guest = await guestItems();
       for (const it of guest) await outbox.put({ ...it, user_id: user.id });
@@ -825,6 +928,7 @@ async function onAuthChanged() {
     const after = store.get(K.after);
     store.del(K.after);
     if (store.get(K.invite)) { if (store.get(K.invite + "_ok")) continueInvite(); else showInvite(); }
+    else if (store.get("pk_choose_after_signup")) openSections("signup");
     else if (after === "birth" && !profile?.birth_date && astroOn()) openBirth();
     else if (after === "friends") openFriends();
   } else friends = [];
@@ -957,7 +1061,6 @@ function openSettings() {
   $("#setWho").textContent = !user ? "You're using PausKIT as a guest. Create a free account to keep your journal." : myName() ? `Signed in as ${myName()}` : "Signed in. Add your name below so PausKIT knows what to call you.";
   $("#nameRow").hidden = !user;
   $("#setName").value = myName();
-  $("#astroToggle").checked = astroOn();
   $("#setAuth").textContent = user ? "Sign out" : "Log in or create an account";
   $("#setInstall").hidden = standalone;
   applyAstro();
@@ -973,12 +1076,8 @@ $("#setNameSave").onclick = async () => {
 };
 $("#setName").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("#setNameSave").click(); } });
 document.querySelectorAll("[data-open-settings]").forEach((b) => (b.onclick = (e) => { e.preventDefault(); openSettings(); }));
-$("#astroToggle").onchange = async () => {
-  const on = $("#astroToggle").checked;
-  try { await api.setAstro(on); } catch { toast("Saved on this device. We'll sync it next time you're online."); }
-  renderPage(); applyAstro();
-  toast(on ? "Astrology is on ✦" : "Astrology is off. You can turn it back on anytime.");
-};
+$("#setSections").onclick = () => { close("#settingsModal"); openSections("settings"); };
+$("#editSections").onclick = () => openSections("page");
 const closeSettingsThen = (fn) => () => { close("#settingsModal"); fn(); };
 $("#setChart").onclick = closeSettingsThen(() => $("#chartBtn").click());
 $("#setJournal").onclick = closeSettingsThen(() => $("#journalBtn").click());
@@ -1543,10 +1642,23 @@ addEventListener("online", () => {
 addEventListener("offline", () => { showNetbar(true); updateSyncNote(); renderNews(); });
 
 setWriteMode(writeMode);
-initNearby({ today: () => TODAY, track, openSettings, rerender: () => renderNearby(viewISO) });
+Sections.connectAccount({
+  get: () => (user && !DEMO ? user.user_metadata?.sections || null : null),
+  save: async (p) => { if (!user || DEMO || user.offline || !sb) return; const { data, error } = await sb.auth.updateUser({ data: { sections: p } }); if (error) throw error; if (data?.user) user = data.user; },
+  astro: astroOn,
+  setAstro: (on) => api.setAstro(on),
+});
+(() => { // brand-new visitors start with everything marked as seen; regular visitors get a one-line note about new things
+  let fresh = false; try { fresh = !localStorage.getItem("pk_welcome_done") && !localStorage.getItem("pk_seen_features") && !localStorage.getItem(K.astro); } catch { /* ignore */ }
+  if (fresh) { Sections.markAllSeen(); store.set(K.astro, false); } // astrology is opt-in for new visitors
+  Sections.showWhatsNew(() => openSections("whatsnew"));
+})();
+$("#welcomeTopics").onclick = () => { hideWelcome(); openSections("welcome"); };
+initNearby({ today: () => TODAY, track, openSettings, rerender: () => renderNearby(viewISO), isOn: Sections.isOn });
 renderPage();
 showOldDrafts();
 loadNews();
+loadTopics();
 showNetbar(false);
 api.init()
   .then(async () => { await onAuthChanged(); if (store.get(K.invite) && !user) showInvite(); })

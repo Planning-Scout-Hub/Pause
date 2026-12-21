@@ -17,8 +17,6 @@ const dayNum = (iso) => Math.floor(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) -
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 export const getPlace = () => store.get(K.place);
-export const weatherOn = () => store.get(K.wxOn) !== false;
-export const natureOn = () => store.get(K.natOn) !== false;
 
 // ── Moon ─────────────────────────────────────────────────────
 const SYNODIC = 29.530588853, NEW_MOON_REF = Date.UTC(2000, 0, 6, 18, 14);
@@ -93,46 +91,117 @@ async function getWeather(place) {
   return data;
 }
 
-// ── Local wildlife (iNaturalist) ─────────────────────────────
+// ── Local wildlife and plants (iNaturalist) ──────────────────
+// "Seasonal standouts": species seen near you far more often this month than in the rest of
+// the year, i.e. the ones doing something special right now (arriving, flowering, breeding...).
 const RADIUS_KM = 30;
-async function getSeasonal(place, month) {
+const INAT = "https://api.inaturalist.org/v1";
+const inat = (path, params) => fetch(`${INAT}/${path}?${new URLSearchParams({ lat: placeQ.lat, lng: placeQ.lon, radius: RADIUS_KM, quality_grade: "research", locale: "en", ...params })}`)
+  .then((x) => { if (!x.ok) throw new Error("inat"); return x.json(); });
+let placeQ = { lat: 0, lon: 0 };
+const PLANTISH = ["Plantae", "Fungi"];
+
+async function getStandouts(place, month) {
   const key = `${r2(place.lat)},${r2(place.lon)},${month}`, c = store.get(K.nat);
-  if (c && c.key === key && Date.now() - c.at < 7 * 864e5) return c.list;
-  const q = new URLSearchParams({ lat: r2(place.lat), lng: r2(place.lon), radius: RADIUS_KM, month, quality_grade: "research", per_page: 80, locale: "en" });
-  const r = await fetch(`https://api.inaturalist.org/v1/observations/species_counts?${q}`).then((x) => { if (!x.ok) throw new Error("inat"); return x.json(); });
-  const list = (r.results || []).filter((x) => x.taxon && x.taxon.name !== "Homo sapiens" && x.taxon.rank === "species").map((x) => ({
+  if (c && c.v === 2 && c.key === key && Date.now() - c.at < 7 * 864e5) return c.list;
+  placeQ = { lat: r2(place.lat), lon: r2(place.lon) };
+  const now = await inat("observations/species_counts", { month, per_page: 100 });
+  const rows = (now.results || []).filter((x) => x.taxon && x.taxon.rank === "species" && x.taxon.name !== "Homo sapiens");
+  if (!rows.length) return [];
+  const all = await inat("observations/species_counts", { taxon_id: rows.map((x) => x.taxon.id).join(","), per_page: 100 });
+  const year = Object.fromEntries((all.results || []).map((x) => [x.taxon.id, x.count]));
+  const sumNow = rows.reduce((a, x) => a + x.count, 0), sumYear = rows.reduce((a, x) => a + (year[x.taxon.id] || x.count), 0);
+  const list = rows.filter((x) => x.count >= 4).map((x) => ({
     id: x.taxon.id, count: x.count, sci: x.taxon.name, name: cap(x.taxon.preferred_common_name || x.taxon.name), group: x.taxon.iconic_taxon_name || "",
-    wiki: x.taxon.wikipedia_url || "", photo: x.taxon.default_photo?.license_code ? { url: x.taxon.default_photo.square_url, by: x.taxon.default_photo.attribution } : null }));
-  store.set(K.nat, { key, at: Date.now(), list });
+    wiki: (x.taxon.wikipedia_url || "").replace(/^http:/, "https:"),
+    photo: x.taxon.default_photo?.license_code ? { url: x.taxon.default_photo.square_url, by: x.taxon.default_photo.attribution } : null,
+    lift: (x.count / sumNow) / ((year[x.taxon.id] || x.count) / sumYear),
+  })).sort((a, b) => b.lift - a.lift);
+  store.set(K.nat, { v: 2, key, at: Date.now(), list });
   return list;
+}
+
+// Which months people see it here, and what state it's in this month (flowering, larvae...)
+function monthsText(ms) {
+  const runs = []; // contiguous runs on a circular year
+  const on = (m) => ms.includes(((m - 1 + 12) % 12) + 1);
+  for (const m of ms) if (!on(m - 1)) { let e = m; while (on(e + 1) && runs.length < 12 && e - m < 11) e++; runs.push([m, ((e - 1) % 12) + 1]); }
+  const nm = (m) => MONTHS[m - 1].slice(0, 3);
+  return runs.map(([a, b]) => (a === b ? MONTHS[a - 1] : `${nm(a)}–${nm(b)}`)).join(" and ");
+}
+const STAGE = { Flowering: "In flower right now", Fruiting: "Fruiting right now", "Flower Budding": "In bud right now",
+  Larva: "Mostly seen as larvae (the young stage) this month", Pupa: "Mostly seen as pupae this month", Egg: "Mostly seen as eggs this month",
+  Juvenile: "Lots of young ones this month", Nymph: "Mostly seen as nymphs (the young stage) this month" };
+async function whatNow(t, month) {
+  const out = [];
+  try {
+    const h = await inat("observations/histogram", { taxon_id: t.id, date_field: "observed", interval: "month_of_year" });
+    const m = h.results?.month_of_year || {}, tot = Object.values(m).reduce((a, b) => a + b, 0);
+    if (tot >= 12) {
+      const peak = Object.keys(m).map(Number).filter((k) => m[k] >= 1.5 * tot / 12);
+      if (peak.length && peak.length <= 6 && peak.includes(month)) out.push(`Seasonal: people here spot it mostly in ${monthsText(peak.sort((a, b) => a - b))}, so now is its time.`);
+    }
+  } catch { /* optional */ }
+  try {
+    const f = await inat("observations/popular_field_values", { taxon_id: t.id });
+    let best = null, total = 0;
+    for (const r of f.results || []) {
+      const label = r.controlled_value?.label, n = r.month_of_year?.[month] || 0;
+      if (r.controlled_attribute?.label !== (PLANTISH.includes(t.group) ? "Flowers and Fruits" : "Life Stage")) continue;
+      total += n; if (STAGE[label] && (!best || n > best.n)) best = { label, n };
+    }
+    if (best && best.n >= 5 && best.n >= total * 0.5) out.push(`${STAGE[best.label]}: ${Math.round(100 * best.n / total)}% of this month's photos near here show it.`);
+  } catch { /* optional */ }
+  return out;
+}
+
+// A fun fact from the species' Wikipedia article: the most surprising sentence of its summary
+const FUN = /\b(only|can|could|known for|famous|unusual|unlike|largest|smallest|longest|fastest|oldest|record|able to|despite|although|invasive|introduced|escaped|migrat|hibernat|nocturnal|toxic|poison|venom|edible|medicin|named after|nickname|symbol|sacred|legend|believed|mimic|sings?|song|nest|colon|live up to|lifespan|years|winter|summer|spring|autumn)\b/i;
+async function funFact(t) {
+  if (!t.wiki) return null;
+  const title = decodeURIComponent(t.wiki.split("/wiki/")[1] || "");
+  if (!title) return null;
+  try {
+    const d = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`).then((r) => (r.ok ? r.json() : null));
+    if (!d?.extract) return null;
+    const sents = d.extract.split(/(?<=[.!?])\s+(?=[A-Z])/).filter((x) => x.length > 30 && x.length < 260);
+    const scored = sents.map((x, i) => ({ x, s: (FUN.test(x) ? 3 : 0) + (/\d/.test(x) ? 1 : 0) - (i === 0 && /\bis a (species|genus|plant|bird|tree|shrub|moth|butterfly)\b/i.test(x) ? 4 : 0) }));
+    scored.sort((a, b) => b.s - a.s);
+    return { text: scored[0]?.x || sents[0], url: d.content_urls?.desktop?.page || t.wiki };
+  } catch { return null; }
+}
+
+async function dayPicks(place, iso, plants) {
+  const month = +iso.slice(5, 7), ck = `pk_nat_day_${plants ? "p" : "a"}`, key = `${r2(place.lat)},${r2(place.lon)},${iso}`;
+  const c = store.get(ck);
+  if (c && c.key === key) return c.items;
+  placeQ = { lat: r2(place.lat), lon: r2(place.lon) };
+  const list = (await getStandouts(place, month)).filter((x) => PLANTISH.includes(x.group) === plants);
+  const top = list.slice(0, 12), n = dayNum(iso), picks = [];
+  for (let i = 0; picks.length < 3 && i < top.length; i++) picks.push(top[(n * 3 + i) % top.length]);
+  const items = await Promise.all(picks.map(async (t) => ({ ...t, now: await whatNow(t, month), fun: await funFact(t) })));
+  store.set(ck, { key, items });
+  return items;
 }
 async function getRecent(place, todayISO) {
   const key = `${r2(place.lat)},${r2(place.lon)},${todayISO}`, c = store.get(K.recent);
   if (c && c.key === key && Date.now() - c.at < 3 * 3600e3) return c.list;
+  placeQ = { lat: r2(place.lat), lon: r2(place.lon) };
   const d1 = new Date(Date.parse(todayISO) - 7 * 864e5).toISOString().slice(0, 10);
-  const q = new URLSearchParams({ lat: r2(place.lat), lng: r2(place.lon), radius: RADIUS_KM, d1, quality_grade: "research", photos: "true", per_page: 30, order_by: "observed_on", order: "desc", locale: "en" });
-  const r = await fetch(`https://api.inaturalist.org/v1/observations?${q}`).then((x) => { if (!x.ok) throw new Error("inat"); return x.json(); });
-  const seen = new Set(), list = [];
+  const r = await inat("observations", { d1, photos: "true", per_page: 40, order_by: "observed_on", order: "desc" });
+  const list = [];
+  const seen = new Set();
   for (const o of r.results || []) {
     const t = o.taxon; if (!t || t.name === "Homo sapiens" || seen.has(t.id)) continue;
-    seen.add(t.id); list.push({ name: cap(t.preferred_common_name || t.name), sci: t.name, date: o.observed_on, url: `https://www.inaturalist.org/observations/${o.id}` });
-    if (list.length >= 4) break;
+    seen.add(t.id);
+    list.push({ name: cap(t.preferred_common_name || t.name), sci: t.name, group: t.iconic_taxon_name || "", date: o.observed_on, url: `https://www.inaturalist.org/observations/${o.id}` });
   }
   store.set(K.recent, { key, at: Date.now(), list });
   return list;
 }
-// Three different species for the day: a plant, a bird and one other living thing, rotating daily.
-function pickForDay(list, iso) {
-  const n = dayNum(iso), withPhoto = list.filter((x) => x.photo), pool = withPhoto.length >= 6 ? withPhoto : list;
-  const groups = [(x) => x.group === "Plantae", (x) => x.group === "Aves", (x) => !["Plantae", "Aves"].includes(x.group)];
-  const out = [];
-  for (const g of groups) { const g2 = pool.filter(g).slice(0, 25); if (g2.length) out.push(g2[(n * 7 + out.length * 3) % g2.length]); }
-  for (let i = 0; out.length < 3 && i < pool.length; i++) { const x = pool[(n + i) % pool.length]; if (!out.includes(x)) out.push(x); }
-  return out;
-}
 
 // ── Rendering ────────────────────────────────────────────────
-let ctx = { today: () => "", track: () => {}, openSettings: () => {} };
+let ctx = { today: () => "", track: () => {}, openSettings: () => {}, isOn: () => true };
 const placeShort = (p) => (p?.name || "").split(",")[0];
 function needPlace(box, what) {
   box.replaceChildren(el("p", { className: "fine" }, `Add your town in Settings to see ${what}.`),
@@ -143,7 +212,7 @@ const note = (n) => el("div", { className: "nature-note" }, el("p", {}, el("b", 
 let wxSeq = 0;
 async function renderWeather(iso) {
   const sec = $('[data-sec="weather"]'); if (!sec) return;
-  sec.hidden = !weatherOn(); if (sec.hidden) return;
+  sec.hidden = !ctx.isOn("weather"); if (sec.hidden) return;
   const place = getPlace(), lead = $("#weatherLead"), body = $("#weatherBody"), seq = ++wxSeq;
   if (!place) { lead.textContent = "Add your town to see today's weather."; needPlace(body, "your local weather"); return; }
   lead.textContent = `Checking the sky over ${placeShort(place)}…`;
@@ -176,64 +245,67 @@ async function renderWeather(iso) {
   }
 }
 
-let natSeq = 0;
-async function renderNature(iso) {
-  const sec = $('[data-sec="nature"]'); if (!sec) return;
-  sec.hidden = !natureOn(); if (sec.hidden) return;
-  const place = getPlace(), lead = $("#natureLead"), body = $("#natureBody"), seq = ++natSeq;
-  const moon = moonFor(iso), month = +iso.slice(5, 7);
-  const notes = MOON_NOTES.filter((x) => x.on.includes(moon.key));
-  const mn = notes[dayNum(iso) % notes.length];
-  const moonBox = el("div", { className: "moon-box" }, el("p", { className: "moon-now", textContent: `${moon.icon} ${moon.name} tonight · ${moon.lit}% lit` }), note(mn));
-  lead.textContent = place ? `${moon.icon} ${moon.name} · what's living around ${placeShort(place)} in ${MONTHS[month - 1]}` : `${moon.icon} ${moon.name} · how animals live by the moon`;
-  if (!place) { const b = el("div"); needPlace(b, "the plants and animals around you"); body.replaceChildren(moonBox, b); return; }
-  body.replaceChildren(moonBox, el("p", { className: "fine", textContent: `Looking for what's around ${placeShort(place)}…` }));
-  const parts = [moonBox];
-  // Weather-aware note (uses the cached forecast if there is one)
+function speciesCard(s) {
+  return el("div", { className: "sp" },
+    s.photo ? el("img", { src: s.photo.url, alt: s.name, loading: "lazy", width: 64, height: 64, title: s.photo.by }) : el("span", { className: "sp-ph", textContent: PLANTISH.includes(s.group) ? "🌿" : s.group === "Aves" ? "🐦" : "🐾" }),
+    el("div", {}, el("b", { textContent: s.name }), " ", el("i", { textContent: s.sci }),
+      ...s.now.map((t) => el("p", { className: "sp-now", textContent: t })),
+      s.fun ? el("p", { className: "sp-fun", textContent: s.fun.text }) : "",
+      el("span", { className: "sp-links" }, s.fun ? link(s.fun.url, "Wikipedia ↗") : s.wiki ? link(s.wiki, "Wikipedia ↗") : "", " · ", link(`https://www.inaturalist.org/taxa/${s.id}`, "Photos & map ↗"))));
+}
+const credit = (place, month) => el("p", { className: "fine" }, "Sightings shared by naturalists on ",
+  link(`https://www.inaturalist.org/observations?lat=${r2(place.lat)}&lng=${r2(place.lon)}&radius=${RADIUS_KM}&month=${month}&quality_grade=research`, "iNaturalist ↗"),
+  ` within ${RADIUS_KM} km; fun facts from Wikipedia. Photos belong to their authors (hover or long-press for credit).`);
+
+const seqs = {};
+async function renderLocal(iso, plants) {
+  const k = plants ? "plants" : "wildlife", sec = $(`[data-sec="${k}"]`); if (!sec) return;
+  sec.hidden = !ctx.isOn(k); if (sec.hidden) return;
+  const place = getPlace(), lead = $(`#${k}Lead`), body = $(`#${k}Body`), seq = (seqs[k] = (seqs[k] || 0) + 1);
+  const month = +iso.slice(5, 7), moon = moonFor(iso), parts = [];
+  if (!plants) {
+    const notes = MOON_NOTES.filter((x) => x.on.includes(moon.key));
+    parts.push(el("div", { className: "moon-box" }, el("p", { className: "moon-now", textContent: `${moon.icon} ${moon.name} tonight · ${moon.lit}% lit` }), note(notes[dayNum(iso) % notes.length])));
+  }
+  lead.textContent = place
+    ? (plants ? `What's flowering, fruiting and popping up around ${placeShort(place)} this ${MONTHS[month - 1]}` : `${moon.icon} ${moon.name} · who's busy around ${placeShort(place)} this ${MONTHS[month - 1]}`)
+    : (plants ? "Add your town to see what's in flower near you." : `${moon.icon} ${moon.name} · how animals live by the moon`);
+  if (!place) { const b = el("div"); needPlace(b, plants ? "what's growing near you" : "the animals around you"); body.replaceChildren(...parts, b); return; }
+  body.replaceChildren(...parts, el("p", { className: "fine", textContent: `Looking around ${placeShort(place)}…` }));
+  if (!plants) {
+    try {
+      const w = await getWeather(place), i = w.daily.time.indexOf(iso);
+      if (i >= 0) {
+        const cold = w.current_units?.temperature_2m === "°F" ? w.daily.temperature_2m_min[i] <= 39 : w.daily.temperature_2m_min[i] <= 4;
+        if (isRain(w.daily.weather_code[i]) || (w.daily.precipitation_probability_max?.[i] ?? 0) >= 60) parts.push(note(WEATHER_NOTES.rain));
+        else if (cold) parts.push(note(WEATHER_NOTES.cold));
+      }
+    } catch { /* weather is optional here */ }
+  }
   try {
-    const w = await getWeather(place), i = w.daily.time.indexOf(iso);
-    if (i >= 0) {
-      const cold = w.current_units?.temperature_2m === "°F" ? w.daily.temperature_2m_min[i] <= 39 : w.daily.temperature_2m_min[i] <= 4;
-      if (isRain(w.daily.weather_code[i]) || (w.daily.precipitation_probability_max?.[i] ?? 0) >= 60) parts.push(note(WEATHER_NOTES.rain));
-      else if (cold) parts.push(note(WEATHER_NOTES.cold));
-    }
-  } catch { /* weather is optional here */ }
-  try {
-    const list = await getSeasonal(place, month); if (seq !== natSeq) return;
-    const picks = pickForDay(list, iso);
-    if (picks.length) {
-      const grid = el("div", { className: "species" });
-      picks.forEach((s) => grid.append(el("div", { className: "sp" },
-        s.photo ? el("img", { src: s.photo.url, alt: s.name, loading: "lazy", width: 64, height: 64, title: s.photo.by }) : el("span", { className: "sp-ph", textContent: s.group === "Plantae" ? "🌿" : s.group === "Aves" ? "🐦" : "🐾" }),
-        el("div", {}, el("b", { textContent: s.name }), " ", el("i", { textContent: s.sci }),
-          el("small", { textContent: `Spotted ${s.count.toLocaleString("en-GB")} times near here in ${MONTHS[month - 1]} (all years)` }),
-          el("span", { className: "sp-links" }, link(`https://www.inaturalist.org/taxa/${s.id}`, "iNaturalist ↗"), s.wiki ? " · " : "", s.wiki ? link(s.wiki.replace(/^http:/, "https:"), "Wikipedia ↗") : "")))));
-      parts.push(el("h3", { className: "nature-h", textContent: `In season around ${placeShort(place)}` }), grid);
-    }
+    const items = await dayPicks(place, iso, plants); if (seq !== seqs[k]) return;
+    if (items.length) parts.push(el("h3", { className: "nature-h", textContent: plants ? `Standing out near you in ${MONTHS[month - 1]}` : `Busy near you in ${MONTHS[month - 1]}` }),
+      el("div", { className: "species" }, ...items.map(speciesCard)));
+    else parts.push(el("p", { className: "fine", textContent: "Not enough local sightings for this month yet. Naturalists near you can add some on iNaturalist." }));
     if (iso === ctx.today()) {
-      const recent = await getRecent(place, iso).catch(() => []); if (seq !== natSeq) return;
+      const recent = (await getRecent(place, iso).catch(() => [])).filter((o) => PLANTISH.includes(o.group) === plants).slice(0, 4); if (seq !== seqs[k]) return;
       if (recent.length) parts.push(el("h3", { className: "nature-h", textContent: "Spotted near you this week" }),
         el("ul", { className: "recent" }, ...recent.map((o) => el("li", {}, link(o.url, o.name), ` · ${new Date(o.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}`))));
     }
-    parts.push(el("p", { className: "fine" }, "Sightings shared by naturalists on ",
-      link(`https://www.inaturalist.org/observations?lat=${r2(place.lat)}&lng=${r2(place.lon)}&radius=${RADIUS_KM}&month=${month}&quality_grade=research`, "iNaturalist ↗"),
-      ` within ${RADIUS_KM} km. Photos belong to their authors (hover or long-press for credit).`));
+    parts.push(credit(place, month));
   } catch {
-    parts.push(el("p", { className: "fine", textContent: "Couldn't load local wildlife just now. Try again later." }));
+    parts.push(el("p", { className: "fine", textContent: "Couldn't load local nature just now. Try again later." }));
   }
-  if (seq === natSeq) body.replaceChildren(...parts);
+  if (seq === seqs[k]) body.replaceChildren(...parts);
 }
 
-export function renderNearby(iso) { renderWeather(iso); renderNature(iso); }
+export function renderNearby(iso) { renderWeather(iso); renderLocal(iso, false); renderLocal(iso, true); }
 
 // ── Settings: your place + section toggles ───────────────────
-export function initNearby({ today, track, openSettings, rerender }) {
-  ctx = { today, track: track || (() => {}), openSettings: openSettings || (() => {}) };
+export function initNearby({ today, track, openSettings, rerender, isOn }) {
+  ctx = { today, track: track || (() => {}), openSettings: openSettings || (() => {}), isOn: isOn || (() => true) };
   const show = () => { const p = getPlace(); $("#placeNow").textContent = p ? `📍 ${p.name}` : "No place set yet."; $("#placeClear").hidden = !p; };
-  const setPlace = (p) => { if (p) store.set(K.place, p); else store.del(K.place); store.del(K.wx); store.del(K.nat); store.del(K.recent); show(); rerender(); };
-  $("#wxToggle").checked = weatherOn(); $("#natToggle").checked = natureOn();
-  $("#wxToggle").onchange = () => { store.set(K.wxOn, $("#wxToggle").checked); ctx.track("weather_toggle", String($("#wxToggle").checked)); rerender(); };
-  $("#natToggle").onchange = () => { store.set(K.natOn, $("#natToggle").checked); ctx.track("nature_toggle", String($("#natToggle").checked)); rerender(); };
+  const setPlace = (p) => { if (p) store.set(K.place, p); else store.del(K.place); store.del(K.wx); store.del(K.nat); store.del(K.recent); store.del("pk_nat_day_a"); store.del("pk_nat_day_p"); show(); rerender(); };
   $("#placeClear").onclick = () => setPlace(null);
   let timer;
   $("#placeSearch").addEventListener("input", () => {
@@ -264,5 +336,4 @@ export function initNearby({ today, track, openSettings, rerender }) {
 export function refreshNearbySettings() {
   const p = getPlace();
   $("#placeNow").textContent = p ? `📍 ${p.name}` : "No place set yet."; $("#placeClear").hidden = !p;
-  $("#wxToggle").checked = weatherOn(); $("#natToggle").checked = natureOn();
 }

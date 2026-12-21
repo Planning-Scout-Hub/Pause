@@ -24,7 +24,7 @@ OUT = os.path.join(ROOT, "topics.json")
 UA = {"User-Agent": "PausKIT-topics/1.0 (+https://pauskit.com/; daily curiosity facts)"}
 SPAIN = ZoneInfo("Europe/Madrid")
 FIRST_MONTH = (2025, 1)          # how far back the archive is read
-SORT_PER_RUN = int(os.environ.get("SORT_PER_RUN", "500"))
+SORT_PER_RUN = int(os.environ.get("SORT_PER_RUN", "800"))
 BATCH = 20
 MIN_SCORE = 3
 
@@ -86,6 +86,19 @@ def strip_wikitext(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+PIC = re.compile(r"\s*\([^()]*\b(?:pictured|shown|illustrated|depicted|right|left|above|below)\b[^()]*\)", re.I)
+# Kept off a calm daily page, however accurate: sexual content and graphic violence or self-harm.
+UNSUITABLE = re.compile(r"\b(sex|sexual|sexually|porn\w*|nude|naked|nipples?|genital\w*|erotic\w*|rape[ds]?|raping|incest|p(a)?edophil\w*|suicide|self-harm|tortur\w*|beheaded|decapitat\w*|dismember\w*|cannibal\w*|massacre[ds]?|lynch\w*|mutilat\w*|gore|corpses?)\b", re.I)
+
+
+def tidy(text):
+    return re.sub(r"\s+([.,;:])", r"\1", PIC.sub("", text)).strip()
+
+
+def suitable(text):
+    return not UNSUITABLE.search(text)
+
+
 def parse_hook(line):
     m = re.match(r"^\*+\s*(?:\.\.\.|…)\s*that\s+(.*)$", line.strip())
     if not m:
@@ -103,7 +116,7 @@ def parse_hook(line):
     text = strip_wikitext(raw)
     if not text or not text.endswith("?"):
         return None
-    text = re.sub(r"\s*\((?:pictured|shown|illustrated|depicted)[^)]*\)", "", text, flags=re.I)
+    text = tidy(text)
     text = text[:-1].rstrip() + "."
     if text[:1].islower() and not (len(text) > 1 and text[1].isupper()):
         text = text[0].upper() + text[1:]
@@ -235,12 +248,12 @@ def build_day(pool, topics, iso):
     for key in TOPICS:
         if key in day:
             continue
-        cands = [h for h in pool["hooks"] if h.get("topic") == key and h.get("score", 0) >= MIN_SCORE and h["id"] not in used]
+        cands = [h for h in pool["hooks"] if h.get("topic") == key and h.get("score", 0) >= MIN_SCORE and h["id"] not in used and suitable(h["text"])]
         # most surprising first; among equals, the most recently featured (stable choice for a given pool)
         cands.sort(key=lambda h: (h["score"], h["month"]), reverse=True)
         for h in cands[:12]:
             s = summary(h["articles"][0])
-            if not s or s["title"] in taken_articles:
+            if not s or s["title"] in taken_articles or not suitable(s["more"]):
                 continue
             day[key] = {"id": h["id"], "text": h["text"], "more": s["more"], "link": {"name": s["title"], "url": s["url"]},
                         "from": f"Wikipedia's 'Did you know' ({h['month']})"}
@@ -254,6 +267,12 @@ def main():
     today = now.date()
     pool = json.load(open(POOL)) if os.path.exists(POOL) else {"hooks": [], "months_done": []}
     topics = json.load(open(OUT)) if os.path.exists(OUT) else {"days": {}, "used": []}
+    for h in pool["hooks"]:
+        h["text"] = tidy(h["text"])
+    for iso, day in topics["days"].items():
+        if iso >= today.isoformat():
+            for k in [k for k, v in day.items() if not suitable(v["text"]) or PIC.search(v["text"])]:
+                del day[k]
     print("Reading the Did you know archive…")
     refresh_pool(pool, today)
     print(f"Pool: {len(pool['hooks'])} hooks")

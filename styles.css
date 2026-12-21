@@ -573,3 +573,45 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .place-set > small { display: block; color: var(--muted); font-size: 13px; margin: 2px 0 6px; }
 .place-set .muted { margin: 4px 0 8px; }
 .place-set .place-results { margin: 6px 0 4px; }
+
+/* What's new: one quiet line, shown once per new feature */
+.whatsnew { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 14px; line-height: 1.4; color: var(--ink, #3a2f25);
+  background: #fff8e6; border: 1px dashed #e2c98f; border-radius: 10px; padding: 7px 10px; margin: 0 0 12px; }
+.whatsnew span { flex: 1 1 200px; }
+.whatsnew .wn-cta { background: var(--brown); color: #fff; border: 0; border-radius: 999px; padding: 4px 12px; font-weight: 700; font-size: 13px; cursor: pointer; }
+.whatsnew .wn-x { background: none; border: 0; font-size: 18px; line-height: 1; color: var(--muted); cursor: pointer; padding: 0 2px; }
+#settingsBtn, .bottom-nav [data-nav="me"] { position: relative; }
+#setDot { position: absolute; top: 4px; right: 2px; width: 7px; height: 7px; border-radius: 50%; background: var(--ribbon, #c0583a); }
+
+/* Section chooser */
+.chooser-count { font-size: 14px; color: var(--muted); margin: 4px 0 6px; }
+.chooser-count.over { color: var(--brown); }
+.chooser-h { font: 700 12.5px var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 14px 0 6px; }
+.chooser-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.chip-card { display: flex; align-items: center; gap: 10px; text-align: left; background: #fff; border: 1.5px solid #e6dccb; border-radius: 12px;
+  padding: 9px 10px; cursor: pointer; font: inherit; color: inherit; transition: border-color .15s, background .15s; }
+.chip-card:hover { border-color: #cdb99a; }
+.chip-card.on { border-color: var(--green); background: #f4f8ee; }
+.chip-card:focus-visible { outline: 2px dashed var(--green); outline-offset: 2px; }
+.cc-ico { flex: none; width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; font-size: 19px; background: #f5eee2; }
+.chip-card.on .cc-ico { background: #e3edd6; }
+.cc-txt { flex: 1; min-width: 0; }
+.cc-txt b { display: block; font-size: 15px; }
+.cc-txt small { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.3; }
+.cc-sw { flex: none; width: 34px; height: 20px; border-radius: 999px; background: #d9cfbf; position: relative; transition: background .15s; }
+.cc-sw::after { content: ""; position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .15s; }
+.chip-card.on .cc-sw { background: var(--green); }
+.chip-card.on .cc-sw::after { transform: translateX(14px); }
+#sectionsModal .sheet { max-width: 760px; }
+#sectionsDone { margin-top: 14px; position: sticky; bottom: 0; }
+.sections-btn { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: #fff; border: 1px solid #e6dccb; border-radius: 12px;
+  padding: 10px 12px; margin: 10px 0; font: inherit; color: inherit; cursor: pointer; }
+.sections-btn > span:nth-child(2) { flex: 1; }
+.sections-btn b { display: block; } .sections-btn small { display: block; color: var(--muted); font-size: 13px; }
+.sections-hint { text-align: center; margin: 4px 0 8px; font-size: 14px; }
+
+/* Curiosity sections, NASA picture, local species */
+.curio .lead { font-size: 16px; }
+.apod { display: block; width: 100%; max-height: 320px; object-fit: cover; border-radius: 10px; margin: 2px 0 8px; }
+.sp-now { margin: 3px 0 0; font-size: 14px; color: var(--green); font-weight: 600; }
+.sp-fun { margin: 3px 0 2px; font-size: 14.5px; }
