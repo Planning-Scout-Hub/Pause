@@ -1,0 +1,32 @@
+name: Curiosity topics
+on:
+  schedule:
+    # Times are UTC (15:41 and 21:11 in Spain in winter). Each run reads new Wikipedia "Did you know"
+    # facts, sorts a batch into topics and prepares today's and tomorrow's item for every topic.
+    - cron: "41 14 * * *"
+    - cron: "11 20 * * *"
+  workflow_dispatch:
+concurrency:
+  group: curiosity-topics
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  topics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build today's and tomorrow's curiosity facts
+        run: python scripts/build_topics.py
+        env:
+          CF_ACCOUNT_ID: 946988b3b2c389cd600ef11788a3370d   # Cloudflare account id (not a secret)
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      - name: Save changes
+        run: |
+          git config user.name "pause-bot"
+          git config user.email "pause-bot@users.noreply.github.com"
+          git add topics.json data/dyk_pool.json
+          git diff --staged --quiet || (git commit -m "Curiosity topics for $(date -u +%F)" && git pull --rebase --autostash -q && git push)
