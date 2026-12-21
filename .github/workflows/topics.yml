@@ -6,6 +6,9 @@ on:
     - cron: "41 14 * * *"
     - cron: "11 20 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/build_topics.py", ".github/workflows/topics.yml"]
 concurrency:
   group: curiosity-topics
   cancel-in-progress: false
