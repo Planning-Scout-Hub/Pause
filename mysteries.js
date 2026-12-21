@@ -335,3 +335,621 @@ export const MYSTERIES = [
     ask: "What has your mind been 'holding clenched' that a new way of looking at it might help release?"
   }
 ];
+
+// 'Go deeper' links for each item above (same order). Items added later carry their own `links` field.
+export const MYSTERY_LINKS = [
+[
+{
+"name": "Wikipedia: Hard problem of consciousness",
+"url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
+},
+{
+"name": "Wikipedia: David Chalmers",
+"url": "https://en.wikipedia.org/wiki/David_Chalmers"
+}
+],
+[
+{
+"name": "The study (eLife, 2022)",
+"url": "https://doi.org/10.7554/eLife.71624"
+},
+{
+"name": "Wikipedia: Yamanaka factors & stem cells",
+"url": "https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell"
+}
+],
+[
+{
+"name": "Wikipedia: Benjamin Libet",
+"url": "https://en.wikipedia.org/wiki/Benjamin_Libet"
+},
+{
+"name": "Wikipedia: Neuroscience of free will",
+"url": "https://en.wikipedia.org/wiki/Neuroscience_of_free_will"
+}
+],
+[
+{
+"name": "Wikipedia: Dark matter",
+"url": "https://en.wikipedia.org/wiki/Dark_matter"
+},
+{
+"name": "Wikipedia: Dark energy",
+"url": "https://en.wikipedia.org/wiki/Dark_energy"
+}
+],
+[
+{
+"name": "The Yale study (PNAS, 2011)",
+"url": "https://doi.org/10.1073/pnas.1112029108"
+},
+{
+"name": "Wikipedia: Default mode network",
+"url": "https://en.wikipedia.org/wiki/Default_mode_network"
+}
+],
+[
+{
+"name": "Wikipedia: What Is It Like to Be a Bat?",
+"url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"
+},
+{
+"name": "Wikipedia: Thomas Nagel",
+"url": "https://en.wikipedia.org/wiki/Thomas_Nagel"
+}
+],
+[
+{
+"name": "Wikipedia: Mechanistic interpretability",
+"url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability"
+},
+{
+"name": "Wikipedia: Explainable artificial intelligence",
+"url": "https://en.wikipedia.org/wiki/Explainable_artificial_intelligence"
+}
+],
+[
+{
+"name": "Wikipedia: Bernard Williams",
+"url": "https://en.wikipedia.org/wiki/Bernard_Williams"
+},
+{
+"name": "Wikipedia: Immortality",
+"url": "https://en.wikipedia.org/wiki/Immortality"
+}
+],
+[
+{
+"name": "Wikipedia: Ship of Theseus",
+"url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+}
+],
+[
+{
+"name": "Wikipedia: Mary's room",
+"url": "https://en.wikipedia.org/wiki/Knowledge_argument"
+},
+{
+"name": "Wikipedia: Frank Jackson",
+"url": "https://en.wikipedia.org/wiki/Frank_Cameron_Jackson"
+}
+],
+[
+{
+"name": "Wikipedia: Theories of general anaesthetic action",
+"url": "https://en.wikipedia.org/wiki/Theories_of_general_anaesthetic_action"
+},
+{
+"name": "Wikipedia: General anaesthesia",
+"url": "https://en.wikipedia.org/wiki/General_anaesthesia"
+}
+],
+[
+{
+"name": "Wikipedia: Blindsight",
+"url": "https://en.wikipedia.org/wiki/Blindsight"
+}
+],
+[
+{
+"name": "Wikipedia: John Maynard Keynes",
+"url": "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
+},
+{
+"name": "Wikipedia: Technological unemployment",
+"url": "https://en.wikipedia.org/wiki/Technological_unemployment"
+}
+],
+[
+{
+"name": "Wikipedia: Double-slit experiment",
+"url": "https://en.wikipedia.org/wiki/Double-slit_experiment"
+},
+{
+"name": "Wikipedia: Interpretations of quantum mechanics",
+"url": "https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics"
+}
+],
+[
+{
+"name": "Wikipedia: Simulation hypothesis",
+"url": "https://en.wikipedia.org/wiki/Simulation_hypothesis"
+},
+{
+"name": "Wikipedia: Nick Bostrom",
+"url": "https://en.wikipedia.org/wiki/Nick_Bostrom"
+}
+],
+[
+{
+"name": "Wikipedia: Moravec's paradox",
+"url": "https://en.wikipedia.org/wiki/Moravec's_paradox"
+}
+],
+[
+{
+"name": "The study (PLoS ONE, 2010)",
+"url": "https://doi.org/10.1371/journal.pone.0015591"
+},
+{
+"name": "Wikipedia: Placebo",
+"url": "https://en.wikipedia.org/wiki/Placebo"
+}
+],
+[
+{
+"name": "Wikipedia: Turritopsis dohrnii",
+"url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+}
+],
+[
+{
+"name": "The estimate (PLOS Biology, 2016)",
+"url": "https://doi.org/10.1371/journal.pbio.1002533"
+},
+{
+"name": "Wikipedia: Human microbiome",
+"url": "https://en.wikipedia.org/wiki/Human_microbiome"
+}
+],
+[
+{
+"name": "Wikipedia: Inattentional blindness",
+"url": "https://en.wikipedia.org/wiki/Inattentional_blindness"
+},
+{
+"name": "Wikipedia: The Invisible Gorilla",
+"url": "https://en.wikipedia.org/wiki/The_Invisible_Gorilla"
+}
+],
+[
+{
+"name": "Wikipedia: Memory reconsolidation",
+"url": "https://en.wikipedia.org/wiki/Memory_consolidation#Reconsolidation"
+},
+{
+"name": "Wikipedia: Elizabeth Loftus",
+"url": "https://en.wikipedia.org/wiki/Elizabeth_Loftus"
+}
+],
+[
+{
+"name": "Wikipedia: Experience machine",
+"url": "https://en.wikipedia.org/wiki/Experience_machine"
+},
+{
+"name": "Wikipedia: Robert Nozick",
+"url": "https://en.wikipedia.org/wiki/Robert_Nozick"
+}
+],
+[
+{
+"name": "The study (Science, 2014)",
+"url": "https://doi.org/10.1126/science.1250830"
+},
+{
+"name": "Wikipedia: Blaise Pascal",
+"url": "https://en.wikipedia.org/wiki/Blaise_Pascal"
+}
+],
+[
+{
+"name": "Wikipedia: Hayflick limit",
+"url": "https://en.wikipedia.org/wiki/Hayflick_limit"
+},
+{
+"name": "Wikipedia: Telomere",
+"url": "https://en.wikipedia.org/wiki/Telomere"
+}
+],
+[
+{
+"name": "Wikipedia: Chinese room",
+"url": "https://en.wikipedia.org/wiki/Chinese_room"
+},
+{
+"name": "Wikipedia: John Searle",
+"url": "https://en.wikipedia.org/wiki/John_Searle"
+}
+],
+[
+{
+"name": "The study (Current Biology, 2021)",
+"url": "https://doi.org/10.1016/j.cub.2021.01.026"
+},
+{
+"name": "Wikipedia: Lucid dream",
+"url": "https://en.wikipedia.org/wiki/Lucid_dream"
+}
+],
+[
+{
+"name": "Wikipedia: Fermi paradox",
+"url": "https://en.wikipedia.org/wiki/Fermi_paradox"
+}
+],
+[
+{
+"name": "The study (Psychopharmacology, 2006)",
+"url": "https://doi.org/10.1007/s00213-006-0457-5"
+},
+{
+"name": "Wikipedia: Psilocybin therapy",
+"url": "https://en.wikipedia.org/wiki/Psilocybin_therapy"
+}
+],
+[
+{
+"name": "Wikipedia: Teletransportation paradox",
+"url": "https://en.wikipedia.org/wiki/Teletransportation_paradox"
+},
+{
+"name": "Wikipedia: Derek Parfit",
+"url": "https://en.wikipedia.org/wiki/Derek_Parfit"
+}
+],
+[
+{
+"name": "The study (Science, 2013)",
+"url": "https://doi.org/10.1126/science.1241224"
+},
+{
+"name": "Wikipedia: Glymphatic system",
+"url": "https://en.wikipedia.org/wiki/Glymphatic_system"
+}
+],
+[
+{
+"name": "Wikipedia: Cephalopod intelligence",
+"url": "https://en.wikipedia.org/wiki/Cephalopod_intelligence"
+},
+{
+"name": "Wikipedia: Peter Godfrey-Smith",
+"url": "https://en.wikipedia.org/wiki/Peter_Godfrey-Smith"
+}
+],
+[
+{
+"name": "The results (Nature, 2025)",
+"url": "https://doi.org/10.1038/s41586-025-08888-1"
+},
+{
+"name": "Wikipedia: Global workspace theory",
+"url": "https://en.wikipedia.org/wiki/Global_workspace_theory"
+},
+{
+"name": "Wikipedia: Integrated information theory",
+"url": "https://en.wikipedia.org/wiki/Integrated_information_theory"
+}
+],
+[
+{
+"name": "Wikipedia: Hedonic treadmill",
+"url": "https://en.wikipedia.org/wiki/Hedonic_treadmill"
+}
+],
+[
+{
+"name": "Wikipedia: On the Shortness of Life",
+"url": "https://en.wikipedia.org/wiki/De_Brevitate_Vitae_(Seneca)"
+},
+{
+"name": "Wikipedia: Seneca",
+"url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+}
+],
+[
+{
+"name": "The study (PLOS Biology, 2019)",
+"url": "https://doi.org/10.1371/journal.pbio.3000021"
+},
+{
+"name": "Wikipedia: Mirror test",
+"url": "https://en.wikipedia.org/wiki/Mirror_test"
+}
+],
+[
+{
+"name": "Wikipedia: Anattā, the Buddhist 'not-self'",
+"url": "https://en.wikipedia.org/wiki/Anattā"
+},
+{
+"name": "Wikipedia: Bundle theory",
+"url": "https://en.wikipedia.org/wiki/Bundle_theory"
+}
+],
+[
+{
+"name": "Wikipedia: Split-brain",
+"url": "https://en.wikipedia.org/wiki/Split-brain"
+},
+{
+"name": "Wikipedia: Left-brain interpreter",
+"url": "https://en.wikipedia.org/wiki/Left-brain_interpreter"
+}
+],
+[
+{
+"name": "Wikipedia: Sorites paradox",
+"url": "https://en.wikipedia.org/wiki/Sorites_paradox"
+}
+],
+[
+{
+"name": "The study (Science, 2016)",
+"url": "https://doi.org/10.1126/science.aaf1703"
+},
+{
+"name": "Wikipedia: Greenland shark",
+"url": "https://en.wikipedia.org/wiki/Greenland_shark"
+}
+],
+[
+{
+"name": "Wikipedia: Arrow of time",
+"url": "https://en.wikipedia.org/wiki/Arrow_of_time"
+},
+{
+"name": "Wikipedia: Entropy",
+"url": "https://en.wikipedia.org/wiki/Entropy"
+}
+],
+[
+{
+"name": "Wikipedia: Boltzmann brain",
+"url": "https://en.wikipedia.org/wiki/Boltzmann_brain"
+}
+],
+[
+{
+"name": "The study (J. Neuroscience, 2011)",
+"url": "https://doi.org/10.1523/JNEUROSCI.5791-10.2011"
+},
+{
+"name": "Wikipedia: Mindfulness",
+"url": "https://en.wikipedia.org/wiki/Mindfulness"
+}
+],
+[
+{
+"name": "Wikipedia: Technological unemployment",
+"url": "https://en.wikipedia.org/wiki/Technological_unemployment"
+},
+{
+"name": "Wikipedia: Eudaimonia",
+"url": "https://en.wikipedia.org/wiki/Eudaimonia"
+}
+],
+[
+{
+"name": "Wikipedia: Time perception",
+"url": "https://en.wikipedia.org/wiki/Time_perception"
+},
+{
+"name": "Wikipedia: Predictive coding",
+"url": "https://en.wikipedia.org/wiki/Predictive_coding"
+}
+],
+[
+{
+"name": "Wikipedia: Zeno's paradoxes",
+"url": "https://en.wikipedia.org/wiki/Zeno's_paradoxes"
+}
+],
+[
+{
+"name": "The results (Nature, 2018)",
+"url": "https://doi.org/10.1038/s41586-018-0637-6"
+},
+{
+"name": "Wikipedia: Trolley problem",
+"url": "https://en.wikipedia.org/wiki/Trolley_problem"
+}
+],
+[
+{
+"name": "Wikipedia: Olbers' paradox",
+"url": "https://en.wikipedia.org/wiki/Olbers'_paradox"
+},
+{
+"name": "Wikipedia: Poe's Eureka",
+"url": "https://en.wikipedia.org/wiki/Eureka:_A_Prose_Poem"
+}
+],
+[
+{
+"name": "The study (Science Advances, 2021)",
+"url": "https://doi.org/10.1126/sciadv.abj5866"
+},
+{
+"name": "Wikipedia: Hypnagogia",
+"url": "https://en.wikipedia.org/wiki/Hypnagogia"
+}
+],
+[
+{
+"name": "The essay (The Atlantic, 2014)",
+"url": "https://www.theatlantic.com/magazine/archive/2014/10/why-i-hope-to-die-at-75/379329/"
+},
+{
+"name": "Wikipedia: Ezekiel Emanuel",
+"url": "https://en.wikipedia.org/wiki/Ezekiel_Emanuel"
+}
+],
+[
+{
+"name": "The study (Science, 2018)",
+"url": "https://doi.org/10.1126/science.aar4975"
+},
+{
+"name": "Wikipedia: Number sense in animals",
+"url": "https://en.wikipedia.org/wiki/Number_sense_in_animals"
+}
+],
+[
+{
+"name": "The study (Current Biology, 2015)",
+"url": "https://doi.org/10.1016/j.cub.2015.04.053"
+},
+{
+"name": "Wikipedia: The dress",
+"url": "https://en.wikipedia.org/wiki/The_dress"
+}
+],
+[
+{
+"name": "Wikipedia: AlphaGo versus Lee Sedol",
+"url": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol"
+}
+],
+[
+{
+"name": "The study (Science, 2006)",
+"url": "https://doi.org/10.1126/science.1130197"
+},
+{
+"name": "Wikipedia: Vegetative state",
+"url": "https://en.wikipedia.org/wiki/Vegetative_state"
+}
+],
+[
+{
+"name": "Wikipedia: Monty Hall problem",
+"url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+},
+{
+"name": "Wikipedia: Marilyn vos Savant",
+"url": "https://en.wikipedia.org/wiki/Marilyn_vos_Savant"
+}
+],
+[
+{
+"name": "The study (PNAS, 2004)",
+"url": "https://doi.org/10.1073/pnas.0407401101"
+},
+{
+"name": "Wikipedia: Gamma wave",
+"url": "https://en.wikipedia.org/wiki/Gamma_wave"
+}
+],
+[
+{
+"name": "Wikipedia: Wow! signal",
+"url": "https://en.wikipedia.org/wiki/Wow!_signal"
+}
+],
+[
+{
+"name": "Wikipedia: Lost in the mall technique",
+"url": "https://en.wikipedia.org/wiki/Lost_in_the_mall_technique"
+},
+{
+"name": "Wikipedia: False memory",
+"url": "https://en.wikipedia.org/wiki/False_memory"
+}
+],
+[
+{
+"name": "The study (Nature Communications, 2016)",
+"url": "https://doi.org/10.1038/ncomms12468"
+},
+{
+"name": "Wikipedia: Sleeping with half a brain",
+"url": "https://en.wikipedia.org/wiki/Unihemispheric_slow-wave_sleep"
+}
+],
+[
+{
+"name": "The study (arXiv, 2025)",
+"url": "https://arxiv.org/abs/2503.23674"
+},
+{
+"name": "Wikipedia: Turing test",
+"url": "https://en.wikipedia.org/wiki/Turing_test"
+}
+],
+[
+{
+"name": "The study (PLoS ONE, 2007)",
+"url": "https://doi.org/10.1371/journal.pone.0001295"
+},
+{
+"name": "Wikipedia: David Eagleman",
+"url": "https://en.wikipedia.org/wiki/David_Eagleman"
+}
+],
+[
+{
+"name": "The JWST check (Astrophysical Journal, 2024)",
+"url": "https://doi.org/10.3847/1538-4357/ad8c21"
+},
+{
+"name": "Wikipedia: Hubble tension",
+"url": "https://en.wikipedia.org/wiki/Hubble's_law#Hubble_tension"
+}
+],
+[
+{
+"name": "The original paper (Nature, 1976)",
+"url": "https://doi.org/10.1038/264746a0"
+},
+{
+"name": "Wikipedia: McGurk effect",
+"url": "https://en.wikipedia.org/wiki/McGurk_effect"
+}
+],
+[
+{
+"name": "Wikipedia: The New York Declaration",
+"url": "https://en.wikipedia.org/wiki/Animal_consciousness#New_York_Declaration_on_Animal_Consciousness"
+},
+{
+"name": "Wikipedia: Animal consciousness",
+"url": "https://en.wikipedia.org/wiki/Animal_consciousness"
+}
+],
+[
+{
+"name": "Wikipedia: Segmented sleep",
+"url": "https://en.wikipedia.org/wiki/Polyphasic_sleep#Segmented_sleep"
+},
+{
+"name": "Wikipedia: Roger Ekirch",
+"url": "https://en.wikipedia.org/wiki/Roger_Ekirch"
+}
+],
+[
+{
+"name": "Wikipedia: Mirror therapy",
+"url": "https://en.wikipedia.org/wiki/Mirror_therapy"
+},
+{
+"name": "Wikipedia: Phantom limb",
+"url": "https://en.wikipedia.org/wiki/Phantom_limb"
+},
+{
+"name": "Wikipedia: V. S. Ramachandran",
+"url": "https://en.wikipedia.org/wiki/V._S._Ramachandran"
+}
+]
+];

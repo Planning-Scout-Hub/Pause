@@ -542,3 +542,34 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .name-edit { display: flex; gap: 8px; }
 .name-edit input { flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid #D9C9AE; border-radius: 10px; font: inherit; font-size: 16px; background: #fff; }
 .name-edit .save { margin: 0; padding: 8px 16px; }
+
+/* Go deeper links (Food for Thought) */
+.deeper { font-size: 14.5px; line-height: 1.7; margin: 6px 0 10px; }
+.deeper b { font-weight: 700; color: var(--muted); margin-right: 2px; }
+.deeper a { color: var(--brown); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(0,0,0,.18); white-space: nowrap; }
+.deeper a:hover { border-bottom-color: currentColor; }
+.deeper .dot { color: #cbbfae; margin: 0 6px; }
+
+/* Weather */
+.wx-facts { list-style: none; padding: 0; margin: 4px 0 8px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 15px; }
+.wx-week { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; font-size: 14px; }
+.wx-week span { background: #fffaf0; border: 1px solid #eadfcd; border-radius: 8px; padding: 3px 8px; white-space: nowrap; }
+.wx-week b { font-weight: 700; }
+
+/* Nature near you */
+.moon-now { font-weight: 700; margin: 2px 0 6px; }
+.nature-note { margin: 0 0 10px; }
+.nature-note p { margin: 0 0 4px; }
+.nature-note a, .sp-links a, .recent a, #weatherBody a, #natureBody .fine a { color: var(--brown); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(0,0,0,.18); }
+.nature-h { font: 700 13px var(--body); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin: 12px 0 6px; }
+.species { display: grid; gap: 10px; }
+.sp { display: flex; gap: 10px; align-items: flex-start; }
+.sp img, .sp-ph { flex: none; width: 64px; height: 64px; border-radius: 10px; object-fit: cover; background: #f2eadc; display: grid; place-items: center; font-size: 26px; }
+.sp i { color: var(--muted); font-size: 14px; }
+.sp small { display: block; color: var(--muted); font-size: 13px; margin: 1px 0 2px; }
+.sp-links { font-size: 14px; }
+.recent { margin: 0 0 6px; padding-left: 18px; font-size: 15px; }
+.place-set { padding: 12px 14px; margin: 10px 0; border: 1px solid #eadfcd; border-radius: 12px; background: #fffaf0; }
+.place-set > small { display: block; color: var(--muted); font-size: 13px; margin: 2px 0 6px; }
+.place-set .muted { margin: 4px 0 8px; }
+.place-set .place-results { margin: 6px 0 4px; }

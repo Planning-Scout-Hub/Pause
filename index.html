@@ -165,6 +165,15 @@
         <div class="wotd-actions"><button class="share-btn small" data-share="word" type="button">Share</button></div>
       </div>
 
+      <details class="sec" data-sec="weather" hidden>
+        <summary>
+          <h2 class="hand"><span class="ico" aria-hidden="true">☂</span> Weather</h2>
+          <p class="lead" id="weatherLead"></p>
+          <span class="more-link">the day &amp; the week ahead</span>
+        </summary>
+        <div class="more" id="weatherBody"></div>
+      </details>
+
       <details class="sec" data-sec="news">
         <summary>
           <h2 class="hand"><span class="ico" aria-hidden="true">☀</span> Good News</h2>
@@ -188,6 +197,7 @@
         <div class="more">
           <p id="thoughtMore"></p>
           <p class="ask">Something to sit with: <em id="thoughtAsk"></em></p>
+          <p class="deeper" id="thoughtLinks" hidden></p>
           <button class="share-btn" data-share="thought" type="button">Share this</button>
         </div>
       </details>
@@ -224,6 +234,14 @@
           <div id="onThisDay" class="otd" hidden></div>
           <button class="share-btn" data-share="fact" type="button">Share this</button>
         </div>
+      </details>
+      <details class="sec" data-sec="nature" hidden>
+        <summary>
+          <h2 class="hand"><span class="ico" aria-hidden="true">❦</span> Nature Near You</h2>
+          <p class="lead" id="natureLead"></p>
+          <span class="more-link">the moon, the season &amp; what's around</span>
+        </summary>
+        <div class="more" id="natureBody"></div>
       </details>
     </section>
 
@@ -473,6 +491,15 @@
         <div class="name-edit"><input type="text" id="setName" maxlength="40" autocomplete="nickname" placeholder="e.g. Inga"><button type="button" class="save" id="setNameSave">Save</button></div>
       </div>
       <label class="switch-row"><span><b>Astrology ✦</b><small>Show Today in the Sky, your birth chart and friend matches.</small></span><input type="checkbox" id="astroToggle" role="switch"><i class="sw" aria-hidden="true"></i></label>
+      <div class="place-set">
+        <b>📍 Your place</b><small>For local weather and the nature around you. Kept only on this device.</small>
+        <p class="muted" id="placeNow"></p>
+        <div class="name-edit"><input type="search" id="placeSearch" placeholder="Type your town or city…" autocomplete="off" aria-label="Search for your town"><button type="button" class="save" id="placeGeo" title="Use my current location">Near me</button></div>
+        <div id="placeOpts" class="place-results"></div>
+        <button type="button" class="link" id="placeClear" hidden>Remove my place</button>
+      </div>
+      <label class="switch-row"><span><b>Weather ☂</b><small>Today's weather and the week ahead where you are.</small></span><input type="checkbox" id="wxToggle" role="switch"><i class="sw" aria-hidden="true"></i></label>
+      <label class="switch-row"><span><b>Nature near you ❦</b><small>The moon tonight, and plants and animals spotted around you this season.</small></span><input type="checkbox" id="natToggle" role="switch"><i class="sw" aria-hidden="true"></i></label>
       <div class="set-list">
         <button type="button" id="setChart" data-astro>✦ My birth chart</button>
         <button type="button" id="setJournal">✎ My journal</button>

@@ -1,6 +1,7 @@
 import { CONFIG } from "./config.js";
 import { THOUGHTS, PROMPTS, FACTS } from "./content.js";
-import { MYSTERIES, MYSTERIES_START } from "./mysteries.js";
+import { MYSTERIES, MYSTERIES_START, MYSTERY_LINKS } from "./mysteries.js";
+import { renderNearby, initNearby, refreshNearbySettings } from "./nearby.js";
 import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START, FACTS_SOURCED, FACTS_SOURCED_START } from "./daily.js";
 import * as Astro from "./astro.js";
 import { InkPad, inkCanvas, hasInk } from "./notebook.js";
@@ -252,7 +253,7 @@ function buildDay(iso) {
   // From 15 Nov 2026, Food for Thought is "the mysteries": one per day, never repeated.
   // Earlier days keep their original thought so saved journals still match.
   const mi = dayNum(iso) - dayNum(MYSTERIES_START);
-  const thought = mi >= 0 && mi < MYSTERIES.length ? MYSTERIES[mi] : pick(THOUGHTS[theme]);
+  const thought = mi >= 0 && mi < MYSTERIES.length ? { ...MYSTERIES[mi], links: MYSTERIES[mi].links || MYSTERY_LINKS[mi] || [] } : pick(THOUGHTS[theme]);
   // From 19 Nov 2026, prompts and facts are one-per-day lists too (never repeated); earlier days unchanged.
   const di = dayNum(iso) - dayNum(DAILY_START);
   const prompt = di >= 0 && di < PROMPTS_DAILY.length ? PROMPTS_DAILY[di] : pick(PROMPTS[theme]);
@@ -279,6 +280,12 @@ function renderPage() {
   $("#thoughtText").textContent = day.thought.text;
   $("#thoughtMore").textContent = day.thought.more;
   $("#thoughtAsk").textContent = day.thought.ask;
+  const tl = $("#thoughtLinks"), links = day.thought.links || [];
+  tl.replaceChildren(); tl.hidden = !links.length;
+  if (links.length) {
+    tl.append(el("b", { textContent: "Go deeper:" }), " ");
+    links.forEach((l, i) => { if (i) tl.append(el("span", { className: "dot", textContent: "·" })); tl.append(el("a", { href: l.url, target: "_blank", rel: "noopener", textContent: l.name + " ↗", onclick: () => track("thought_link_click") })); });
+  }
   $("#factText").textContent = day.fact.text;
   $("#factMore").textContent = day.fact.more;
   $("#factTopic").textContent = day.fact.topic || "";
@@ -297,6 +304,7 @@ function renderPage() {
   renderWriter();
   renderNews();
   renderOnThisDay();
+  renderNearby(viewISO);
   if (DEMO) $("#demoBanner").hidden = false;
 }
 
@@ -953,6 +961,7 @@ function openSettings() {
   $("#setAuth").textContent = user ? "Sign out" : "Log in or create an account";
   $("#setInstall").hidden = standalone;
   applyAstro();
+  refreshNearbySettings();
   open("#settingsModal");
 }
 $("#settingsBtn").onclick = openSettings;
@@ -1534,6 +1543,7 @@ addEventListener("online", () => {
 addEventListener("offline", () => { showNetbar(true); updateSyncNote(); renderNews(); });
 
 setWriteMode(writeMode);
+initNearby({ today: () => TODAY, track, openSettings, rerender: () => renderNearby(viewISO) });
 renderPage();
 showOldDrafts();
 loadNews();
