@@ -66,6 +66,24 @@ export const CURATED = {
     "name": "Wikipedia: Barnacle goose myth",
     "url": "https://en.wikipedia.org/wiki/Barnacle_goose_myth"
    }
+  },
+  {
+   "text": "The Romans' favourite sauce was made from fish guts left to ferment in salty water.",
+   "more": "Garum was a fermented fish sauce made by crushing the innards of oily fish and leaving them in brine. It came in different grades and was eaten by all social classes, while the best fetched extraordinarily high prices. Its taste is thought to have been similar to today's Asian fish sauces.",
+   "why": "That savoury kick from a splash of fish sauce or soy sauce is a taste people have been chasing for over 2,000 years.",
+   "source": {
+    "name": "Wikipedia: Garum",
+    "url": "https://en.wikipedia.org/wiki/Garum"
+   }
+  },
+  {
+   "text": "Romans may have cleaned up after the toilet with a sea sponge on a stick.",
+   "more": "The xylospongium, or 'sponge on a stick', was a wooden stick with a sea sponge fixed to one end, found in Roman latrines. It has traditionally been seen as a shared wiping tool, rinsed in water or vinegar, but the ancient sources are vague and some researchers think it was really a toilet brush.",
+   "why": "Even the most private everyday habits have a history, and people have solved the same small problems in very different ways.",
+   "source": {
+    "name": "Wikipedia: Xylospongium",
+    "url": "https://en.wikipedia.org/wiki/Xylospongium"
+   }
   }
  ],
  "countries": [
@@ -130,6 +148,24 @@ export const CURATED = {
    "source": {
     "name": "NPR",
     "url": "https://www.npr.org/2025/10/22/nx-s1-5582748/iceland-mosquitoes-first-time"
+   }
+  },
+  {
+   "text": "Switzerland has around 370,000 nuclear fallout shelters, with room for over nine million people.",
+   "more": "A Swiss law from 1963 aims for a protected place for every inhabitant and made shelters part of new homes. About 5,000 of the shelters are public; coverage varies by region, from 107% of residents in the canton of Bern to 76% in Geneva. Many sit unused, and some owners turn theirs into wine cellars or party rooms.",
+   "why": "A country's history and worries can be hiding right under people's houses, in rooms they now use to store wine.",
+   "source": {
+    "name": "Swissinfo (2026)",
+    "url": "https://www.swissinfo.ch/eng/demographics/switzerland-trying-to-keep-nuclear-shelters-up-and-running-with-some-being-turned-into-wine-cellars-or-party-rooms/91560820"
+   }
+  },
+  {
+   "text": "A Japanese rail company once publicly apologised because a train left 20 seconds early.",
+   "more": "In November 2017, a train on the Tsukuba Express line between Tokyo and Tsukuba departed at 9:44:20 instead of 9:44:40. The company said the crew hadn't checked the departure time properly and apologised for the inconvenience, even though no passengers had complained.",
+   "why": "'On time' means very different things around the world; in some places, a few seconds really count.",
+   "source": {
+    "name": "RTÉ News: Japanese rail operator issues apology for early departure",
+    "url": "https://www.rte.ie/news/world/2017/1116/920617-japan-rail-apology-for-early-departure"
    }
   }
  ],
@@ -196,6 +232,24 @@ export const CURATED = {
     "name": "Wikipedia: Mpemba effect",
     "url": "https://en.wikipedia.org/wiki/Mpemba_effect"
    }
+  },
+  {
+   "text": "Raindrops aren't tear-shaped: bigger ones look more like the top of a hamburger bun.",
+   "more": "Small raindrops, under 1 millimetre in radius, are almost perfect spheres. Larger drops get flattened underneath as they fall, into a bun shape. Once a drop's radius passes about 4 millimetres, it bends into a parachute shape and breaks into smaller drops.",
+   "why": "The neat teardrop in every drawing of rain is a myth; nature often looks different from the symbols we use for it.",
+   "source": {
+    "name": "USGS: Raindrops are Different Shapes",
+    "url": "https://www.usgs.gov/water-science-school/science/are-raindrops-shaped-teardrops"
+   }
+  },
+  {
+   "text": "Violet light bounces around the sky even more than blue, so why isn't the sky purple?",
+   "more": "Sunlight contains every colour. Tiny air molecules scatter short-wavelength light, the blue end of the rainbow, much more than red, so blue light reaches your eyes from all over the sky. Violet scatters even more, but sunlight contains less violet than blue, and our eyes are more sensitive to blue.",
+   "why": "The colour of the sky is partly about the air and partly about your eyes: what you see is always teamwork between the world and your body.",
+   "source": {
+    "name": "Royal Observatory Greenwich: Why is the sky blue?",
+    "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+   }
   }
  ],
  "body": [
@@ -260,6 +314,24 @@ export const CURATED = {
    "source": {
     "name": "Scientific Reports (White et al., 2019)",
     "url": "https://doi.org/10.1038/s41598-019-44097-3"
+   }
+  },
+  {
+   "text": "People with strong friendships and family ties are linked to a 50% higher chance of survival over time.",
+   "more": "In 2010, researchers combined 148 studies covering 308,849 people, followed for 7.5 years on average. Those with stronger social relationships had a 50% higher likelihood of survival, an effect the authors called comparable with well-established risk factors for death. These studies are observational, so they show a link, not proof of cause.",
+   "why": "Time with friends and family isn't only pleasant; it may belong on the list of things that look after your health, next to sleep and movement.",
+   "source": {
+    "name": "PLOS Medicine (Holt-Lunstad, Smith & Layton, 2010)",
+    "url": "https://doi.org/10.1371/journal.pmed.1000316"
+   }
+  },
+  {
+   "text": "A few one-to-two-minute bursts of breathless everyday activity are linked to a lower risk of early death.",
+   "more": "A 2022 study used wearable devices to track 25,241 UK adults who didn't exercise, for about 7 years on average. Those who did around three short bursts a day of vigorous activity as part of daily life (not workouts) had a 38–40% lower risk of dying from any cause or from cancer, and a 48–49% lower risk of dying from heart and blood-vessel disease. It's an observational study, so it shows a link, not proof.",
+   "why": "Healthy movement doesn't have to mean a gym session; the brisk, puffing moments already in your day may count too.",
+   "source": {
+    "name": "Nature Medicine (Stamatakis et al., 2022)",
+    "url": "https://doi.org/10.1038/s41591-022-02100-x"
    }
   }
  ],
@@ -326,6 +398,24 @@ export const CURATED = {
     "name": "Wikipedia: Malaysia Airlines Flight 370",
     "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370"
    }
+  },
+  {
+   "text": "A clay disc found in 1908 is covered in stamped symbols that no one has ever been able to read.",
+   "more": "Italian archaeologist Luigi Pernier found the Phaistos Disc in a Minoan palace on the Greek island of Crete; it dates from the second millennium BC. It's about 16 cm across, made of fired clay, with 45 different signs, each pressed in with its own stamp, spiralling over both sides. Many people have claimed to decipher it, but no reading is accepted.",
+   "why": "One of the oldest examples of 'printing' we know is a message we still can't read; much of the past is still locked away.",
+   "source": {
+    "name": "Wikipedia: Phaistos Disc",
+    "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+   }
+  },
+  {
+   "text": "In December 1900, three lighthouse keepers vanished from a tiny Scottish island.",
+   "more": "A passing ship noticed the Flannan Isles light was out on 15 December 1900. When the relief boat Hesperus arrived on 26 December, keepers James Ducat, Thomas Marshall and Donald McArthur were gone; the clocks had stopped, and one set of oilskins was still inside. The official inquiry concluded that an extra-large wave probably swept them away, but no one was ever found.",
+   "why": "The sea can change in an instant, and when there are no witnesses, people fill the gaps with stories.",
+   "source": {
+    "name": "Wikipedia: Flannan Isles Lighthouse",
+    "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+   }
   }
  ],
  "myths": [
@@ -390,6 +480,24 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Sleipnir",
     "url": "https://en.wikipedia.org/wiki/Sleipnir"
+   }
+  },
+  {
+   "text": "In Iceland, 13 cheeky Yule Lads visit at Christmas, including one whose whole job is slamming doors.",
+   "more": "In Icelandic folklore, the Yule Lads arrive one by one from 12 December and leave one by one until 6 January. Each has his own silly habit: Spoon Licker steals cooking spoons, Sausage Swiper snatches sausages from the rafters, and Door Slammer bangs doors at night to wake everyone up. Children leave shoes on the windowsill for small gifts, or a rotten potato if they've been naughty.",
+   "why": "Every culture invents its own Christmas visitors; Iceland's are less jolly gift-giver and more mischievous houseguest.",
+   "source": {
+    "name": "Wikipedia: Icelandic Christmas folklore",
+    "url": "https://en.wikipedia.org/wiki/Icelandic_Christmas_folklore"
+   }
+  },
+  {
+   "text": "China's Monkey King bet he could leap out of the Buddha's hand, then scribbled on a 'pillar' that was a finger.",
+   "more": "In the classic Chinese novel Journey to the West, Sun Wukong can travel 108,000 li (about 54,000 km) in one somersault. He flies to what he thinks are pillars at the edge of the world, writes a boast calling himself 'Great Sage Equal to Heaven' and, cheekily, wees on one, only to learn they're the Buddha's fingers. The Buddha traps him under a mountain for 500 years to learn patience and humility.",
+   "why": "However clever we feel, there's often a bigger picture we can't see, and the oldest stories knew how to laugh about it.",
+   "source": {
+    "name": "Wikipedia: Sun Wukong",
+    "url": "https://en.wikipedia.org/wiki/Sun_Wukong"
    }
   }
  ],
@@ -456,6 +564,24 @@ export const CURATED = {
     "name": "Wikipedia: Software bug",
     "url": "https://en.wikipedia.org/wiki/Software_bug"
    }
+  },
+  {
+   "text": "The Slinky was invented after an engineer watched a spring 'walk' off a shelf.",
+   "more": "In 1943, American naval engineer Richard James saw a spring step its way downward after it was knocked off a shelf. He and his wife Betty turned it into a toy, and when it was demonstrated at the Gimbels department store in 1945, the first 400 sold in 90 minutes. About 300 million were sold in its first 60 years.",
+   "why": "Great ideas often hide in small accidents; the trick is noticing when something odd is also delightful.",
+   "source": {
+    "name": "Wikipedia: Slinky",
+    "url": "https://en.wikipedia.org/wiki/Slinky"
+   }
+  },
+  {
+   "text": "Super Glue was set aside as 'too sticky' twice before it became a product.",
+   "more": "In 1942, chemist Harry Coover came across cyanoacrylates while searching for materials for military plane cockpit covers, but they were deemed too sticky and set aside. In 1951, while he was overseeing Kodak chemists testing materials for jet canopies, they ran into the same stickiness again. In 1958 it went on sale as Eastman 910, and then as Super Glue.",
+   "why": "A 'failure' is sometimes a success waiting for the right question.",
+   "source": {
+    "name": "Wikipedia: Harry Coover",
+    "url": "https://en.wikipedia.org/wiki/Harry_Coover"
+   }
   }
  ],
  "music": [
@@ -520,6 +646,24 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Loudness war",
     "url": "https://en.wikipedia.org/wiki/Loudness_war"
+   }
+  },
+  {
+   "text": "The first music ever played in space was 'Jingle Bells', on a tiny harmonica and sleigh bells.",
+   "more": "In December 1965, Gemini 6 astronauts Tom Stafford and Wally Schirra jokingly radioed that they'd spotted an object going from north to south, hinting at Santa's sleigh. Then they played 'Jingle Bells' on a small harmonica and sleigh bells. In 1967 they gave the instruments to the Smithsonian's National Air and Space Museum.",
+   "why": "Even in the most high-tech, high-stakes places, people bring along a little fun and a piece of home.",
+   "source": {
+    "name": "Smithsonian Magazine: Sixty Years Ago, When Instruments Were Played in Space for the First Time, It Was 'Jingle Bells' All the Way",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/"
+   }
+  },
+  {
+   "text": "A music company once earned an estimated $2 million a year from 'Happy Birthday to You'.",
+   "more": "The tune goes back to 'Good Morning to All', a children's song by Kentucky sisters Mildred and Patty Hill, published in 1893. Warner/Chappell collected royalties mainly for commercial uses such as films, until a US judge ruled in September 2015 that it didn't own a copyright to the lyrics. A settlement followed, which was expected to put the song in the public domain.",
+   "why": "Even songs that feel as if they belong to everyone can be owned by someone; music is a business as well as an art.",
+   "source": {
+    "name": "Fortune (2015): 'Happy Birthday' Song Is About to Become Public Domain",
+    "url": "https://fortune.com/2015/12/09/happy-birthday-song-public-domain/"
    }
   }
  ],
@@ -635,6 +779,38 @@ export const CURATED = {
     "genre": "Literary fiction",
     "forWho": "Readers who enjoy quiet, emotional stories about regret and what we leave unsaid"
    }
+  },
+  {
+   "text": "A sharp-witted young woman and a proud rich man get each other completely wrong.",
+   "more": "In early 19th-century England, Elizabeth Bennet, the second-eldest of the Bennet daughters, meets the wealthy and aloof Mr Darcy, and their first impressions of each other are poor. Jane Austen's original title for the novel was 'First Impressions'.",
+   "why": "It has sold over 20 million copies and keeps appearing near the top of lists of most-loved books, and its opening line is one of the most famous in English. Readers love its wit, its sharp eye for social games and Elizabeth herself.",
+   "source": {
+    "name": "Wikipedia: Pride and Prejudice",
+    "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+   },
+   "book": {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "genre": "Classic · romantic comedy of manners",
+    "forWho": "Anyone who enjoys witty dialogue, slow-burn romance and people-watching"
+   }
+  },
+  {
+   "text": "Nine strangers, one thing in common: trees change their lives.",
+   "more": "The novel weaves together nine Americans across several generations whose experiences with trees slowly draw them together, some of them into the fight against forest destruction. One character, botanist Patricia Westerford, is heavily inspired by the life and work of forest ecologist Suzanne Simard.",
+   "why": "It won the 2019 Pulitzer Prize for Fiction and was shortlisted for the 2018 Man Booker Prize. The Pulitzer judges praised its 'ingeniously structured narrative that branches and canopies like the trees'.",
+   "source": {
+    "name": "Wikipedia: The Overstory",
+    "url": "https://en.wikipedia.org/wiki/The_Overstory"
+   },
+   "book": {
+    "title": "The Overstory",
+    "author": "Richard Powers",
+    "year": 2018,
+    "genre": "Literary fiction · nature",
+    "forWho": "Readers who love nature, big ideas and stories that weave many lives together"
+   }
   }
  ],
  "games": [
@@ -699,6 +875,24 @@ export const CURATED = {
    "source": {
     "name": "NPR (via KUOW)",
     "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
+   }
+  },
+  {
+   "text": "Hollow Knight: Silksong just got a whole new expansion for free, explored by sailing between areas.",
+   "more": "Sea of Sorrow, the first free expansion for Team Cherry's Silksong, came out on 11 December 2026. Instead of one big new map, it adds several smaller ones that you reach by sailing. Nintendo Life gave it 9 out of 10, calling it 'excellent, and completely free'.",
+   "why": "Not every big update costs money; some studios keep giving players more long after launch.",
+   "source": {
+    "name": "Nintendo Life: Hollow Knight: Silksong - Sea Of Sorrow review",
+    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow"
+   }
+  },
+  {
+   "text": "The James Bond game 007 First Light has sold over 5 million copies, and a sequel is now official.",
+   "more": "On 18 December 2026, developer IO Interactive and Amazon MGM Studios confirmed that a sequel is in development. First Light came out on 27 May for PlayStation 5, Xbox Series X|S and PC, and is IO Interactive's fastest-selling and highest-rated game. No release date for the sequel has been announced.",
+   "why": "Film heroes increasingly live in games too; for many people, the next big Bond adventure may be one they play rather than watch.",
+   "source": {
+    "name": "VGC: 007 First Light is officially getting a sequel",
+    "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
    }
   }
  ]
