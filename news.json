@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:44+00:00",
+ "updated": "2026-12-22T19:57+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1511,26 +1511,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "AI models find online encryption weaknesses",
-     "story": "Some AI models have found weaknesses in the complex math problems used to protect data online. These weaknesses were discovered by unreleased AI models from two companies. The companies reported their findings to US authorities and say they don't pose an immediate threat. They are now working to switch to more secure encryption methods.",
-     "why": "This could mean that our online information, like banking and private messages, may not be as secure as we thought. The companies are taking steps to address the issue and improve digital security.",
-     "topic": "AI & Tech",
-     "src_title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-     "source": "Tech Xplore",
      "link": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html",
-     "published": "2026-12-06",
-     "written_by": "ai"
+     "src_title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+     "headline": "AI models find online encryption weaknesses"
     },
     {
-     "headline": "New Model Predicts Solar Wind Speeds",
-     "story": "Solar gusts can disrupt important systems like GPS and power grids. A new model can estimate the speed of these gusts four days ahead. This is done using a machine learning-based approach. The model provides a range of possible speeds, which can help with preparation.",
-     "why": "This could help us prepare for disruptions to technology and infrastructure. By knowing when solar gusts are likely to occur, we can take steps to protect our systems.",
-     "topic": "Climate",
-     "src_title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
-     "source": "Phys.org",
      "link": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
-     "published": "2026-12-04",
-     "written_by": "ai"
+     "src_title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+     "headline": "New Model Predicts Solar Wind Speeds"
     }
    ],
    "word": {
@@ -2863,95 +2851,199 @@
      }
     ]
    }
+  },
+  "2026-12-23": {
+   "headline": "Brain Adapts to Robotic Thumb Quickly",
+   "story": "Researchers found that the brain can incorporate sensory information from a robotic thumb into its body map almost instantly. In a study, participants wore a 3D-printed robotic thumb and were able to distinguish materials and textures through it. The brain relied on sensory signals from the contact between the robotic thumb and the wearer's hand. After a week of training, the brain treated the robotic thumb more like a real finger.",
+   "why": "This could have important implications for prosthetics and brain-computer interfaces, suggesting that the brain can adapt to artificial limbs more easily than thought. It may lead to new developments in prosthetic technology, potentially improving the lives of people who use them.",
+   "topic": "Mind & Brain",
+   "src_title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "source": "Tech Xplore",
+   "link": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html",
+   "published": "2026-12-21",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Food prescriptions may help lower blood pressure",
+     "story": "A small pilot program tested a 'food-is-medicine' approach to help adults with high blood pressure. Participants received weekly produce prescriptions and coaching on a heart-healthy diet. The program showed early promise, with some improvement in blood pressure. However, a larger trial is needed to confirm its effectiveness.",
+     "why": "This research could lead to new ways to manage high blood pressure, especially for people with limited access to healthy food. It explores the idea of making nutritious food a part of medical treatment, which could have a positive impact on overall health.",
+     "topic": "Demographics",
+     "src_title": "Could a grocery prescription help lower blood pressure? A pilot program shows early promise",
+     "source": "Medical Xpress",
+     "link": "https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html",
+     "published": "2026-12-22",
+     "written_by": "ai"
+    },
+    {
+     "headline": "NASA Improves Solar Storm Predictions",
+     "story": "NASA's new sun-watching mission has successfully predicted a solar storm's arrival time. This is a significant improvement, as space forecasters previously had trouble tracking these storms. The mission was able to narrow down the arrival time to within 30 minutes. This was done using data collected hours before the storm hit.",
+     "why": "Being able to predict solar storms more accurately could give us more time to prepare and protect important systems like electrical grids and satellites. This could help prevent disruptions to our daily lives.",
+     "topic": "Space",
+     "src_title": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
+     "published": "2026-12-21",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Adapt",
+    "meaning": "Like the brain, we can adapt to new things, what can you adjust to today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-23",
+    "events": [
+     {
+      "year": 1997,
+      "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+      "link": "https://en.wikipedia.org/wiki/Pioneer_Helmet"
+     },
+     {
+      "year": 1990,
+      "text": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
+      "link": "https://en.wikipedia.org/wiki/1990_Slovenian_independence_referendum"
+     },
+     {
+      "year": 1958,
+      "text": "Tokyo Tower, then the world's tallest freestanding tower, opened.",
+      "link": "https://en.wikipedia.org/wiki/Tokyo_Tower"
+     },
+     {
+      "year": 1957,
+      "text": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
+      "link": "https://en.wikipedia.org/wiki/Australia_national_cricket_team"
+     },
+     {
+      "year": 1954,
+      "text": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
+      "link": "https://en.wikipedia.org/wiki/Joseph_E._Murray"
+     },
+     {
+      "year": 1919,
+      "text": "The Sex Disqualification (Removal) Act was enacted, lifting most of the existing common-law restrictions on women in the United Kingdom.",
+      "link": "https://en.wikipedia.org/wiki/Sex_Disqualification_(Removal)_Act_1919"
+     },
+     {
+      "year": 1888,
+      "text": "Dutch painter Vincent van Gogh (pictured), during a bout of mental illness, severed part of his left ear and gave it to a woman in a brothel in Arles, France.",
+      "link": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+     },
+     {
+      "year": 1823,
+      "text": "A Visit from St. Nicholas, also known as The Night Before Christmas, was first published anonymously; authorship was later attributed to Clement Clarke Moore.",
+      "link": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+     },
+     {
+      "year": 1815,
+      "text": "Jane Austen's novel Emma was first published, the last novel released during her lifetime.",
+      "link": "https://en.wikipedia.org/wiki/Jane_Austen"
+     },
+     {
+      "year": 1783,
+      "text": "George Washington resigned as commander-in-chief of the Continental Army at the Maryland State House in Annapolis (painting shown).",
+      "link": "https://en.wikipedia.org/wiki/George_Washington"
+     },
+     {
+      "year": 583,
+      "text": "Yohl Ikʼnal (signature pictured) acceded to the throne of the Maya city-state of Palenque.",
+      "link": "https://en.wikipedia.org/wiki/Yohl_Ik%CA%BCnal"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-22",
+  "date": "12-23",
   "events": [
    {
-    "year": 2014,
-    "text": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
-    "link": "https://en.wikipedia.org/wiki/United_States_Copyright_Office"
-   },
-   {
-    "year": 2008,
-    "text": "A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.",
-    "link": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill"
-   },
-   {
-    "year": 2001,
-    "text": "Burhanuddin Rabbani of the Northern Alliance handed over power in Afghanistan to the interim government headed by Hamid Karzai.",
-    "link": "https://en.wikipedia.org/wiki/Burhanuddin_Rabbani"
-   },
-   {
     "year": 1997,
-    "text": "Hussein Farrah Aidid relinquished the disputed title of President of Somalia.",
-    "link": "https://en.wikipedia.org/wiki/Hussein_Farrah_Aidid"
+    "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+    "link": "https://en.wikipedia.org/wiki/Pioneer_Helmet"
    },
    {
-    "year": 1984,
-    "text": "While riding a New York City Subway train, Bernhard Goetz shot four African-American youths who had attempted to rob him, sparking a nationwide debate on vigilantism, racism, and the legal limits of self-defense.",
-    "link": "https://en.wikipedia.org/wiki/New_York_City_Subway"
+    "year": 1990,
+    "text": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
+    "link": "https://en.wikipedia.org/wiki/1990_Slovenian_independence_referendum"
    },
    {
-    "year": 1948,
-    "text": "Chaired by Sjafruddin Prawiranegara, the Emergency Government of the Republic of Indonesia was established to counter Dutch attempts to re-assert colonial control.",
-    "link": "https://en.wikipedia.org/wiki/Sjafruddin_Prawiranegara"
+    "year": 1958,
+    "text": "Tokyo Tower, then the world's tallest freestanding tower, opened.",
+    "link": "https://en.wikipedia.org/wiki/Tokyo_Tower"
    },
    {
-    "year": 1937,
-    "text": "The Lincoln Tunnel, connecting New York City to Weehawken, New Jersey, opened.",
-    "link": "https://en.wikipedia.org/wiki/Lincoln_Tunnel"
+    "year": 1957,
+    "text": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
+    "link": "https://en.wikipedia.org/wiki/Australia_national_cricket_team"
    },
    {
-    "year": 1920,
-    "text": "The Congress of Soviets approved the GOELRO plan, the first Soviet plan for national economic recovery and development.",
-    "link": "https://en.wikipedia.org/wiki/Congress_of_Soviets"
+    "year": 1954,
+    "text": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
+    "link": "https://en.wikipedia.org/wiki/Joseph_E._Murray"
    },
    {
-    "year": 1885,
-    "text": "Itō Hirobumi, a samurai from Chōshū, became the first prime minister of Japan.",
-    "link": "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi"
+    "year": 1919,
+    "text": "The Sex Disqualification (Removal) Act was enacted, lifting most of the existing common-law restrictions on women in the United Kingdom.",
+    "link": "https://en.wikipedia.org/wiki/Sex_Disqualification_(Removal)_Act_1919"
    },
    {
-    "year": 401,
-    "text": "Pope Innocent I began his papacy, succeeding Anastasius I.",
-    "link": "https://en.wikipedia.org/wiki/Pope_Innocent_I"
+    "year": 1888,
+    "text": "Dutch painter Vincent van Gogh (pictured), during a bout of mental illness, severed part of his left ear and gave it to a woman in a brothel in Arles, France.",
+    "link": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+   },
+   {
+    "year": 1823,
+    "text": "A Visit from St. Nicholas, also known as The Night Before Christmas, was first published anonymously; authorship was later attributed to Clement Clarke Moore.",
+    "link": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+   },
+   {
+    "year": 1815,
+    "text": "Jane Austen's novel Emma was first published, the last novel released during her lifetime.",
+    "link": "https://en.wikipedia.org/wiki/Jane_Austen"
+   },
+   {
+    "year": 1783,
+    "text": "George Washington resigned as commander-in-chief of the Continental Army at the Maryland State House in Annapolis (painting shown).",
+    "link": "https://en.wikipedia.org/wiki/George_Washington"
+   },
+   {
+    "year": 583,
+    "text": "Yohl Ikʼnal (signature pictured) acceded to the throne of the Maya city-state of Palenque.",
+    "link": "https://en.wikipedia.org/wiki/Yohl_Ik%CA%BCnal"
    }
   ]
  },
- "prepared_for": "2026-12-22",
- "candidates_today": 196,
+ "prepared_for": "2026-12-23",
+ "candidates_today": 180,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 3,
+  "https://reasonstobecheerful.world/feed/": 2,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 3,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 0,
   "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 26,
+  "https://www.sciencedaily.com/rss/top/science.xml": 25,
   "https://www.sciencedaily.com/rss/top/health.xml": 20,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 19,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 16,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 30,
-  "https://news.mit.edu/rss/research": 7,
+  "https://news.mit.edu/rss/research": 8,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
-  "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
+  "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 8,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 7,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 7,
+  "https://www.carbonbrief.org/feed": 6,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 15,
+  "https://www.pewresearch.org/feed/": 14,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 5,
-  "https://www.sciencedaily.com/rss/space_time.xml": 7,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 7,
+  "https://www.sciencedaily.com/rss/space_time.xml": 6,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
- "errors": [
-  "model write: Invalid control character at: line 2 column 327 (char 380)"
- ]
+ "errors": []
 }
