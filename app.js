@@ -1,7 +1,8 @@
 import { CONFIG } from "./config.js";
 import { THOUGHTS, PROMPTS, FACTS } from "./content.js";
 import { MYSTERIES, MYSTERIES_START, MYSTERY_LINKS } from "./mysteries.js";
-import { renderNearby, initNearby, refreshNearbySettings } from "./nearby.js";
+import { renderNearby, initNearby, refreshNearbySettings, getWeather, getPlace, moonFor } from "./nearby.js";
+import { initForYou, renderForYou, noteCard } from "./foryou.js";
 import * as Sections from "./sections.js";
 import { CURATED, CURATED_START } from "./curated.js";
 import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START, FACTS_SOURCED, FACTS_SOURCED_START } from "./daily.js";
@@ -311,7 +312,9 @@ function renderPage() {
   renderOnThisDay();
   applySections();
   renderNearby(viewISO);
+  renderForYou(viewISO);
   renderCuriosities(viewISO);
+  $("#jnoteOut").replaceChildren();
   if (DEMO) $("#demoBanner").hidden = false;
 }
 
@@ -1677,7 +1680,14 @@ Sections.connectAccount({
   if (FIRST_VISIT) Sections.markAllSeen();
   Sections.showWhatsNew(() => { openSettings(); $("#setSections").classList.add("pulse"); setTimeout(() => $("#setSections").classList.remove("pulse"), 2500); });
 })();
-initNearby({ today: () => TODAY, track, openSettings, rerender: () => renderNearby(viewISO), isOn: Sections.isOn });
+initNearby({ today: () => TODAY, track, openSettings, rerender: () => { renderNearby(viewISO); renderForYou(viewISO); }, isOn: Sections.isOn });
+initForYou({ isOn: Sections.isOn, weather: getWeather, place: getPlace, moon: moonFor, today: () => TODAY, track });
+$("#jnoteBtn").onclick = () => {
+  const out = $("#jnoteOut");
+  if (out.childElementCount) { out.replaceChildren(); return; }
+  out.replaceChildren(noteCard(writeMode === "hand" ? "" : ta.value)); track("journal_note");
+  if (writeMode === "hand") out.replaceChildren(el("div", { className: "fy-card" }, el("p", { textContent: "Notes work with typed pages for now: PausKIT can't read handwriting yet." })));
+};
 renderPage();
 showOldDrafts();
 loadNews();

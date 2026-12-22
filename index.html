@@ -160,6 +160,14 @@
         <p>Read one good thing, then write a few lines. No sign-up: your page is saved on this device.</p>
         <button type="button" class="save" id="welcomeGo">Write today's page ✎</button>
       </div>
+      <details class="sec" data-sec="foryou" hidden>
+        <summary>
+          <h2 class="hand"><span class="ico" aria-hidden="true">✦</span> Just for You</h2>
+          <p class="lead" id="foryouLead"></p>
+          <span class="more-link">your weather, your day</span>
+        </summary>
+        <div class="more" id="foryouBody"></div>
+      </details>
       <div class="wotd" id="wotd" data-sec="word">
         <span class="wotd-label">Word of the day</span>
         <strong class="wotd-word" id="word">…</strong>
@@ -285,6 +293,11 @@
           <span class="note sync" id="syncNote" hidden></span>
         </div>
         <button id="saveBtn" class="save" type="button">Save</button>
+      </div>
+      <div class="jnote" data-sec="jnote" hidden>
+        <button type="button" class="link" id="jnoteBtn">✍ A note on what I wrote</button>
+        <span class="fine">Read only on your device</span>
+        <div id="jnoteOut"></div>
       </div>
     </section>
   </main>

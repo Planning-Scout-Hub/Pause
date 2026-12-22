@@ -17,10 +17,12 @@ export const GROUPS = [
 ];
 // key, icon, name, what it is, group, on by default
 export const SECTIONS = [
+  ["foryou", "✦", "Just for you", "A note matched to your weather and your plans today", "daily", true],
+  ["jnote", "✍", "A note on what I wrote", "An optional button under your journal: a helpful, research-based note about what you wrote (read only on your device)", "daily", true],
   ["word", "✎", "Word of the day", "One word, inspired by today's good news", "daily", true],
   ["news", "☀", "Good News", "One hopeful story from science and the world", "daily", true],
   ["thought", "✧", "Food for Thought", "A mind-opening mystery and a question to sit with", "daily", true],
-  ["fact", "✦", "Surprise fact", "A verified fact from any subject", "daily", true],
+  ["fact", "★", "Surprise fact", "A verified fact from any subject", "daily", false],
   ["sky", "☾", "Today in the sky", "Astrology: a daily reading, your birth chart and friend matches", "daily", false],
   ["weather", "☂", "Weather", "Today and the week ahead where you are", "around", true],
   ["wildlife", "🦉", "Wildlife near you", "What local animals are up to this season, and by tonight's moon", "around", true],
@@ -50,6 +52,7 @@ export const byKey = Object.fromEntries(SECTIONS.map((s) => [s.key, s]));
 // New features, newest last. Each one is announced once with a small note, never a pop-up.
 export const FEATURES = [
   { id: "sections-2026-12", text: "New: choose your own sections, from Weather and Wildlife near you to History, Space, Music and more.", cta: "Choose" },
+  { id: "foryou-2026-12", text: "New: 'Just for you', a note for your weather and your plans today, plus an optional note on what you write.", cta: "Open" },
 ];
 
 const KEY = "pk_sections", SEEN = "pk_seen_features";

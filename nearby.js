@@ -78,7 +78,7 @@ const WMO = { 0: ["Clear sky", "☀️"], 1: ["Mostly clear", "🌤️"], 2: ["P
 const wmo = (c) => WMO[c] || ["—", "🌡️"];
 const isRain = (c) => (c >= 51 && c <= 67) || (c >= 80 && c <= 82) || c >= 95;
 
-async function getWeather(place) {
+export async function getWeather(place) {
   const key = `${r2(place.lat)},${r2(place.lon)}`, c = store.get(K.wx);
   if (c && c.key === key && Date.now() - c.at < 30 * 60e3) return c.data;
   const us = place.cc === "US";
