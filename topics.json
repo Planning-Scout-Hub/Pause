@@ -343,11 +343,84 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-11)"
    }
+  },
+  "2026-12-23": {
+   "history": {
+    "id": "1f915658b433",
+    "text": "On-anong Piyanatavajirabaddha, a royal concubine of King Vajiralongkorn of Thailand, also holds the military rank of lieutenant general.",
+    "more": "On-anong Piyanatavajirabaddha is a Thai military officer who has been the royal concubine of the Thai monarch in 2026, as the consort of King Rama X of Thailand. She holds the rank of lieutenant general and is a special royal guard officer. She has represented King Vajiralongkorn at official and religious ceremonies.",
+    "link": {
+     "name": "On-anong Piyanatavajirabaddha",
+     "url": "https://en.wikipedia.org/wiki/On-anong_Piyanatavajirabaddha"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "f79ecf66dc7d",
+    "text": "Over 10% of all black holes and neutron stars in the universe were once part of high-mass X-ray binaries, stealing gas from a massive star and converting it into high-energy radiation.",
+    "more": "A high-mass X-ray binary is a binary star system containing a compact object and a normal star more massive than approximately 8–10 solar masses (M☉).",
+    "link": {
+     "name": "High-mass X-ray binary",
+     "url": "https://en.wikipedia.org/wiki/High-mass_X-ray_binary"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "movies": {
+    "id": "8792ecc4711f",
+    "text": "A journalist was surprised that an Overwatch map had not been built in real life.",
+    "more": "Blizzard World is a map and fictional location in the 2016 online multiplayer hero shooter Overwatch and its 2023 sequel of the same name.",
+    "link": {
+     "name": "Blizzard World",
+     "url": "https://en.wikipedia.org/wiki/Blizzard_World"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "art": {
+    "id": "efed98977d94",
+    "text": "Experimental cellist Leila Bordreuil recorded one album in a New York subway station, and another in a Swiss church.",
+    "more": "Leila Bordreuil is a French-American cellist and experimental composer of noise music and free jazz, known for site-specific compositions in non-typical venues, unusual amplification, and her extensive use of dissonance, feedback, white noise, and improvisation.",
+    "link": {
+     "name": "Leila Bordreuil",
+     "url": "https://en.wikipedia.org/wiki/Leila_Bordreuil"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "food": {
+    "id": "4ceb37f33abb",
+    "text": "Recipes for scripture cakes include steps like \"add 6 Jeremiah 17:11\".",
+    "more": "A scripture cake is a fruit cake in which the recipe is formatted as a series of biblical references. A direction to add eggs, for instance, may read \"add 6 Jeremiah 17:11\", alluding to the opening lines \"Like a partridge that hatches eggs it did not lay\".",
+    "link": {
+     "name": "Scripture cake",
+     "url": "https://en.wikipedia.org/wiki/Scripture_cake"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "words": {
+    "id": "6b498fff8866",
+    "text": "Philosophers have discussed whether a hole in a cheese is an entity.",
+    "more": "An entity is something that exists. In its broadest sense, the concept is the most general category of being and encompasses anything that is identifiable, including living beings, inanimate objects, places, events, ideas, numbers, properties, and relations.",
+    "link": {
+     "name": "Entity",
+     "url": "https://en.wikipedia.org/wiki/Entity"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "sport": {
+    "id": "0b9334d7f19f",
+    "text": "A figure skater maxed out bonus points by putting all her jumps in the second half of an Olympic final, earning a gold medal and a rule patch.",
+    "more": "The women's singles figure skating competition at the 2018 Winter Olympics was held at the Gangneung Ice Arena in Gangneung, South Korea, on 21 and 23 February 2018, and featured 30 skaters from 20 nations.",
+    "link": {
+     "name": "Figure skating at the 2018 Winter Olympics – Women's singles",
+     "url": "https://en.wikipedia.org/wiki/Figure_skating_at_the_2018_Winter_Olympics_%E2%80%93_Women's_singles"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   }
   }
  },
  "used": [
   "00e4628d1e51",
   "08faef04bdb4",
+  "0b9334d7f19f",
   "0bad97f9b514",
   "0e24a32c604f",
   "14c8fc6ad23a",
@@ -356,6 +429,7 @@
   "1b2217538704",
   "1b8d04036921",
   "1d09469dff46",
+  "1f915658b433",
   "1fda61e03d1a",
   "21927a03e63d",
   "22d3ad9ab6f5",
@@ -366,10 +440,13 @@
   "451aae5d636f",
   "4607d20612b4",
   "47659a237752",
+  "4ceb37f33abb",
   "54c367e7f4bc",
   "601a4ef89909",
+  "6b498fff8866",
   "77ff94c32c3e",
   "78d127be826a",
+  "8792ecc4711f",
   "880940ee8a21",
   "88ed682c72b5",
   "8d16046b56d4",
@@ -381,9 +458,11 @@
   "df2fc79a60ad",
   "e16c20ac6593",
   "ec2a9950e32f",
+  "efed98977d94",
   "f2e96bef504e",
+  "f79ecf66dc7d",
   "fcdf14f31306"
  ],
- "updated": "2026-12-21T21:24+01:00",
+ "updated": "2026-12-22T03:03+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
