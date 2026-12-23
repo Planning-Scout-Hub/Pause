@@ -180,6 +180,16 @@
    "hook": "4 mysteries for the longest night of the year",
    "cta": "comment the number 1-4 + save",
    "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "carousel (good news)",
+   "topic": "Good news 17-23 Dec: methanimine detected on Titan (Phys.org), rare-earth-free glow-in-the-dark materials (ScienceDaily), robotic thumb integrated into body map (Tech Xplore) - all from news.json",
+   "files": "ig/goodnews-2026-12-23-*.jpg",
+   "caption": "ig/specs/goodnews-2026-12-23.caption.txt",
+   "hook": "3 bright things to end the year",
+   "cta": "comment the number 1-3 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
   }
  ]
 }
