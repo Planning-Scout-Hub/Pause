@@ -415,11 +415,84 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-11)"
    }
+  },
+  "2026-12-24": {
+   "history": {
+    "id": "71f6d981848a",
+    "text": "A Japanese newspaper once distributed newspapers made of kelp.",
+    "more": "The Hokkaido Shimbun , which is often abbreviated as Doshin , is a Japanese language daily regional newspaper published mainly in Hokkaidō, Japan by The Hokkaido Shimbun Press. As of April 2026, its morning edition has a circulation of 690,000. It was first published in Sapporo in 1887 as Hokkai Shimbun.",
+    "link": {
+     "name": "The Hokkaido Shimbun",
+     "url": "https://en.wikipedia.org/wiki/The_Hokkaido_Shimbun"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "88d2346fcbd5",
+    "text": "The city of Busan appointed a shark as an honorary ambassador.",
+    "more": "Bukangi (Korean: 부캉이) is a dusky shark discovered in the canal of North Port Waterfront Park in Dong District, Busan, South Korea on September 18, 2026. She left the canal on October 22, 2026 on her own after three unsuccessful rescue attempts. She was appointed as an honorary ambassador of Busan due to her nationwide popularity.",
+    "link": {
+     "name": "Bukangi",
+     "url": "https://en.wikipedia.org/wiki/Bukangi"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "movies": {
+    "id": "2ad12c25668c",
+    "text": "Tanita Tikaram's record label expected her album Ancient Heart to sell about 40,000 copies, but it went on to sell approximately 4 million worldwide.",
+    "more": "Ancient Heart is the debut studio album by British singer-songwriter Tanita Tikaram, released by WEA on 12 September 1988. Produced by Rod Argent and Peter Van Hooke, it combines folk and pop. Four singles were released from the album: \"Good Tradition\", \"Twist in My Sobriety\", \"Cathedral Song\" and \"World Outside Your Window\".",
+    "link": {
+     "name": "Ancient Heart",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Heart"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "art": {
+    "id": "0a47123e4012",
+    "text": "Paintings of Venice by William Henry Haines were passed off as the work of old Italian masters like Canaletto.",
+    "more": "William Henry Haines was an English landscape and genre painter. He exhibited paintings from 1843 until his death, sometimes under the name William Henry. He is best known for depicting scenes of Venice in the Victorian era.",
+    "link": {
+     "name": "William Henry Haines",
+     "url": "https://en.wikipedia.org/wiki/William_Henry_Haines"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "food": {
+    "id": "9e46d33ea8fd",
+    "text": "A Pixar-themed restaurant has a secret dining room.",
+    "more": "Lamplight Lounge is a restaurant located within the Pixar Pier area of Disney California Adventure, part of the Disneyland Resort in Anaheim, California, United States.",
+    "link": {
+     "name": "Lamplight Lounge",
+     "url": "https://en.wikipedia.org/wiki/Lamplight_Lounge"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "words": {
+    "id": "c4be4b21fcb5",
+    "text": "A 1982 anthology referred to Romanian writer Tiberiu Iliescu as still \"honing [his] craft\" – four years after his death aged 71.",
+    "more": "Tiberiu Iliescu was a Romanian writer, editor and teacher, intimately associated with the city of Craiova and the wider Oltenia region. He was born there into an artisan's family, and published his first literary contribution while still a student at Carol I High School.",
+    "link": {
+     "name": "Tiberiu Iliescu",
+     "url": "https://en.wikipedia.org/wiki/Tiberiu_Iliescu"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "sport": {
+    "id": "e07798dfadb5",
+    "text": "The highest scoring game in NFL history, where 113 points were scored, was \"a great defensive battle\".",
+    "more": "On November 27, 1966, the New York Giants played the Washington Redskins at District of Columbia Stadium in Washington, D.C. in week 12 of the 1966 NFL season. In the game, the Redskins defeated the Giants by a score of 72–41, making it the highest scoring game in NFL history at 113 combined points.",
+    "link": {
+     "name": "1966 New York Giants–Washington Redskins game",
+     "url": "https://en.wikipedia.org/wiki/1966_New_York_Giants%E2%80%93Washington_Redskins_game"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   }
   }
  },
  "used": [
   "00e4628d1e51",
   "08faef04bdb4",
+  "0a47123e4012",
   "0b9334d7f19f",
   "0bad97f9b514",
   "0e24a32c604f",
@@ -433,6 +506,7 @@
   "1fda61e03d1a",
   "21927a03e63d",
   "22d3ad9ab6f5",
+  "2ad12c25668c",
   "2dfa9dedc721",
   "2f25d7e5c0ef",
   "2f8b535f9660",
@@ -444,18 +518,23 @@
   "54c367e7f4bc",
   "601a4ef89909",
   "6b498fff8866",
+  "71f6d981848a",
   "77ff94c32c3e",
   "78d127be826a",
   "8792ecc4711f",
   "880940ee8a21",
+  "88d2346fcbd5",
   "88ed682c72b5",
   "8d16046b56d4",
   "9478708bc72a",
+  "9e46d33ea8fd",
   "a64a6ff9cfcd",
+  "c4be4b21fcb5",
   "cfc01522cece",
   "d54ad4880fc5",
   "dd81eabfb847",
   "df2fc79a60ad",
+  "e07798dfadb5",
   "e16c20ac6593",
   "ec2a9950e32f",
   "efed98977d94",
@@ -463,6 +542,6 @@
   "f79ecf66dc7d",
   "fcdf14f31306"
  ],
- "updated": "2026-12-22T21:33+01:00",
+ "updated": "2026-12-23T01:23+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
