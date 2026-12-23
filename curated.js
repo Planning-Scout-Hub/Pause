@@ -84,6 +84,15 @@ export const CURATED = {
     "name": "Wikipedia: Xylospongium",
     "url": "https://en.wikipedia.org/wiki/Xylospongium"
    }
+  },
+  {
+   "text": "In medieval Europe, your dinner plate was often a thick slice of stale bread.",
+   "more": "These bread 'plates' were called trenchers, from the French word trancher, 'to cut'. After the meal, a sauce-soaked trencher could be eaten, or handed out to servants or the poor. Later the name passed to small flat plates of wood or metal.",
+   "why": "Even something as ordinary as a plate has a history: the crockery we take for granted was once something you could eat.",
+   "source": {
+    "name": "Wikipedia: Trencher (tableware)",
+    "url": "https://en.wikipedia.org/wiki/Trencher_(tableware)"
+   }
   }
  ],
  "countries": [
@@ -166,6 +175,15 @@ export const CURATED = {
    "source": {
     "name": "RTÉ News: Japanese rail operator issues apology for early departure",
     "url": "https://www.rte.ie/news/world/2017/1116/920617-japan-rail-apology-for-early-departure"
+   }
+  },
+  {
+   "text": "One Pacific country moved the International Date Line so all its islands could share the same day.",
+   "more": "Kiribati, a nation of islands in the middle of the Pacific, was founded in 1979 with the date line running through it, so its western islands were nearly a full day ahead of its eastern ones. On 31 December 1994 the eastern islands jumped forward to UTC+13 and UTC+14, the most advanced time zone on Earth. Its Line Islands, including Kiritimati (Christmas Island), are now the first places to see each new day, and started the year 2000 before any other country.",
+   "why": "The date at the top of your page is a human agreement, not a law of nature. In a few days, Kiribati will be among the very first to welcome 2027.",
+   "source": {
+    "name": "Wikipedia: Time in Kiribati",
+    "url": "https://en.wikipedia.org/wiki/Time_in_Kiribati"
    }
   }
  ],
@@ -250,6 +268,15 @@ export const CURATED = {
     "name": "Royal Observatory Greenwich: Why is the sky blue?",
     "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
    }
+  },
+  {
+   "text": "Old church windows aren't thicker at the bottom because glass slowly 'flows'. That's a myth.",
+   "more": "A popular story says glass is really a liquid that sags over the centuries. Glass scientists calculated that medieval window glass would flow at most about 1 nanometre (a millionth of a millimetre) in a billion years, far too little to ever see. The real reason is how it was made: panes were cut from spun discs of glass that were thicker in the middle, and builders naturally put the thicker edge at the bottom.",
+   "why": "A neat explanation can be passed down for generations without being true. Sometimes the answer is in how a thing was made, not in strange physics.",
+   "source": {
+    "name": "The American Ceramic Society: Glass viscosity calculations definitively debunk the myth of observable flow in medieval windows",
+    "url": "https://ceramics.org/news/glass-viscosity-calculations-definitively-debunk-the-myth-of-observable-flow-in-medieval-windows/"
+   }
   }
  ],
  "body": [
@@ -332,6 +359,15 @@ export const CURATED = {
    "source": {
     "name": "Nature Medicine (Stamatakis et al., 2022)",
     "url": "https://doi.org/10.1038/s41591-022-02100-x"
+   }
+  },
+  {
+   "text": "Owning a dog is linked to a 24% lower risk of dying from any cause.",
+   "more": "A 2019 review in the journal Circulation: Cardiovascular Quality and Outcomes combined 10 studies covering over 3.8 million people. Compared with people without dogs, dog owners had a 24% lower risk of death from any cause and a 31% lower risk of dying from heart and blood-vessel problems. These studies show a link, not proof: the researchers couldn't account for things like dog owners already being fitter or living more healthily.",
+   "why": "Health isn't only made in clinics. Ordinary daily life, including who (or what) you share it with, may be part of the picture too.",
+   "source": {
+    "name": "American Heart Association News (2019): Here's more evidence your dog might lengthen your life",
+    "url": "https://www.heart.org/en/news/2019/10/08/heres-more-evidence-your-dog-might-lengthen-your-life"
    }
   }
  ],
@@ -416,6 +452,15 @@ export const CURATED = {
     "name": "Wikipedia: Flannan Isles Lighthouse",
     "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
    }
+  },
+  {
+   "text": "In 1925 a British explorer walked into the Brazilian wilderness looking for a lost city, and was never seen again.",
+   "more": "Percy Fawcett was convinced that an ancient city he called 'Z' lay hidden somewhere in Mato Grosso, Brazil. He set off with his eldest son Jack and Jack's friend Raleigh Rimmel, and the three vanished in 1925. Many rescue expeditions failed, and bones handed over in 1951 turned out not to be his.",
+   "why": "Even a century later, there are places on Earth where people can disappear without a trace, and questions that may never be answered.",
+   "source": {
+    "name": "Wikipedia: Percy Fawcett",
+    "url": "https://en.wikipedia.org/wiki/Percy_Fawcett"
+   }
   }
  ],
  "myths": [
@@ -498,6 +543,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Sun Wukong",
     "url": "https://en.wikipedia.org/wiki/Sun_Wukong"
+   }
+  },
+  {
+   "text": "Greek goblins cause mischief at Christmas, but leave a colander out and they'll waste the night counting its holes.",
+   "more": "In Greek folklore, the kalikantzaroi are small goblins said to spend the year underground, sawing at the great tree that holds up the world. From Christmas Day until Epiphany on 6 January they come up to make trouble. A colander by the door keeps them busy all night, because they never manage to count past two.",
+   "why": "People everywhere have found playful ways to make long winter nights less scary, and a kitchen colander may be the humblest hero in all of folklore.",
+   "source": {
+    "name": "Greek Reporter: Kalikantzaroi: Greece's Goblins Said to Appear From Christmas Until January 6",
+    "url": "https://greekreporter.com/2024/12/25/kalikantzaroi-greek-goblins-christmas/"
    }
   }
  ],
@@ -582,6 +636,15 @@ export const CURATED = {
     "name": "Wikipedia: Harry Coover",
     "url": "https://en.wikipedia.org/wiki/Harry_Coover"
    }
+  },
+  {
+   "text": "Velcro was invented after a hunting trip left a Swiss engineer and his dog covered in sticky burrs.",
+   "more": "In 1941 George de Mestral looked at burdock burrs under a microscope and saw tiny hooks that caught on anything with a loop. He copied the trick with two fabric strips, one of hooks and one of loops, applied for a Swiss patent in 1951 and was granted it in 1955. The name joins two French words: velours (velvet) and crochet (hook).",
+   "why": "Nature solved many of our problems first. The next great invention might be stuck to your trousers after a walk.",
+   "source": {
+    "name": "Wikipedia: Velcro",
+    "url": "https://en.wikipedia.org/wiki/Velcro"
+   }
   }
  ],
  "music": [
@@ -664,6 +727,15 @@ export const CURATED = {
    "source": {
     "name": "Fortune (2015): 'Happy Birthday' Song Is About to Become Public Domain",
     "url": "https://fortune.com/2015/12/09/happy-birthday-song-public-domain/"
+   }
+  },
+  {
+   "text": "Auto-Tune was made to quietly fix singers' off-key notes, until Cher turned it into a sound of its own.",
+   "more": "Auto-Tune, created by engineer Andy Hildebrand, was released in 1997 by Antares Audio Technologies to correct pitch. Cher's 1998 hit 'Believe' was the first commercial recording to use it as an obvious, robotic effect, and it went on to shape pop and hip-hop. It has also drawn protest: at the 2009 Grammys the band Death Cab for Cutie wore blue ribbons against it.",
+   "why": "Critics like Brian Eno say it 'turns a voice into every other voice', while many artists treat it as just another creative tool. Next time a voice sounds perfect, you might wonder: the singer, or the software?",
+   "source": {
+    "name": "Wikipedia: Auto-Tune",
+    "url": "https://en.wikipedia.org/wiki/Auto-Tune"
    }
   }
  ],
@@ -811,6 +883,22 @@ export const CURATED = {
     "genre": "Literary fiction · nature",
     "forWho": "Readers who love nature, big ideas and stories that weave many lives together"
    }
+  },
+  {
+   "text": "A comfort-loving hobbit is dragged out of his cosy home on a quest to rob a dragon.",
+   "more": "Bilbo Baggins likes his quiet life and his meals on time. Then the wizard Gandalf and thirteen dwarves turn up and sweep him off on a long journey to win back the dwarves' home and treasure from the dragon Smaug.",
+   "why": "It won a New York Herald Tribune prize for the best children's fiction of 1938, was nominated for the Carnegie Medal, and has sold an estimated 35 to 100 million copies. W. H. Auden called it 'one of the best children's stories of this century'.",
+   "source": {
+    "name": "Wikipedia: The Hobbit",
+    "url": "https://en.wikipedia.org/wiki/The_Hobbit"
+   },
+   "book": {
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "year": 1937,
+    "genre": "Fantasy · adventure",
+    "forWho": "Anyone, of any age, who wants a warm, funny adventure to read alone or aloud"
+   }
   }
  ],
  "games": [
@@ -893,6 +981,15 @@ export const CURATED = {
    "source": {
     "name": "VGC: 007 First Light is officially getting a sequel",
     "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
+   }
+  },
+  {
+   "text": "Pokémon began with a boy in Tokyo who loved catching insects so much he was nicknamed 'Dr. Bug'.",
+   "more": "Satoshi Tajiri grew up in Machida, Tokyo, collecting insects. As a game designer he wanted children to feel the joy of catching and collecting creatures, and seeing two Game Boys joined by a link cable gave him the idea for a game. The first Pokémon games took six years to make and came out in 1996.",
+   "why": "A childhood hobby can grow into something the whole world shares. The things you loved as a kid may still hold your best ideas.",
+   "source": {
+    "name": "Wikipedia: Satoshi Tajiri",
+    "url": "https://en.wikipedia.org/wiki/Satoshi_Tajiri"
    }
   }
  ]
