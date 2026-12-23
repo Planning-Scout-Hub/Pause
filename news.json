@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:57+00:00",
+ "updated": "2026-12-23T19:38+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1585,26 +1585,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "AI Guides Cyborg Cockroaches Through Obstacles",
-     "story": "Researchers have developed a system that uses AI to help cyborg cockroaches navigate through tight spaces and debris. The cockroaches are fitted with small electronics and sensors that guide them without needing external cameras. In lab tests, the assisted cockroaches successfully escaped obstacles in all trials. However, their performance in real rubble has not been tested yet.",
-     "why": "This technology could potentially help search for survivors in collapsed buildings, where it's difficult for people and robots to reach. It's a step towards using cyborg insects in hard-to-reach environments, which could be useful in rescue missions.",
-     "topic": "AI & Tech",
-     "src_title": "AI helps cyborg cockroaches navigate without camera tracking",
-     "source": "Tech Xplore",
      "link": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html",
-     "published": "2026-12-08",
-     "written_by": "ai"
+     "src_title": "AI helps cyborg cockroaches navigate without camera tracking",
+     "headline": "AI Guides Cyborg Cockroaches Through Obstacles"
     },
     {
-     "headline": "NASA's New Telescope Shares First Images",
-     "story": "NASA has revealed the first images from its new Roman Space Telescope. One of the images shows the Carina Nebula in great detail. The telescope will study billions of objects in space to learn more about how planets, stars, and galaxies form. It will also gather data on dark energy and exoplanets.",
-     "why": "This could help us better understand the universe and how it works. The information gathered by the telescope may also answer some big questions about space and the objects in it.",
-     "topic": "Space",
-     "src_title": "NASA’s Roman Space Telescope First Images Revealed",
-     "source": "NASA",
      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-     "published": "2026-12-07",
-     "written_by": "ai"
+     "src_title": "NASA’s Roman Space Telescope First Images Revealed",
+     "headline": "NASA's New Telescope Shares First Images"
     }
    ],
    "word": {
@@ -2952,96 +2940,157 @@
      }
     ]
    }
+  },
+  "2026-12-24": {
+   "headline": "Distant Red Dot Found in Space",
+   "story": "The James Webb Space Telescope has found a very distant Little Red Dot, which is a mysterious object in space. This Little Red Dot is special because it's from a time when the universe was very young, just 400 to 500 million years old. It might be an early stage in the formation of supermassive black holes. Astronomers are studying it to learn more about the universe's past.",
+   "why": "This discovery could help us understand how supermassive black holes formed and grew so quickly in the early universe. It's a step towards solving a big mystery in astronomy about these enormous objects.",
+   "topic": "Space",
+   "src_title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+   "published": "2026-12-23",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Blood Test May Help Detect Disease Early",
+     "story": "Researchers found 10 proteins in blood that could help identify people at risk of developing pulmonary hypertension. This discovery could lead to a less invasive test for early detection. The proteins were found to be associated with the risk of developing the disease. Further validation is needed before they can be used for early detection.",
+     "why": "This could mean earlier and more accurate diagnosis of pulmonary hypertension, which can be difficult to detect due to its nonspecific symptoms. It may also lead to new treatments by revealing the biological mechanisms of the disease.",
+     "topic": "Health",
+     "src_title": "Blood markers point to a new way to assess pulmonary hypertension risk",
+     "source": "Medical Xpress",
+     "link": "https://medicalxpress.com/news/2026-12-blood-markers-pulmonary-hypertension.html",
+     "published": "2026-12-22",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Seafloor habitats mapped with machine learning",
+     "story": "Researchers used machine learning to create detailed maps of seafloor habitats. They trained a model with acoustic data and underwater images to classify different types of seafloor materials. The model was able to identify materials like sand, mud, and rock. These maps can provide useful information for various activities.",
+     "why": "This could be helpful for things like fishing and conservation, as it gives us a better understanding of the seafloor. It could also aid in scientific research, providing more accurate information about these habitats.",
+     "topic": "Climate",
+     "src_title": "Using deep learning to determine substrate types in the Gulf of Alaska",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-deep-substrate-gulf-alaska.html",
+     "published": "2026-12-22",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Explore",
+    "meaning": "Like astronomers, uncover new secrets today.",
+    "theme": "Curiosity",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-24",
+    "events": [
+     {
+      "year": 1973,
+      "text": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
+      "link": "https://en.wikipedia.org/wiki/United_States_Congress"
+     },
+     {
+      "year": 1968,
+      "text": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
+      "link": "https://en.wikipedia.org/wiki/Apollo_8"
+     },
+     {
+      "year": 1955,
+      "text": "According to legend, the NORAD Tracks Santa program began after children began calling the Continental Air Defense Command Center to inquire about Santa Claus's whereabouts due to a misprinted phone number in an…",
+      "link": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+     },
+     {
+      "year": 1925,
+      "text": "Winnie-the-Pooh first appeared by name in a children's story in the London Evening News.",
+      "link": "https://en.wikipedia.org/wiki/Winnie-the-Pooh"
+     },
+     {
+      "year": 1871,
+      "text": "Aida, an opera by Giuseppe Verdi, made its debut in Cairo, Egypt.",
+      "link": "https://en.wikipedia.org/wiki/Aida"
+     },
+     {
+      "year": 1846,
+      "text": "The Sultanate of Brunei ceded the island of Labuan to the British Empire.",
+      "link": "https://en.wikipedia.org/wiki/Sultanate_of_Brunei_(1368%E2%80%931888)"
+     },
+     {
+      "year": 1818,
+      "text": "The Christmas carol \"Silent Night\" (audio featured) by Joseph Mohr and Franz Gruber was first performed in a church in Oberndorf bei Salzburg, Austria.",
+      "link": "https://en.wikipedia.org/wiki/Christmas_carol"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-23",
+  "date": "12-24",
   "events": [
    {
-    "year": 1997,
-    "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
-    "link": "https://en.wikipedia.org/wiki/Pioneer_Helmet"
+    "year": 1973,
+    "text": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
+    "link": "https://en.wikipedia.org/wiki/United_States_Congress"
    },
    {
-    "year": 1990,
-    "text": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
-    "link": "https://en.wikipedia.org/wiki/1990_Slovenian_independence_referendum"
+    "year": 1968,
+    "text": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
+    "link": "https://en.wikipedia.org/wiki/Apollo_8"
    },
    {
-    "year": 1958,
-    "text": "Tokyo Tower, then the world's tallest freestanding tower, opened.",
-    "link": "https://en.wikipedia.org/wiki/Tokyo_Tower"
+    "year": 1955,
+    "text": "According to legend, the NORAD Tracks Santa program began after children began calling the Continental Air Defense Command Center to inquire about Santa Claus's whereabouts due to a misprinted phone number in an…",
+    "link": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
    },
    {
-    "year": 1957,
-    "text": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
-    "link": "https://en.wikipedia.org/wiki/Australia_national_cricket_team"
+    "year": 1925,
+    "text": "Winnie-the-Pooh first appeared by name in a children's story in the London Evening News.",
+    "link": "https://en.wikipedia.org/wiki/Winnie-the-Pooh"
    },
    {
-    "year": 1954,
-    "text": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
-    "link": "https://en.wikipedia.org/wiki/Joseph_E._Murray"
+    "year": 1871,
+    "text": "Aida, an opera by Giuseppe Verdi, made its debut in Cairo, Egypt.",
+    "link": "https://en.wikipedia.org/wiki/Aida"
    },
    {
-    "year": 1919,
-    "text": "The Sex Disqualification (Removal) Act was enacted, lifting most of the existing common-law restrictions on women in the United Kingdom.",
-    "link": "https://en.wikipedia.org/wiki/Sex_Disqualification_(Removal)_Act_1919"
+    "year": 1846,
+    "text": "The Sultanate of Brunei ceded the island of Labuan to the British Empire.",
+    "link": "https://en.wikipedia.org/wiki/Sultanate_of_Brunei_(1368%E2%80%931888)"
    },
    {
-    "year": 1888,
-    "text": "Dutch painter Vincent van Gogh (pictured), during a bout of mental illness, severed part of his left ear and gave it to a woman in a brothel in Arles, France.",
-    "link": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
-   },
-   {
-    "year": 1823,
-    "text": "A Visit from St. Nicholas, also known as The Night Before Christmas, was first published anonymously; authorship was later attributed to Clement Clarke Moore.",
-    "link": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
-   },
-   {
-    "year": 1815,
-    "text": "Jane Austen's novel Emma was first published, the last novel released during her lifetime.",
-    "link": "https://en.wikipedia.org/wiki/Jane_Austen"
-   },
-   {
-    "year": 1783,
-    "text": "George Washington resigned as commander-in-chief of the Continental Army at the Maryland State House in Annapolis (painting shown).",
-    "link": "https://en.wikipedia.org/wiki/George_Washington"
-   },
-   {
-    "year": 583,
-    "text": "Yohl Ikʼnal (signature pictured) acceded to the throne of the Maya city-state of Palenque.",
-    "link": "https://en.wikipedia.org/wiki/Yohl_Ik%CA%BCnal"
+    "year": 1818,
+    "text": "The Christmas carol \"Silent Night\" (audio featured) by Joseph Mohr and Franz Gruber was first performed in a church in Oberndorf bei Salzburg, Austria.",
+    "link": "https://en.wikipedia.org/wiki/Christmas_carol"
    }
   ]
  },
- "prepared_for": "2026-12-23",
- "candidates_today": 180,
+ "prepared_for": "2026-12-24",
+ "candidates_today": 165,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 2,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 3,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 0,
   "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 25,
-  "https://www.sciencedaily.com/rss/top/health.xml": 20,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 16,
+  "https://www.sciencedaily.com/rss/top/science.xml": 23,
+  "https://www.sciencedaily.com/rss/top/health.xml": 17,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 15,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": 30,
+  "https://techxplore.com/rss-feed/breaking/": 24,
   "https://news.mit.edu/rss/research": 8,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 6,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 3,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 7,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 6,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 5,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 6,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 14,
+  "https://www.pewresearch.org/feed/": 13,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 7,
-  "https://www.sciencedaily.com/rss/space_time.xml": 6,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 6,
+  "https://www.sciencedaily.com/rss/space_time.xml": 7,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
