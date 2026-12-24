@@ -487,6 +487,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-11)"
    }
+  },
+  "2026-12-25": {
+   "history": {
+    "id": "51fd4434d0c1",
+    "text": "A possible cave-chapel, a Byzantine basilica, and a Muslim inscription written in the Kufic script have all been documented at Horvat Berachot.",
+    "more": "Horvat Berachot or Khirbet Breikut is an archaeological site located in the Israeli settlement of Migdal Oz in the central West Bank. It is home to a 6th-century Byzantine-era basilical church with a prayer hall, crypt, and atrium surrounded by rooms. Earlier remains include hiding complexes cut during the Jewish–Roman wars and a Bar Kokhba coin.",
+    "link": {
+     "name": "Horvat Berachot",
+     "url": "https://en.wikipedia.org/wiki/Horvat_Berachot"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "b97b8a761e4c",
+    "text": "A Blue Whale Unit was equal to one blue whale, two fin whales, two and a half humpback whales, or six sei whales.",
+    "more": "A Blue Whale Unit (BWU) was a unit of measurement based on the whale oil yield of an average blue whale, created in 1932 by whalers to control whale oil prices, and used by the International Whaling Commission from 1946 to 1972 in an attempt to regulate whaling.",
+    "link": {
+     "name": "Blue Whale Unit",
+     "url": "https://en.wikipedia.org/wiki/Blue_Whale_Unit"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "movies": {
+    "id": "ca6c87f20957",
+    "text": "Kendrick Lamar performed \"The Blacker the Berry\" at the 58th Grammy Awards while marching onto the stage in chains.",
+    "more": "\"The Blacker the Berry\" is a song by American rapper Kendrick Lamar. It was included as the thirteenth track from his third studio album To Pimp a Butterfly (2015). \"The Blacker the Berry\" was released as the second single from the album on February 9, 2015.",
+    "link": {
+     "name": "The Blacker the Berry (song)",
+     "url": "https://en.wikipedia.org/wiki/The_Blacker_the_Berry_(song)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "art": {
+    "id": "fb4241f73203",
+    "text": "The Lowell E. Walter House has a garden in the floor of its living room.",
+    "more": "Cedar Rock State Park is a 426-acre (172 ha) state park in Buchanan County near Quasqueton, Iowa, United States. The park's primary structure is the Lowell Walter House, also known as Cedar Rock, designed by Frank Lloyd Wright in the Usonian style for the local businessman Lowell E. Walter and his wife Agnes.",
+    "link": {
+     "name": "Cedar Rock State Park",
+     "url": "https://en.wikipedia.org/wiki/Cedar_Rock_State_Park"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "food": {
+    "id": "91b591c986a1",
+    "text": "Pizzaiolo was designated an Italian intangible cultural heritage of humanity in 2017.",
+    "more": "A pizzaiolo is any person dedicated to the preparation or sale of pizzas, generally in a pizzeria. The culinary practice originated in the city of Naples, Italy. It has been practiced since the 16th century and has been passed down through generations. With an estimated 3,000 artisans, it serves as a source of livelihood.",
+    "link": {
+     "name": "Pizzaiolo",
+     "url": "https://en.wikipedia.org/wiki/Pizzaiolo"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "words": {
+    "id": "823eaaed4ead",
+    "text": "Anthropic began scanning and destroying millions of rare books in 2024 to train their AI model Claude.",
+    "more": "Project Panama is a destructive book scanning operation started in early 2024 by the American artificial intelligence corporation Anthropic. Project Panama aims to develop a dataset of books for training Anthropic's large language models.",
+    "link": {
+     "name": "Project Panama",
+     "url": "https://en.wikipedia.org/wiki/Project_Panama"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   },
+   "sport": {
+    "id": "81b19300217b",
+    "text": "Treg Songy initially thought that it was a prank when he was drafted by the New Orleans Saints.",
+    "more": "Treg Joseph Songy was an American professional football player who was a defensive back for the New York Jets of the National Football League (NFL). He played college football for the Tulane Green Wave and was selected by the New Orleans Saints in the 12th round of the 1985 NFL draft.",
+    "link": {
+     "name": "Treg Songy",
+     "url": "https://en.wikipedia.org/wiki/Treg_Songy"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   }
   }
  },
  "used": [
@@ -515,21 +587,27 @@
   "4607d20612b4",
   "47659a237752",
   "4ceb37f33abb",
+  "51fd4434d0c1",
   "54c367e7f4bc",
   "601a4ef89909",
   "6b498fff8866",
   "71f6d981848a",
   "77ff94c32c3e",
   "78d127be826a",
+  "81b19300217b",
+  "823eaaed4ead",
   "8792ecc4711f",
   "880940ee8a21",
   "88d2346fcbd5",
   "88ed682c72b5",
   "8d16046b56d4",
+  "91b591c986a1",
   "9478708bc72a",
   "9e46d33ea8fd",
   "a64a6ff9cfcd",
+  "b97b8a761e4c",
   "c4be4b21fcb5",
+  "ca6c87f20957",
   "cfc01522cece",
   "d54ad4880fc5",
   "dd81eabfb847",
@@ -540,8 +618,9 @@
   "efed98977d94",
   "f2e96bef504e",
   "f79ecf66dc7d",
+  "fb4241f73203",
   "fcdf14f31306"
  ],
- "updated": "2026-12-23T21:12+01:00",
+ "updated": "2026-12-24T01:11+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
