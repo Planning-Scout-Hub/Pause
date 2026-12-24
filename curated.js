@@ -93,6 +93,15 @@ export const CURATED = {
     "name": "Wikipedia: Trencher (tableware)",
     "url": "https://en.wikipedia.org/wiki/Trencher_(tableware)"
    }
+  },
+  {
+   "text": "In ancient Egypt, when the family cat died, everyone in the house shaved off their eyebrows.",
+   "more": "The Greek historian Herodotus, who travelled in Egypt about 2,500 years ago, wrote that when a household cat died a natural death, the people living there shaved their eyebrows in mourning. For a dog, he said, they shaved their whole bodies, head and all.",
+   "why": "Grieving a pet can feel like something we're shy about. People thousands of years ago mourned theirs openly, in a way the whole street could see.",
+   "source": {
+    "name": "World History Encyclopedia: Herodotus on Cats in Egypt",
+    "url": "https://www.worldhistory.org/article/88/"
+   }
   }
  ],
  "countries": [
@@ -184,6 +193,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Time in Kiribati",
     "url": "https://en.wikipedia.org/wiki/Time_in_Kiribati"
+   }
+  },
+  {
+   "text": "Until 2023, every South Korean got one year older on New Year's Day, not on their birthday.",
+   "more": "Under the traditional 'Korean age' system, babies were counted as one year old on the day they were born, and a year was added to everyone's age each 1 January. So a baby born on New Year's Eve became two the very next day. A law that took effect in June 2023 switched official ages to the international way of counting.",
+   "why": "Even something that feels as fixed as your age is partly a choice a society makes about how to count.",
+   "source": {
+    "name": "Al Jazeera: Why are South Koreans suddenly younger? New age system explained",
+    "url": "https://www.aljazeera.com/news/2023/6/28/why-are-south-koreans-one-year-younger-today"
    }
   }
  ],
@@ -277,6 +295,15 @@ export const CURATED = {
     "name": "The American Ceramic Society: Glass viscosity calculations definitively debunk the myth of observable flow in medieval windows",
     "url": "https://ceramics.org/news/glass-viscosity-calculations-definitively-debunk-the-myth-of-observable-flow-in-medieval-windows/"
    }
+  },
+  {
+   "text": "Deep inside Neptune and Uranus, it may rain diamonds.",
+   "more": "Scientists have long suspected that the crushing pressure deep inside these icy giant planets squeezes carbon out of gases like methane and packs it into diamonds that sink like rain. In 2017, a team at SLAC laboratory in California blasted a plastic with lasers to recreate conditions about 10,000 kilometres below the planets' surfaces, and tiny diamonds formed. It's strong lab support for the idea, but no one has seen it happen on the planets themselves.",
+   "why": "Diamonds feel rare and precious to us, yet the same rules of nature may be making them by the tonne on worlds where nobody will ever wear them.",
+   "source": {
+    "name": "Eos: Diamonds Really Do Rain on Neptune, Experiments Conclude",
+    "url": "https://eos.org/articles/diamonds-really-do-rain-on-neptune-experiments-conclude"
+   }
   }
  ],
  "body": [
@@ -368,6 +395,15 @@ export const CURATED = {
    "source": {
     "name": "American Heart Association News (2019): Here's more evidence your dog might lengthen your life",
     "url": "https://www.heart.org/en/news/2019/10/08/heres-more-evidence-your-dog-might-lengthen-your-life"
+   }
+  },
+  {
+   "text": "Squeezing your week's exercise into one or two days is linked to heart benefits similar to spreading it out.",
+   "more": "Researchers looked at about 89,600 people in the UK who wore an activity tracker on their wrist for a week. 'Weekend warriors', who got at least 150 minutes of moderate-to-vigorous activity but did half or more of it in one or two days, had a similarly lower risk of heart problems as people who were active more evenly. This was an observational study, so it shows a link, not proof of cause.",
+   "why": "If weekdays are packed, a busy weekend walk, ride or game may count for more than you'd think. The total seems to matter a lot.",
+   "source": {
+    "name": "JAMA (Khurshid et al., 2023)",
+    "url": "https://doi.org/10.1001/jama.2023.10875"
    }
   }
  ],
@@ -461,6 +497,15 @@ export const CURATED = {
     "name": "Wikipedia: Percy Fawcett",
     "url": "https://en.wikipedia.org/wiki/Percy_Fawcett"
    }
+  },
+  {
+   "text": "Easter Island had its own written script, and no one alive can read it.",
+   "more": "It's called rongorongo: rows of tiny carved symbols on wooden tablets, which outsiders first noticed around 1864. Only 27 inscribed wooden objects are known to survive, none of them still on the island, and the script has never been deciphered. A 2024 study dated the wood of one tablet to well before Europeans arrived, hinting that the islanders may have invented writing on their own, though experts still debate it.",
+   "why": "Writing was invented only a handful of times in human history. A small, remote island may be one of those places, and its message is still waiting.",
+   "source": {
+    "name": "IFLScience: Rongorongo: The Mysterious Writing Of Easter Island Is Still Undeciphered",
+    "url": "https://www.iflscience.com/rongorongo-the-mysterious-writing-of-easter-island-is-still-undeciphered-75342"
+   }
   }
  ],
  "myths": [
@@ -552,6 +597,15 @@ export const CURATED = {
    "source": {
     "name": "Greek Reporter: Kalikantzaroi: Greece's Goblins Said to Appear From Christmas Until January 6",
     "url": "https://greekreporter.com/2024/12/25/kalikantzaroi-greek-goblins-christmas/"
+   }
+  },
+  {
+   "text": "Polish legend says a dragon was beaten by a shoemaker, a stuffed lamb and a very bad case of thirst.",
+   "more": "A dragon living in a cave under Wawel Hill in Kraków kept demanding to be fed. In the popular fairytale, a cobbler's apprentice called Skuba stuffed a lamb with sulphur and left it outside the cave; the dragon gobbled it up, got so thirsty it drank from the Vistula River until it burst, and Skuba married the king's daughter. Today a bronze dragon statue outside the cave breathes real fire every few minutes, thanks to a gas nozzle.",
+   "why": "In this story the hero isn't a knight with a sword but a clever tradesman with a snack. Brains beat brawn.",
+   "source": {
+    "name": "Wikipedia: Wawel Dragon",
+    "url": "https://en.wikipedia.org/wiki/Wawel_Dragon"
    }
   }
  ],
@@ -645,6 +699,15 @@ export const CURATED = {
     "name": "Wikipedia: Velcro",
     "url": "https://en.wikipedia.org/wiki/Velcro"
    }
+  },
+  {
+   "text": "The Frisbee is named after a pie company whose empty pie tins people loved to throw.",
+   "more": "The Frisbie Pie Company, founded in Bridgeport, Connecticut, in 1871, sold pies in tins known as 'Frisbies'. Workers tossed the tins around on their breaks, and the game spread to nearby college campuses. When the Wham-O toy company brought out a plastic flying disc in 1957, it borrowed the name, changing the spelling to 'Frisbee' to avoid a trademark clash.",
+   "why": "A whole sport and a billion backyard games began with people playing with the packaging. Fun often hides in what we throw away.",
+   "source": {
+    "name": "Wikipedia: Frisbie Pie Company",
+    "url": "https://en.wikipedia.org/wiki/Frisbie_Pie_Company"
+   }
   }
  ],
  "music": [
@@ -736,6 +799,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Auto-Tune",
     "url": "https://en.wikipedia.org/wiki/Auto-Tune"
+   }
+  },
+  {
+   "text": "The oldest song we can still (roughly) play is about 3,400 years old, written on a clay tablet.",
+   "more": "Around 1400 BCE, in the city of Ugarit in what is now northern Syria, someone pressed a hymn to the goddess Nikkal into clay, with instructions for a singer and a nine-stringed instrument, probably a lyre. It is the oldest surviving substantially complete piece of written-down music. Experts have proposed at least five different ways to read the notation, and each one sounds entirely different.",
+   "why": "People wanted to save a tune for the future long before recordings existed. And every modern performance of it is part history, part imagination.",
+   "source": {
+    "name": "Wikipedia: Hurrian songs",
+    "url": "https://en.wikipedia.org/wiki/Hurrian_songs"
    }
   }
  ],
@@ -899,6 +971,22 @@ export const CURATED = {
     "genre": "Fantasy · adventure",
     "forWho": "Anyone, of any age, who wants a warm, funny adventure to read alone or aloud"
    }
+  },
+  {
+   "text": "A travel writer who knew almost nothing about science set out to learn it all, and wrote a prize-winning bestseller.",
+   "more": "Bill Bryson was unhappy with how little science he knew, so he spent years asking experts the questions he'd never dared ask. The result is a friendly, funny tour from the Big Bang through atoms, the age of the Earth, dinosaurs and evolution to the arrival of humans. Each chapter is a story about the discoveries and the often eccentric people who made them.",
+   "why": "It won the Aventis Prize for best general science book in 2004 and the EU's Descartes Prize for science communication in 2005, and it was one of the UK's bestselling popular science books of 2005. Readers love that it makes them feel curious rather than lost.",
+   "source": {
+    "name": "Wikipedia: A Short History of Nearly Everything",
+    "url": "https://en.wikipedia.org/wiki/A_Short_History_of_Nearly_Everything"
+   },
+   "book": {
+    "title": "A Short History of Nearly Everything",
+    "author": "Bill Bryson",
+    "year": 2003,
+    "genre": "Popular science · non-fiction",
+    "forWho": "Anyone who wishes they'd paid more attention in science class"
+   }
   }
  ],
  "games": [
@@ -990,6 +1078,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Satoshi Tajiri",
     "url": "https://en.wikipedia.org/wiki/Satoshi_Tajiri"
+   }
+  },
+  {
+   "text": "One of the first video games was made in 1958 to stop visitors getting bored at a science lab's open day.",
+   "more": "Physicist William Higinbotham built 'Tennis for Two' for the public exhibition at Brookhaven National Laboratory in New York. A ball bounced over a net on the small round screen of an oscilloscope, a lab instrument for showing signals, and players used two aluminium controllers. He designed it in a few hours and it was assembled in three weeks; he felt it wasn't worth patenting.",
+   "why": "An industry now worth billions began as a friendly gesture to liven up a day out. Big things often start as small kindnesses to an audience.",
+   "source": {
+    "name": "Wikipedia: Tennis for Two",
+    "url": "https://en.wikipedia.org/wiki/Tennis_for_Two"
    }
   }
  ]
