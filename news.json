@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:38+00:00",
+ "updated": "2026-12-24T19:35+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1679,26 +1679,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "AI Report Predicts Possible Doom",
-     "story": "A nonprofit research group released a report predicting how AI might develop in the future. The report includes a scenario where AI could lead to the end of human life by 2030. Some predictions in the report have already proven accurate, but it's unclear if the more extreme predictions will come true. The report's predictions are based on a fictional narrative, making it hard to say what will actually happen.",
-     "why": "This report could mean that we need to be careful about how we develop and use AI in the future. It highlights the potential risks and consequences of creating advanced AI systems, and encourages us to think about how to manage and control them.",
-     "topic": "AI & Tech",
-     "src_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-     "source": "MIT Technology Review",
      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-     "published": "2026-12-09",
-     "written_by": "ai"
+     "src_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+     "headline": "AI Report Predicts Possible Doom"
     },
     {
-     "headline": "AI Detects Antidepressant Use from Sleep Breathing",
-     "story": "Researchers have developed an AI model that can detect if someone is taking antidepressants by analyzing their breathing patterns during sleep. This is done using a contactless sensor that records breathing without needing any input from the patient. The model was trained on breathing and brain activity data to make this possible. It could help clinicians spot if a patient has stopped taking their medication before symptoms return.",
-     "why": "This could be helpful for people with depression, as it might allow for earlier intervention if they stop taking their medication, which can reduce the risk of relapse. It's an example of how technology can support everyday health routines in a passive and unobtrusive way.",
-     "topic": "Mind & Brain",
-     "src_title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-     "source": "MIT News",
      "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-     "published": "2026-12-09",
-     "written_by": "ai"
+     "src_title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+     "headline": "AI Detects Antidepressant Use from Sleep Breathing"
     }
    ],
    "word": {
@@ -3021,76 +3009,207 @@
      }
     ]
    }
+  },
+  "2026-12-25": {
+   "headline": "Mediterranean Diet Upgrade Lowers Diabetes Risk",
+   "story": "In a major clinical trial, an enhanced Mediterranean diet combined with moderate exercise and professional support was found to reduce the risk of type 2 diabetes. This simple upgrade to the diet, which already has known health benefits, showed promising results. The trial involved tracking adults with overweight or obesity and metabolic syndrome for six years. The enhanced diet and lifestyle changes reduced diabetes risk by 31% compared to a traditional Mediterranean diet alone.",
+   "why": "This research suggests that making relatively modest lifestyle changes could help combat the growing global health crisis of type 2 diabetes. By combining a healthy diet with regular physical activity and weight management support, individuals may be able to lower their risk of developing the disease.",
+   "topic": "Health",
+   "src_title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+   "published": "2026-12-23",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "New way to evaluate AI responses",
+     "story": "Evaluating open-ended AI responses is a tough problem, and current methods have flaws. A new approach uses first-order logic to compare the meaning of AI responses. This method can identify changes in logical meaning that other methods might miss. It's an alternative to relying on word overlap or using another AI model to judge responses.",
+     "why": "This could lead to more accurate assessments of AI responses, which is important for understanding how well AI models really work. It could also help improve the factual accuracy of AI-generated text, which is useful in everyday applications.",
+     "topic": "AI & Tech",
+     "src_title": "First-order logic offers a new way to evaluate open-ended AI responses",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
+     "published": "2026-12-24",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI Develops Fast, Regulation Lags",
+     "story": "A professor used AI software to organize a large conference while spending time with his son. The AI tool helped with tasks like building the program and drafting emails. In contrast, an AI researcher recently resigned, warning that leading labs are moving too quickly towards advanced AI. This has sparked calls for a slowdown in AI development.",
+     "why": "This could mean that we need to think carefully about how to regulate AI to ensure it benefits society. As AI technology advances quickly, it's crucial to consider the potential risks and consequences for our daily lives.",
+     "topic": "Climate",
+     "src_title": "AI is giving people an extreme case of future shock",
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "published": "2026-12-24",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Care",
+    "meaning": "Like a healthy diet, care for your body adds up, what nourishing choice can you make today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-25",
+    "events": [
+     {
+      "year": 2009,
+      "text": "Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
+      "link": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253"
+     },
+     {
+      "year": 2009,
+      "text": "A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
+      "link": "https://en.wikipedia.org/wiki/Longford"
+     },
+     {
+      "year": 2000,
+      "text": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
+      "link": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+     },
+     {
+      "year": 1991,
+      "text": "In a nationally televised speech, Mikhail Gorbachev resigned as President of the Soviet Union.",
+      "link": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+     },
+     {
+      "year": 1990,
+      "text": "British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
+      "link": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+     },
+     {
+      "year": 1927,
+      "text": "The Việt Nam Quốc Dân Đảng, a revolutionary socialist political party that sought Vietnamese independence from French colonial rule, was formed in Hanoi.",
+      "link": "https://en.wikipedia.org/wiki/Vi%E1%BB%87t_Nam_Qu%E1%BB%91c_D%C3%A2n_%C4%90%E1%BA%A3ng"
+     },
+     {
+      "year": 1809,
+      "text": "American physician Ephraim McDowell performed the world's first removal of an ovarian tumor.",
+      "link": "https://en.wikipedia.org/wiki/Ephraim_McDowell"
+     },
+     {
+      "year": 1758,
+      "text": "Based on predictions by Edmond Halley in 1705, Johann Georg Palitzsch observed a comet that was later named Halley's Comet.",
+      "link": "https://en.wikipedia.org/wiki/Edmond_Halley"
+     },
+     {
+      "year": 1725,
+      "text": "J. S. Bach led the first performance of the Christmas cantata Unser Mund sei voll Lachens, BWV 110, making laughter audible in singing.",
+      "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+     },
+     {
+      "year": 1724,
+      "text": "Johann Sebastian Bach led the first performance of Gelobet seist du, Jesu Christ, based on the Christmas hymn written by Martin Luther in 1524.",
+      "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+     },
+     {
+      "year": 1100,
+      "text": "Baldwin I was crowned the first king of Jerusalem (depicted) in the Church of the Nativity in Bethlehem.",
+      "link": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem"
+     },
+     {
+      "year": 1066,
+      "text": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey, but continued to face rebellions over the following years and was not secure on the throne until after 1072.",
+      "link": "https://en.wikipedia.org/wiki/Norman_Conquest"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-24",
+  "date": "12-25",
   "events": [
    {
-    "year": 1973,
-    "text": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
-    "link": "https://en.wikipedia.org/wiki/United_States_Congress"
+    "year": 2009,
+    "text": "Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
+    "link": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253"
    },
    {
-    "year": 1968,
-    "text": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
-    "link": "https://en.wikipedia.org/wiki/Apollo_8"
+    "year": 2009,
+    "text": "A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
+    "link": "https://en.wikipedia.org/wiki/Longford"
    },
    {
-    "year": 1955,
-    "text": "According to legend, the NORAD Tracks Santa program began after children began calling the Continental Air Defense Command Center to inquire about Santa Claus's whereabouts due to a misprinted phone number in an…",
-    "link": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+    "year": 2000,
+    "text": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
+    "link": "https://en.wikipedia.org/wiki/Vladimir_Putin"
    },
    {
-    "year": 1925,
-    "text": "Winnie-the-Pooh first appeared by name in a children's story in the London Evening News.",
-    "link": "https://en.wikipedia.org/wiki/Winnie-the-Pooh"
+    "year": 1991,
+    "text": "In a nationally televised speech, Mikhail Gorbachev resigned as President of the Soviet Union.",
+    "link": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
    },
    {
-    "year": 1871,
-    "text": "Aida, an opera by Giuseppe Verdi, made its debut in Cairo, Egypt.",
-    "link": "https://en.wikipedia.org/wiki/Aida"
+    "year": 1990,
+    "text": "British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
+    "link": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
    },
    {
-    "year": 1846,
-    "text": "The Sultanate of Brunei ceded the island of Labuan to the British Empire.",
-    "link": "https://en.wikipedia.org/wiki/Sultanate_of_Brunei_(1368%E2%80%931888)"
+    "year": 1927,
+    "text": "The Việt Nam Quốc Dân Đảng, a revolutionary socialist political party that sought Vietnamese independence from French colonial rule, was formed in Hanoi.",
+    "link": "https://en.wikipedia.org/wiki/Vi%E1%BB%87t_Nam_Qu%E1%BB%91c_D%C3%A2n_%C4%90%E1%BA%A3ng"
    },
    {
-    "year": 1818,
-    "text": "The Christmas carol \"Silent Night\" (audio featured) by Joseph Mohr and Franz Gruber was first performed in a church in Oberndorf bei Salzburg, Austria.",
-    "link": "https://en.wikipedia.org/wiki/Christmas_carol"
+    "year": 1809,
+    "text": "American physician Ephraim McDowell performed the world's first removal of an ovarian tumor.",
+    "link": "https://en.wikipedia.org/wiki/Ephraim_McDowell"
+   },
+   {
+    "year": 1758,
+    "text": "Based on predictions by Edmond Halley in 1705, Johann Georg Palitzsch observed a comet that was later named Halley's Comet.",
+    "link": "https://en.wikipedia.org/wiki/Edmond_Halley"
+   },
+   {
+    "year": 1725,
+    "text": "J. S. Bach led the first performance of the Christmas cantata Unser Mund sei voll Lachens, BWV 110, making laughter audible in singing.",
+    "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+   },
+   {
+    "year": 1724,
+    "text": "Johann Sebastian Bach led the first performance of Gelobet seist du, Jesu Christ, based on the Christmas hymn written by Martin Luther in 1524.",
+    "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+   },
+   {
+    "year": 1100,
+    "text": "Baldwin I was crowned the first king of Jerusalem (depicted) in the Church of the Nativity in Bethlehem.",
+    "link": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem"
+   },
+   {
+    "year": 1066,
+    "text": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey, but continued to face rebellions over the following years and was not secure on the throne until after 1072.",
+    "link": "https://en.wikipedia.org/wiki/Norman_Conquest"
    }
   ]
  },
- "prepared_for": "2026-12-24",
- "candidates_today": 165,
+ "prepared_for": "2026-12-25",
+ "candidates_today": 169,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 2,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 0,
-  "https://www.goodgoodgood.co/articles/rss.xml": 6,
-  "https://www.sciencedaily.com/rss/top/science.xml": 23,
-  "https://www.sciencedaily.com/rss/top/health.xml": 17,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 15,
+  "https://www.goodgoodgood.co/articles/rss.xml": 4,
+  "https://www.sciencedaily.com/rss/top/science.xml": 22,
+  "https://www.sciencedaily.com/rss/top/health.xml": 19,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 12,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": 24,
-  "https://news.mit.edu/rss/research": 8,
+  "https://techxplore.com/rss-feed/breaking/": 25,
+  "https://news.mit.edu/rss/research": 11,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 3,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 6,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 5,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 4,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 6,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 13,
+  "https://www.pewresearch.org/feed/": 14,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 6,
-  "https://www.sciencedaily.com/rss/space_time.xml": 7,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 9,
+  "https://www.sciencedaily.com/rss/space_time.xml": 5,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
