@@ -559,6 +559,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-10)"
    }
+  },
+  "2026-12-26": {
+   "history": {
+    "id": "f9aeb30956ac",
+    "text": "Pepita Not smuggled one million pesetas across Spain while she was pregnant.",
+    "more": "Josefa \"Pepita\" Not Bosch was a Spanish Catalan anarchist activist. Born to a poor peasant family in the province of Lleida, she moved with her family to Barcelona, where she was forced to work as a housekeeper from an early age. She entered into a free union with the Valencian anarchist militant Ricardo Sanz and helped him hide from the police.",
+    "link": {
+     "name": "Pepita Not",
+     "url": "https://en.wikipedia.org/wiki/Pepita_Not"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "7a7d102f662d",
+    "text": "During floods, the Raging River can reach flow rates over 300 times its summer average.",
+    "more": "The Raging River is a 16-mile (26 km) tributary stream to the Snoqualmie River in King County, Washington, United States, draining a largely forested region of the Issaquah Alps in the foothills of the Cascade Range.",
+    "link": {
+     "name": "Raging River",
+     "url": "https://en.wikipedia.org/wiki/Raging_River"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "movies": {
+    "id": "605aef6de286",
+    "text": "Dolly Parton's final new recording released during her lifetime was a sequel to \"Jolene\" performed with Belles.",
+    "more": "Kelli Rachel Jones, professionally known as Belles, is an American country music singer. She began her career in 2018 as one-half of the duo the Belles before recording as a solo artist in the 2020s. In 2026, she made her first appearance on the Billboard Country Airplay charts with \"Son of Jolene\", a duet with Dolly Parton.",
+    "link": {
+     "name": "Belles",
+     "url": "https://en.wikipedia.org/wiki/Belles"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "art": {
+    "id": "3ebb0f40719c",
+    "text": "Hanneline Røgeberg often depicts women's bodies in \"fantastically contorted positions that defy gravity or nature\".",
+    "more": "Hanneline Røgeberg is a Norwegian artist based in the United States. A 1999 Guggenheim Fellowship, her work involves women’s bodies and World War II trauma. She is also a professor at the Mason Gross School of the Arts.",
+    "link": {
+     "name": "Hanneline Røgeberg",
+     "url": "https://en.wikipedia.org/wiki/Hanneline_R%C3%B8geberg"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "food": {
+    "id": "2e8e5f75da0c",
+    "text": "The main ingredient of a South American flatbread is toxic.",
+    "more": "Casabe or cassava bread is a flatbread made of cassava, eaten across the Caribbean Basin and the Amazon. It is usually made of bitter cassava, which is toxic before processing. Some cultures use mashed, fermented cassava, while others use cassava starch (tapioca), and additional ingredients may be used for flavor.",
+    "link": {
+     "name": "Casabe",
+     "url": "https://en.wikipedia.org/wiki/Casabe"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   },
+   "words": {
+    "id": "48eb3e47222e",
+    "text": "The host of a college radio station led the effort to get \"Say Hello to Someone in Massachusetts\" designated as the official state polka.",
+    "more": "\"Say Hello to Someone in Massachusetts\" is a polka song written by Lenny Gomulka about traveling to the U.S. state of Massachusetts and which describes some highlights of the state. After its release in 1997, it won awards from the polka community and fans successfully campaigned for it to be recognized as the official polka of Massachusetts.",
+    "link": {
+     "name": "Say Hello to Someone in Massachusetts",
+     "url": "https://en.wikipedia.org/wiki/Say_Hello_to_Someone_in_Massachusetts"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   },
+   "sport": {
+    "id": "94c98c4dc02e",
+    "text": "The 2026 Leagues Cup final featured a yellow card just eight seconds into the match.",
+    "more": "The 2026 Leagues Cup final was the deciding match of the sixth edition of the Leagues Cup, a soccer tournament played between clubs from Major League Soccer (MLS), representing the United States and Canada, and Liga MX, representing Mexico. The match was played on September 6, 2026, at the Shell Energy Stadium in Houston, Texas, United States, between Toluca and Monterrey.",
+    "link": {
+     "name": "2026 Leagues Cup final",
+     "url": "https://en.wikipedia.org/wiki/2026_Leagues_Cup_final"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   }
   }
  },
  "used": [
@@ -580,20 +652,25 @@
   "22d3ad9ab6f5",
   "2ad12c25668c",
   "2dfa9dedc721",
+  "2e8e5f75da0c",
   "2f25d7e5c0ef",
   "2f8b535f9660",
   "34af7a82c033",
+  "3ebb0f40719c",
   "451aae5d636f",
   "4607d20612b4",
   "47659a237752",
+  "48eb3e47222e",
   "4ceb37f33abb",
   "51fd4434d0c1",
   "54c367e7f4bc",
   "601a4ef89909",
+  "605aef6de286",
   "6b498fff8866",
   "71f6d981848a",
   "77ff94c32c3e",
   "78d127be826a",
+  "7a7d102f662d",
   "81b19300217b",
   "823eaaed4ead",
   "8792ecc4711f",
@@ -603,6 +680,7 @@
   "8d16046b56d4",
   "91b591c986a1",
   "9478708bc72a",
+  "94c98c4dc02e",
   "9e46d33ea8fd",
   "a64a6ff9cfcd",
   "b97b8a761e4c",
@@ -618,9 +696,10 @@
   "efed98977d94",
   "f2e96bef504e",
   "f79ecf66dc7d",
+  "f9aeb30956ac",
   "fb4241f73203",
   "fcdf14f31306"
  ],
- "updated": "2026-12-24T21:16+01:00",
+ "updated": "2026-12-25T01:05+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
