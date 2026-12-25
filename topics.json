@@ -631,6 +631,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-10)"
    }
+  },
+  "2026-12-27": {
+   "history": {
+    "id": "8ce74bc2d3f5",
+    "text": "Suhas Kulkarni, an immigrant, decided to run for office after the proposal of legislation that would ban immigrants running for public office.",
+    "more": "Suhas Kulkarni is an American politician and businessman who is currently the member-elect of the Kentucky House of Representatives from Kentucky's 48th House district after flipping the district in the 2026 Kentucky House of Representatives election.",
+    "link": {
+     "name": "Suhas Kulkarni",
+     "url": "https://en.wikipedia.org/wiki/Suhas_Kulkarni"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "6bf8b7d45151",
+    "text": "The horns and dome of the dinosaur Stygimoloch were thought to belong to different animals until the discovery of a more complete skull.",
+    "more": "Stygimoloch is a disputed genus of pachycephalosaur from the end of the Cretaceous period, roughly 66 million years ago. Its fossils have been found across Western North America but primarily hail from the Hell Creek Formation in Montana.",
+    "link": {
+     "name": "Stygimoloch",
+     "url": "https://en.wikipedia.org/wiki/Stygimoloch"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "movies": {
+    "id": "dbfe0dbf4a90",
+    "text": "Players of a survival horror game navigate a modern-day replica of H. H. Holmes's \"Murder Castle\".",
+    "more": "The Dark Pictures Anthology: The Devil in Me is a 2022 interactive drama and survival horror video game developed by Supermassive Games and published by Bandai Namco Entertainment. It is the fourth game of The Dark Pictures Anthology. The Devil in Me is set in a modern-day replica of H. H. Holmes's \"Murder Castle\" on an island in Lake Michigan.",
+    "link": {
+     "name": "The Dark Pictures Anthology: The Devil in Me",
+     "url": "https://en.wikipedia.org/wiki/The_Dark_Pictures_Anthology%3A_The_Devil_in_Me"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "art": {
+    "id": "d01f139d4e9a",
+    "text": "Frank Lloyd Wright used urine in the construction of a college campus.",
+    "more": "Child of the Sun is a collection of buildings designed by Frank Lloyd Wright at Florida Southern College's (FSC) West Campus in Lakeland, Florida, United States. It contains twelve designs built during Wright's lifetime, including a set of esplanades and the Water Dome fountain.",
+    "link": {
+     "name": "Child of the Sun",
+     "url": "https://en.wikipedia.org/wiki/Child_of_the_Sun"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   },
+   "food": {
+    "id": "a971d70ed6ea",
+    "text": "Mislabeled fish caused more than 600 Hongkongers to suffer \"oily orange diarrhea\" in late 2006.",
+    "more": "Keriorrhea is the production of greasy, orange-colored stools which results from the consumption of indigestible wax esters found in oilfish and escolar.",
+    "link": {
+     "name": "Keriorrhea",
+     "url": "https://en.wikipedia.org/wiki/Keriorrhea"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "words": {
+    "id": "583eacdcc6c6",
+    "text": "Some maps contain non-existent places inserted by the cartographers to detect copyright infringement.",
+    "more": "A map is a representation or abstraction of geographic reality. Maps are used for a wide range of purposes, including navigation, scientific research, governance, and warfare. A common use is route planning, which enables users to find their way to their destination. Specialized maps called charts are used for nautical navigation and aviation.",
+    "link": {
+     "name": "Map",
+     "url": "https://en.wikipedia.org/wiki/Map"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   },
+   "sport": {
+    "id": "2c297b73fa83",
+    "text": "Prince performed \"Purple Rain\" during the Super Bowl XLI halftime show under pouring rain and purple lights.",
+    "more": "\"Purple Rain\" is a song by the American musician Prince and his backing band the Revolution. It is the title track from the album Purple Rain (1984), which in turn is the soundtrack album for the film Purple Rain (1984) starring Prince, and was released as the third single from the album.",
+    "link": {
+     "name": "Purple Rain (song)",
+     "url": "https://en.wikipedia.org/wiki/Purple_Rain_(song)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   }
   }
  },
  "used": [
@@ -651,6 +723,7 @@
   "21927a03e63d",
   "22d3ad9ab6f5",
   "2ad12c25668c",
+  "2c297b73fa83",
   "2dfa9dedc721",
   "2e8e5f75da0c",
   "2f25d7e5c0ef",
@@ -664,9 +737,11 @@
   "4ceb37f33abb",
   "51fd4434d0c1",
   "54c367e7f4bc",
+  "583eacdcc6c6",
   "601a4ef89909",
   "605aef6de286",
   "6b498fff8866",
+  "6bf8b7d45151",
   "71f6d981848a",
   "77ff94c32c3e",
   "78d127be826a",
@@ -677,17 +752,21 @@
   "880940ee8a21",
   "88d2346fcbd5",
   "88ed682c72b5",
+  "8ce74bc2d3f5",
   "8d16046b56d4",
   "91b591c986a1",
   "9478708bc72a",
   "94c98c4dc02e",
   "9e46d33ea8fd",
   "a64a6ff9cfcd",
+  "a971d70ed6ea",
   "b97b8a761e4c",
   "c4be4b21fcb5",
   "ca6c87f20957",
   "cfc01522cece",
+  "d01f139d4e9a",
   "d54ad4880fc5",
+  "dbfe0dbf4a90",
   "dd81eabfb847",
   "df2fc79a60ad",
   "e07798dfadb5",
@@ -700,6 +779,6 @@
   "fb4241f73203",
   "fcdf14f31306"
  ],
- "updated": "2026-12-25T21:09+01:00",
+ "updated": "2026-12-26T00:53+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
