@@ -102,6 +102,15 @@ export const CURATED = {
     "name": "World History Encyclopedia: Herodotus on Cats in Egypt",
     "url": "https://www.worldhistory.org/article/88/"
    }
+  },
+  {
+   "text": "For centuries, England's new year didn't begin on 1 January, but on 25 March.",
+   "more": "By the 18th century, the English legal year had for centuries begun on 25 March, a feast day called Lady Day. A law passed in 1750 moved the start to 1 January for England and Wales (Scotland had already switched in 1600), and to line up with the calendar used across much of Europe, Wednesday 2 September 1752 was followed straight by Thursday 14 September. Stories of crowds rioting to 'give us our eleven days' are very likely a myth.",
+   "why": "1 January feels like a natural beginning, but it's an agreement people made, and changed. A fresh start can be any day you choose.",
+   "source": {
+    "name": "Wikipedia: Calendar (New Style) Act 1750",
+    "url": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"
+   }
   }
  ],
  "countries": [
@@ -202,6 +211,15 @@ export const CURATED = {
    "source": {
     "name": "Al Jazeera: Why are South Koreans suddenly younger? New age system explained",
     "url": "https://www.aljazeera.com/news/2023/6/28/why-are-south-koreans-one-year-younger-today"
+   }
+  },
+  {
+   "text": "While most of the world enters 2027, in Ethiopia it's still the year 2019, and the year has 13 months.",
+   "more": "Ethiopia's official calendar has twelve months of 30 days each, plus a thirteenth month, Pagumen, of five days (six in a leap year). Its New Year, Enkutatash, falls on 11 September (12 September in some years). The years are counted from a different ancient calculation of the date of Jesus's Annunciation, which leaves them seven or eight years behind the Gregorian calendar most countries use.",
+   "why": "The date feels universal, but it's only one of several ways humans count time, and a whole country lives happily by another.",
+   "source": {
+    "name": "Wikipedia: Ethiopian calendar",
+    "url": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
    }
   }
  ],
@@ -304,6 +322,15 @@ export const CURATED = {
     "name": "Eos: Diamonds Really Do Rain on Neptune, Experiments Conclude",
     "url": "https://eos.org/articles/diamonds-really-do-rain-on-neptune-experiments-conclude"
    }
+  },
+  {
+   "text": "In 1999, scientists slowed light down to 17 metres per second, about the speed of a car in town.",
+   "more": "In empty space, light travels about 300,000 km every second. Physicist Lene Vestergaard Hau and her team at the Rowland Institute for Science in the US shone it through a gas of sodium atoms chilled until they formed a Bose-Einstein condensate, a special state of matter in which all the atoms are in the same quantum state and behave almost as one. Inside it, light moved 20 million times slower than in a vacuum.",
+   "why": "Light's famous speed is its top speed in empty space; what it travels through can slow it right down to the pace of traffic.",
+   "source": {
+    "name": "Physics World: Putting the quantum brakes on light",
+    "url": "https://physicsworld.com/a/putting-the-quantum-brakes-on-light/"
+   }
   }
  ],
  "body": [
@@ -404,6 +431,15 @@ export const CURATED = {
    "source": {
     "name": "JAMA (Khurshid et al., 2023)",
     "url": "https://doi.org/10.1001/jama.2023.10875"
+   }
+  },
+  {
+   "text": "Going to bed and getting up at regular times is linked to a lower risk of early death, even more than sleep length.",
+   "more": "Researchers tracked the sleep of about 61,000 UK adults with wrist sensors for a week, then followed their health over the following years. People in the groups with more regular sleep patterns had a 20–48% lower risk of dying from any cause than the least regular group, and regularity predicted that risk better than how long people slept. It's an observational study, so it shows a link, not proof of cause.",
+   "why": "Your body clock seems to like routine. A steady bedtime and wake-up time may deserve as much attention as the number of hours.",
+   "source": {
+    "name": "Sleep (Windred et al., 2024)",
+    "url": "https://doi.org/10.1093/sleep/zsad253"
    }
   }
  ],
@@ -506,6 +542,15 @@ export const CURATED = {
     "name": "IFLScience: Rongorongo: The Mysterious Writing Of Easter Island Is Still Undeciphered",
     "url": "https://www.iflscience.com/rongorongo-the-mysterious-writing-of-easter-island-is-still-undeciphered-75342"
    }
+  },
+  {
+   "text": "In 1945, five US Navy planes vanished off Florida, and so did one of the planes sent to look for them.",
+   "more": "Flight 19, a training flight of five Avenger torpedo bombers with 14 airmen, left Naval Air Station Fort Lauderdale on 5 December 1945. The flight leader radioed that both his compasses were out and that he was sure he was over the Florida Keys, though he was not. A search plane with 13 crew was also lost, which the Navy put down to a mid-air explosion, and none of the Flight 19 planes has ever been confirmed found; the Navy's final verdict on the flight was 'cause unknown'.",
+   "why": "Flight 19 became one of the most famous 'Bermuda Triangle' stories, yet the likeliest explanation is very human: getting lost over a vast sea as the fuel ran low.",
+   "source": {
+    "name": "Wikipedia: Flight 19",
+    "url": "https://en.wikipedia.org/wiki/Flight_19"
+   }
   }
  ],
  "myths": [
@@ -606,6 +651,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Wawel Dragon",
     "url": "https://en.wikipedia.org/wiki/Wawel_Dragon"
+   }
+  },
+  {
+   "text": "In Japanese folklore, old umbrellas, lanterns and sandals can come alive, and they hate being thrown away.",
+   "more": "They're called tsukumogami: household tools that, after about 100 years, gain a spirit of their own. The folklore includes a paper umbrella that comes to life (kasa-obake), a living paper lantern (chōchin-obake) and a possessed straw sandal (bakezōri). In one old picture scroll, objects thrown out just before their 100th birthday get angry and band together to take revenge on the wasteful people who discarded them.",
+   "why": "It's a funny way of saying something wise: look after your things, because the objects around you have stories too.",
+   "source": {
+    "name": "Wikipedia: Tsukumogami",
+    "url": "https://en.wikipedia.org/wiki/Tsukumogami"
    }
   }
  ],
@@ -708,6 +762,15 @@ export const CURATED = {
     "name": "Wikipedia: Frisbie Pie Company",
     "url": "https://en.wikipedia.org/wiki/Frisbie_Pie_Company"
    }
+  },
+  {
+   "text": "A coin-operated vending machine was described around 2,000 years ago, and it gave out water.",
+   "more": "Hero of Alexandria, a Greek engineer who probably lived in the 1st or 2nd century AD, described a machine that released a set amount of water for ritual washing when a coin was dropped into a slot on top. The coin fell onto a small pan attached to a lever, which opened a valve; when the coin slid off, a counterweight closed it again. Hero also described the aeolipile, the first recorded steam engine.",
+   "why": "Many 'modern' ideas are far older than we think: ancient inventors got there first with nothing but levers, weights and clever thinking.",
+   "source": {
+    "name": "Wikipedia: Hero of Alexandria",
+    "url": "https://en.wikipedia.org/wiki/Hero_of_Alexandria"
+   }
   }
  ],
  "music": [
@@ -808,6 +871,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Hurrian songs",
     "url": "https://en.wikipedia.org/wiki/Hurrian_songs"
+   }
+  },
+  {
+   "text": "The oldest recording of a human voice we can make out was never meant to be played back.",
+   "more": "In 1857 Frenchman Édouard-Léon Scott de Martinville patented the phonautograph, which traced sound waves as wavy lines on smoke-blackened paper or glass so people could study them by eye. On 9 April 1860 he recorded someone singing the folk song 'Au Clair de la Lune'. In 2008 researchers turned the lines into sound for the first time: played too fast, it seemed to be a woman or child, but at the right speed it's a man, almost certainly Scott himself, singing very slowly.",
+   "why": "Before anyone dreamed of listening to recordings, people wanted to capture sound just to see it. Every song you stream has a soot-smudged ancestor.",
+   "source": {
+    "name": "Wikipedia: Phonautogram",
+    "url": "https://en.wikipedia.org/wiki/Phonautogram"
    }
   }
  ],
@@ -987,6 +1059,22 @@ export const CURATED = {
     "genre": "Popular science · non-fiction",
     "forWho": "Anyone who wishes they'd paid more attention in science class"
    }
+  },
+  {
+   "text": "A man lives alone in an endless house of statues, where the tides of an ocean surge through the halls.",
+   "more": "The narrator, Piranesi, lives in a vast building of halls and vestibules filled with statues, with clouds on its upper level and an ocean on its lower one. He keeps careful journals and meets the only other person he knows, a well-dressed man he calls the Other, who is searching the House for hidden knowledge. Little by little, his own journals suggest that his world is not quite what he believes.",
+   "why": "It won the 2021 Women's Prize for Fiction and was a finalist for the Hugo Award for Best Novel. The Washington Post called it 'infinitely clever', and The Times said it was 'close to perfect'.",
+   "source": {
+    "name": "Wikipedia: Piranesi (novel)",
+    "url": "https://en.wikipedia.org/wiki/Piranesi_(novel)"
+   },
+   "book": {
+    "title": "Piranesi",
+    "author": "Susanna Clarke",
+    "year": 2020,
+    "genre": "Fantasy · mystery",
+    "forWho": "Readers who love puzzles, quiet wonder and strange, beautiful places"
+   }
   }
  ],
  "games": [
@@ -1087,6 +1175,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Tennis for Two",
     "url": "https://en.wikipedia.org/wiki/Tennis_for_Two"
+   }
+  },
+  {
+   "text": "Nintendo just showed the first trailer for a Legend of Zelda movie, coming to cinemas in April 2027.",
+   "more": "On 22 December 2026, Nintendo revealed the trailer in a Nintendo Direct presentation devoted entirely to the Sony Pictures film. It's directed by Wes Ball, best known for The Maze Runner trilogy, and stars Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda. It opens on 30 April 2027 in the US, UK and Canada, and a day earlier in Japan and most of Europe.",
+   "why": "The worlds people grew up playing are becoming films, made for audiences who may never have held a controller.",
+   "source": {
+    "name": "VGC: Nintendo reveals the first trailer from The Legend of Zelda movie",
+    "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
    }
   }
  ]
