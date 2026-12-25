@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:35+00:00",
+ "updated": "2026-12-25T19:22+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1773,26 +1773,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "First 3D Images of Solar Wind Released",
-     "story": "Scientists have created the first 3D images of the solar wind using data from NASA's PUNCH mission. These images show the dynamic nature of the solar wind and space storms moving through our inner solar system. The solar wind is made visible through novel 3D imaging that reveals polarized light from the sun's outer atmosphere. This new view can help track solar storms and improve space weather forecasts.",
-     "why": "Understanding the solar wind and space storms is important for predicting space weather, which can impact space technology and astronaut safety. This research can help us better prepare for and respond to solar events that affect our daily lives.",
-     "topic": "Longevity",
-     "src_title": "Scientists release first 3D images of the solar wind from NASA's PUNCH mission",
-     "source": "Phys.org",
      "link": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html",
-     "published": "2026-12-10",
-     "written_by": "ai"
+     "src_title": "Scientists release first 3D images of the solar wind from NASA's PUNCH mission",
+     "headline": "First 3D Images of Solar Wind Released"
     },
     {
-     "headline": "AI Groups Cancer Patients by Genetics",
-     "story": "Researchers have created an AI system that groups cancer patients into 'neighborhoods' based on similar genetic markers. These groups can include patients with different types of cancer. The system looks at how patients in each group responded to treatments. It's currently for research only, but it can learn and improve over time as new treatments become available.",
-     "why": "This approach could help doctors choose the best treatment for a new patient by looking at the treatment trends of similar patients. It's a way to use AI to provide more insights for doctors when deciding on a treatment plan.",
-     "topic": "AI & Tech",
-     "src_title": "AI-generated patient 'neighborhoods' could guide treatment insights for cancer",
-     "source": "Medical Xpress",
      "link": "https://medicalxpress.com/news/2026-12-ai-generated-patient-neighborhoods-treatment.html",
-     "published": "2026-12-10",
-     "written_by": "ai"
+     "src_title": "AI-generated patient 'neighborhoods' could guide treatment insights for cancer",
+     "headline": "AI Groups Cancer Patients by Genetics"
     }
    ],
    "word": {
@@ -3115,103 +3103,181 @@
      }
     ]
    }
+  },
+  "2026-12-26": {
+   "headline": "Brain's Cleanup System Helps Clear Plaques",
+   "story": "Scientists found that increasing a certain protein helps the brain remove Alzheimer's-related plaques in mice. This happens because the protein boosts the brain's own support cells, called astrocytes. These cells can engulf and remove abnormal protein deposits. The discovery was made by researching how astrocytes change during aging and Alzheimer's disease.",
+   "why": "This could mean that therapies targeting the brain's support cells might help combat Alzheimer's disease. It highlights the potential of the brain's own cleanup system in fighting the disease.",
+   "topic": "Longevity",
+   "src_title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "published": "2026-12-21",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Vaccine shows promise against stomach cancer",
+     "story": "Researchers have found out how our immune system protects the stomach from bad bacteria. They used this knowledge to create a vaccine that stopped stomach cancer in mice. The vaccine worked by boosting antibodies and reducing inflammation. Its effect on humans is still unknown.",
+     "why": "This discovery could lead to new ways to prevent stomach cancer, which is often diagnosed late. It's an important area of research because stomach cancer is a common disease worldwide.",
+     "topic": "Health",
+     "src_title": "Experimental vaccine shows promise in protecting against stomach cancer",
+     "source": "Medical Xpress",
+     "link": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html",
+     "published": "2026-12-23",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Strategies to Reduce Crime Identified",
+     "story": "Researchers analyzed many studies to find what works to reduce crime and violence. They found strong evidence that 11 strategies are effective. These include cognitive behavioral interventions and certain policing methods. The study looked at a large number of reviews to come to its conclusions.",
+     "why": "This research could help us understand how to make our communities safer. By knowing what strategies are effective, we can work towards reducing crime and violence in a meaningful way.",
+     "topic": "Science",
+     "src_title": "Largest-ever meta-review identifies what works and what doesn't to reduce crime and violence",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-largest-meta-doesnt-crime-violence.html",
+     "published": "2026-12-22",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Renew",
+    "meaning": "Like brain cells, we can renew ourselves. What can you refresh today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-26",
+    "events": [
+     {
+      "year": 2025,
+      "text": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+      "link": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations"
+     },
+     {
+      "year": 1996,
+      "text": "Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.",
+      "link": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+     },
+     {
+      "year": 1946,
+      "text": "American gangster Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas, the oldest casino still in operation on the Las Vegas Strip.",
+      "link": "https://en.wikipedia.org/wiki/Bugsy_Siegel"
+     },
+     {
+      "year": 1919,
+      "text": "American baseball player Babe Ruth (pictured) was sold by the Boston Red Sox to their rivals, the New York Yankees, beginning the 84-year-long \"Curse of the Bambino\".",
+      "link": "https://en.wikipedia.org/wiki/Babe_Ruth"
+     },
+     {
+      "year": 1898,
+      "text": "At the French Academy of Sciences, physicists Pierre and Marie Curie announced the discovery of a new element, naming it radium.",
+      "link": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences"
+     },
+     {
+      "year": 1871,
+      "text": "Thespis, the first comic opera by Gilbert and Sullivan, premiered at the Gaiety Theatre in London.",
+      "link": "https://en.wikipedia.org/wiki/Thespis_(opera)"
+     },
+     {
+      "year": 1723,
+      "text": "Johann Sebastian Bach (pictured) directed the premiere of Darzu ist erschienen der Sohn Gottes, his first Christmas cantata composed in Leipzig.",
+      "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+     },
+     {
+      "year": 1709,
+      "text": "The opera Agrippina, described as George Frideric Handel's first masterpiece, premiered in Venice.",
+      "link": "https://en.wikipedia.org/wiki/Agrippina_(opera)"
+     },
+     {
+      "year": 1606,
+      "text": "The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I.",
+      "link": "https://en.wikipedia.org/wiki/King_Lear"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-25",
+  "date": "12-26",
   "events": [
    {
-    "year": 2009,
-    "text": "Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
-    "link": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253"
+    "year": 2025,
+    "text": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+    "link": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations"
    },
    {
-    "year": 2009,
-    "text": "A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
-    "link": "https://en.wikipedia.org/wiki/Longford"
+    "year": 1996,
+    "text": "Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.",
+    "link": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
    },
    {
-    "year": 2000,
-    "text": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
-    "link": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    "year": 1946,
+    "text": "American gangster Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas, the oldest casino still in operation on the Las Vegas Strip.",
+    "link": "https://en.wikipedia.org/wiki/Bugsy_Siegel"
    },
    {
-    "year": 1991,
-    "text": "In a nationally televised speech, Mikhail Gorbachev resigned as President of the Soviet Union.",
-    "link": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+    "year": 1919,
+    "text": "American baseball player Babe Ruth (pictured) was sold by the Boston Red Sox to their rivals, the New York Yankees, beginning the 84-year-long \"Curse of the Bambino\".",
+    "link": "https://en.wikipedia.org/wiki/Babe_Ruth"
    },
    {
-    "year": 1990,
-    "text": "British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
-    "link": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+    "year": 1898,
+    "text": "At the French Academy of Sciences, physicists Pierre and Marie Curie announced the discovery of a new element, naming it radium.",
+    "link": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences"
    },
    {
-    "year": 1927,
-    "text": "The Việt Nam Quốc Dân Đảng, a revolutionary socialist political party that sought Vietnamese independence from French colonial rule, was formed in Hanoi.",
-    "link": "https://en.wikipedia.org/wiki/Vi%E1%BB%87t_Nam_Qu%E1%BB%91c_D%C3%A2n_%C4%90%E1%BA%A3ng"
+    "year": 1871,
+    "text": "Thespis, the first comic opera by Gilbert and Sullivan, premiered at the Gaiety Theatre in London.",
+    "link": "https://en.wikipedia.org/wiki/Thespis_(opera)"
    },
    {
-    "year": 1809,
-    "text": "American physician Ephraim McDowell performed the world's first removal of an ovarian tumor.",
-    "link": "https://en.wikipedia.org/wiki/Ephraim_McDowell"
-   },
-   {
-    "year": 1758,
-    "text": "Based on predictions by Edmond Halley in 1705, Johann Georg Palitzsch observed a comet that was later named Halley's Comet.",
-    "link": "https://en.wikipedia.org/wiki/Edmond_Halley"
-   },
-   {
-    "year": 1725,
-    "text": "J. S. Bach led the first performance of the Christmas cantata Unser Mund sei voll Lachens, BWV 110, making laughter audible in singing.",
+    "year": 1723,
+    "text": "Johann Sebastian Bach (pictured) directed the premiere of Darzu ist erschienen der Sohn Gottes, his first Christmas cantata composed in Leipzig.",
     "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
    },
    {
-    "year": 1724,
-    "text": "Johann Sebastian Bach led the first performance of Gelobet seist du, Jesu Christ, based on the Christmas hymn written by Martin Luther in 1524.",
-    "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+    "year": 1709,
+    "text": "The opera Agrippina, described as George Frideric Handel's first masterpiece, premiered in Venice.",
+    "link": "https://en.wikipedia.org/wiki/Agrippina_(opera)"
    },
    {
-    "year": 1100,
-    "text": "Baldwin I was crowned the first king of Jerusalem (depicted) in the Church of the Nativity in Bethlehem.",
-    "link": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem"
-   },
-   {
-    "year": 1066,
-    "text": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey, but continued to face rebellions over the following years and was not secure on the throne until after 1072.",
-    "link": "https://en.wikipedia.org/wiki/Norman_Conquest"
+    "year": 1606,
+    "text": "The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I.",
+    "link": "https://en.wikipedia.org/wiki/King_Lear"
    }
   ]
  },
- "prepared_for": "2026-12-25",
- "candidates_today": 169,
+ "prepared_for": "2026-12-26",
+ "candidates_today": 154,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 2,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 0,
   "https://www.goodgoodgood.co/articles/rss.xml": 4,
   "https://www.sciencedaily.com/rss/top/science.xml": 22,
-  "https://www.sciencedaily.com/rss/top/health.xml": 19,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 12,
+  "https://www.sciencedaily.com/rss/top/health.xml": 16,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 11,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": 25,
+  "https://techxplore.com/rss-feed/breaking/": 24,
   "https://news.mit.edu/rss/research": 11,
-  "https://www.nasa.gov/news-release/feed/": 10,
+  "https://www.nasa.gov/news-release/feed/": "failed: HTTPError",
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 4,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
   "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 4,
   "https://phys.org/rss-feed/earth-news/": 30,
-  "https://www.carbonbrief.org/feed": 6,
+  "https://www.carbonbrief.org/feed": 5,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 14,
+  "https://www.pewresearch.org/feed/": 13,
   "https://phys.org/rss-feed/science-news/social-sciences/": 30,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 9,
-  "https://www.sciencedaily.com/rss/space_time.xml": 5,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 8,
+  "https://www.sciencedaily.com/rss/space_time.xml": 6,
   "https://phys.org/rss-feed/space-news/": 30,
   "https://www.technologyreview.com/feed/": 10
  },
- "errors": []
+ "errors": [
+  "NASA: HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
