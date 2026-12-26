@@ -3,6 +3,7 @@
 // before being sent to Open-Meteo (weather) and iNaturalist (local wildlife sightings).
 
 import { SEASONS } from "./seasons.js";
+import { sourcesLine, askBox } from "./extras.js";
 
 const $ = (s) => document.querySelector(s);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null && k !== "")); return n; };
@@ -222,29 +223,64 @@ async function localMammals(place) {
   return list;
 }
 
+// Real-time sightings: what naturalists recorded within RADIUS_KM of you in the last `days` days.
+// Refreshed every day (and whenever your place changes).
+const ANIMAL_TAXA = "Mammalia,Aves,Reptilia,Amphibia,Insecta,Arachnida,Mollusca,Actinopterygii";
+async function recentSpecies(place, iso, taxa, days) {
+  const ck = "pk_nat_rt", key = `${r2(place.lat)},${r2(place.lon)},${iso},${taxa},${days}`, all = store.get(ck) || {};
+  if (all[key]) return all[key];
+  const d1 = new Date(Date.parse(iso) - days * 864e5).toISOString().slice(0, 10);
+  const r = await inat("observations", { d1, d2: iso, iconic_taxa: taxa, verifiable: "true", quality_grade: "needs_id,research", per_page: 200, order_by: "observed_on", order: "desc" });
+  const by = new Map();
+  for (const o of r.results || []) {
+    const t = o.taxon; if (!t || t.rank !== "species" || NOT_WILD.test(t.name) || o.captive) continue;
+    const x = by.get(t.id) || { id: t.id, sci: t.name, name: cap(t.preferred_common_name || t.name), group: t.iconic_taxon_name || "", count: 0, last: "", obs: o.id,
+      wiki: (t.wikipedia_url || "").replace(/^http:/, "https:"),
+      photo: t.default_photo?.license_code ? { url: t.default_photo.square_url, by: t.default_photo.attribution } : null };
+    x.count++; if ((o.observed_on || "") > x.last) { x.last = o.observed_on || ""; x.obs = o.id; }
+    by.set(t.id, x);
+  }
+  const list = [...by.values()].sort((p, q) => q.count - p.count);
+  const keep = Object.fromEntries(Object.entries(all).filter(([k]) => k.includes(`,${iso},`)));
+  keep[key] = list; store.set(ck, keep);
+  return list;
+}
+const fmtDay = (d) => (d ? new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "");
+
 async function dayPicks(place, iso, plants) {
   const month = +iso.slice(5, 7), ck = `pk_nat_day_${plants ? "p" : "a"}`, key = `${r2(place.lat)},${r2(place.lon)},${iso}`;
   const c = store.get(ck);
-  if (c && c.v === 5 && c.key === key) return c.items;
+  if (c && c.v === 6 && c.key === key) return c.items;
   placeQ = { lat: r2(place.lat), lon: r2(place.lon) };
   const lat = place.lat, score = (t) => { const s = seasonFor(t.sci, month, lat); return s ? (s.now ? 2 : 0) + (s.next ? 1 : 0) + (s.year ? 1 : 0) : 0; };
   const rot = (arr, n, k) => { const out = []; for (let i = 0; out.length < k && i < arr.length; i++) out.push(arr[(n + i) % arr.length]); return out; };
-  const list = (await getStandouts(place, month)).filter((x) => PLANTISH.includes(x.group) === plants);
-  const n = dayNum(iso);
+  const n = dayNum(iso), seenIn = (t, days) => ({ ...t, seen: { days, count: t.count, last: t.last, obs: t.obs } });
   let picks = [];
   if (!plants) {
-    // Mostly mammals that live here all year, the ones with the most to tell this month first; rotate daily
-    const mam = (await localMammals(place).catch(() => list.filter((x) => x.group === "Mammalia")))
-      .sort((a, b) => score(b) - score(a) || b.count - a.count).slice(0, 9);
-    const rich = mam.filter((t) => score(t) >= 2), rest = mam.filter((t) => score(t) < 2);
-    picks = rot(rich.length >= 3 ? rich : rich.concat(rest), n, 3);
-    const others = list.filter((x) => x.group !== "Mammalia" && x.count >= 4).slice(0, 15);
-    const known = others.filter((t) => score(t) >= 2), unknown = others.filter((t) => score(t) < 2);
-    picks.push(...rot(known.length ? known : unknown, n * 3, 2));
+    const recent = (await recentSpecies(place, iso, ANIMAL_TAXA, 14).catch(() => [])).map((t) => seenIn(t, 14));
+    // Mammals: seen in the last 2 weeks first, then the last 2 months, then ones that live here all year
+    let mam = recent.filter((t) => t.group === "Mammalia");
+    if (mam.length < 3) {
+      const more = (await recentSpecies(place, iso, "Mammalia", 60).catch(() => [])).filter((t) => !mam.some((m) => m.id === t.id)).map((t) => seenIn(t, 60));
+      mam = mam.concat(more);
+    }
+    if (mam.length < 3) {
+      const resident = (await localMammals(place).catch(() => [])).filter((t) => !mam.some((m) => m.id === t.id) && score(t) >= 2).map((t) => ({ ...t, resident: true }));
+      mam = mam.concat(resident);
+    }
+    // real sightings first (most to tell, then most seen); residents only fill the gaps, rotating daily
+    const live = mam.filter((t) => !t.resident).sort((p, q) => score(q) - score(p) || q.count - p.count), res = mam.filter((t) => t.resident);
+    picks = live.slice(0, 3).concat(rot(res, n, Math.max(0, 3 - live.length)));
+    const others = recent.filter((t) => t.group !== "Mammalia");
+    const known = others.filter((t) => score(t) >= 2), rest = others.slice(0, 15);
+    picks.push(...rot(known, n, Math.min(1, known.length)));
+    picks.push(...rot(rest.filter((t) => !picks.includes(t)), n * 3, 5 - picks.length));
   } else {
-    const top = list.slice(0, 20), known = top.filter((t) => score(t) >= 1);
+    const recent = (await recentSpecies(place, iso, "Plantae,Fungi", 14).catch(() => [])).map((t) => seenIn(t, 14));
+    const known = recent.filter((t) => score(t) >= 1);
     picks = rot(known, n, 3);
-    picks.push(...rot(top.filter((t) => !known.includes(t)).slice(0, 12), n * 3, 5 - picks.length));
+    picks.push(...rot(recent.filter((t) => !known.includes(t)).slice(0, 15), n * 3, 5 - picks.length));
+    if (!picks.length) picks = rot((await getStandouts(place, month).catch(() => [])).filter((x) => PLANTISH.includes(x.group)).slice(0, 12), n, 4);
   }
   const all = await Promise.all(picks.map(async (t) => {
     const s = seasonFor(t.sci, month, lat);
@@ -252,11 +288,10 @@ async function dayPicks(place, iso, plants) {
     const fun = s?.year ? { text: s.year } : await funFact(t, month, lat);
     return { ...t, now, next: s?.next || null, src: s?.src || [], fun };
   }));
-  // keep 4: mammals first; within each group, the ones with the most to say
-  const items = all.map((x, i) => ({ x, i, s: (x.group === "Mammalia" ? 10 : 0) + x.now.length * 2 + (x.next ? 2 : 0) + (x.fun ? 1 : 0) }))
-    .filter((o) => o.x.now.length || o.x.fun)
-    .sort((a, b) => b.s - a.s || a.i - b.i).slice(0, plants ? 3 : 4).map((o) => o.x);
-  store.set(ck, { v: 5, key, items });
+  const items = all.map((x, i) => ({ x, i, s: (!plants && x.group === "Mammalia" ? 10 : 0) + x.now.length * 2 + (x.next ? 2 : 0) + (x.fun ? 1 : 0) + (x.seen?.days === 14 ? 1 : 0) }))
+    .filter((o) => o.x.now.length || o.x.fun || o.x.seen)
+    .sort((p, q) => q.s - p.s || p.i - q.i).slice(0, plants ? 3 : 4).map((o) => o.x);
+  store.set(ck, { v: 6, key, items });
   return items;
 }
 async function getRecent(place, todayISO) {
@@ -283,7 +318,7 @@ function needPlace(box, what) {
   box.replaceChildren(el("p", { className: "fine" }, `Add your town in Settings to see ${what}.`),
     el("button", { type: "button", className: "share-btn", textContent: "📍 Choose my place", onclick: (e) => { e.preventDefault(); ctx.openSettings(); } }));
 }
-const note = (n) => el("div", { className: "nature-note" }, el("p", {}, el("b", { textContent: n.title + ". " }), n.text), link(n.src[1], `Source: ${n.src[0]} ↗`));
+const note = (n) => el("div", { className: "nature-note" }, el("p", {}, el("b", { textContent: n.title + ". " }), n.text), sourcesLine([{ name: n.src[0], url: n.src[1] }], "nature_note_link"));
 
 let wxSeq = 0;
 async function renderWeather(iso) {
@@ -322,20 +357,24 @@ async function renderWeather(iso) {
 }
 
 function speciesCard(s) {
+  const seen = s.seen ? `Seen near you ${s.seen.count === 1 ? "once" : s.seen.count + " times"} in the last ${s.seen.days === 14 ? "2 weeks" : "2 months"}${s.seen.last ? `, latest on ${fmtDay(s.seen.last)}` : ""}.`
+    : s.resident ? "Lives around here all year (not spotted in the last 2 months)." : "";
+  const src = [...(s.src || []).map(([name, url]) => ({ name: name.replace(/ \(.*\)$/, ""), url })),
+    ...(!s.src?.length && s.fun?.url ? [{ name: "Wikipedia", url: s.fun.url }] : !s.src?.length && s.wiki ? [{ name: "Wikipedia", url: s.wiki }] : []),
+    s.seen?.obs ? { name: "iNaturalist: latest sighting", url: `https://www.inaturalist.org/observations/${s.seen.obs}` } : null,
+    { name: "iNaturalist: photos & map", url: `https://www.inaturalist.org/taxa/${s.id}` }].filter(Boolean);
   return el("div", { className: "sp" },
     s.photo ? el("img", { src: s.photo.url, alt: s.name, loading: "lazy", width: 64, height: 64, title: s.photo.by }) : el("span", { className: "sp-ph", textContent: PLANTISH.includes(s.group) ? "🌿" : s.group === "Aves" ? "🐦" : "🐾" }),
     el("div", {}, el("b", { textContent: s.name }), " ", el("i", { textContent: s.sci }),
+      seen ? el("p", { className: "sp-seen", textContent: seen }) : "",
       ...s.now.map((t) => el("p", { className: "sp-now" }, el("b", { textContent: "Right now: " }), t)),
       s.next ? el("p", { className: "sp-next" }, el("b", { textContent: `Coming up (from ${MONTHS[s.next.from - 1]}): ` }), s.next.t) : "",
       s.fun ? el("p", { className: "sp-fun", textContent: s.fun.text }) : "",
-      el("span", { className: "sp-links" },
-        ...(s.src?.length ? s.src.slice(0, 3).flatMap((x, i) => [i ? " · " : "", link(x[1], x[0].replace(/^Wikipedia: .*/, "Wikipedia").replace(/ \(.*\)$/, "") + " ↗")])
-          : [s.fun?.url ? link(s.fun.url, "Wikipedia ↗") : s.wiki ? link(s.wiki, "Wikipedia ↗") : ""]),
-        " · ", link(`https://www.inaturalist.org/taxa/${s.id}`, "Photos & map ↗"))));
+      sourcesLine(src, "nature_link")));
 }
-const credit = (place, month) => el("p", { className: "fine" }, "Sightings shared by naturalists on ",
-  link(`https://www.inaturalist.org/observations?lat=${r2(place.lat)}&lng=${r2(place.lon)}&radius=${RADIUS_KM}&month=${month}&quality_grade=research`, "iNaturalist ↗"),
-  ` within ${RADIUS_KM} km; seasonal notes from wildlife trusts, museums, universities, studies and Wikipedia (linked on each card). Photos belong to their authors (hover or long-press for credit).`);
+const credit = (place) => el("p", { className: "fine" }, "Live sightings shared by naturalists on ",
+  link(`https://www.inaturalist.org/observations?lat=${r2(place.lat)}&lng=${r2(place.lon)}&radius=${RADIUS_KM}&order_by=observed_on`, "iNaturalist ↗"),
+  ` within ${RADIUS_KM} km of ${placeShort(place)}, refreshed every day. Photos belong to their authors (hover or long-press for credit).`);
 
 const seqs = {};
 async function renderLocal(iso, plants) {
@@ -364,7 +403,7 @@ async function renderLocal(iso, plants) {
   }
   try {
     const items = await dayPicks(place, iso, plants); if (seq !== seqs[k]) return;
-    if (items.length) parts.push(el("h3", { className: "nature-h", textContent: plants ? `Standing out near you in ${MONTHS[month - 1]}` : `What local animals are up to this ${MONTHS[month - 1]}` }),
+    if (items.length) parts.push(el("h3", { className: "nature-h", textContent: plants ? `Growing near you right now` : `Who's around you right now` }),
       el("div", { className: "species" }, ...items.map(speciesCard)));
     else parts.push(el("p", { className: "fine", textContent: "Not enough local sightings for this month yet. Naturalists near you can add some on iNaturalist." }));
     if (iso === ctx.today()) {
@@ -372,7 +411,11 @@ async function renderLocal(iso, plants) {
       if (recent.length) parts.push(el("h3", { className: "nature-h", textContent: "Spotted near you this week" }),
         el("ul", { className: "recent" }, ...recent.map((o) => el("li", {}, link(o.url, o.name), ` · ${new Date(o.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}`))));
     }
-    parts.push(...extra, credit(place, month));
+    parts.push(...extra, credit(place));
+    const ab = askBox({ section: plants ? "Plants & fungi near you" : "Wildlife near you", title: `${plants ? "Plants and fungi" : "Animals"} seen recently near ${placeShort(place)} in ${MONTHS[month - 1]}`,
+      context: items.map((x) => `${x.name} (${x.sci}): ${[...x.now, x.next ? "Coming up: " + x.next.t : "", x.fun?.text || ""].filter(Boolean).join(" ")}`).join(" | "),
+      sources: items.flatMap((x) => (x.src || []).map(([name, url]) => ({ name, url }))).slice(0, 6), placeholder: plants ? "e.g. Can I eat strawberry tree fruit?" : "e.g. What should I do if I meet a wild boar?" });
+    if (ab) parts.push(ab);
   } catch {
     parts.push(...extra);
     parts.push(el("p", { className: "fine", textContent: "Couldn't load local nature just now. Try again later." }));
@@ -380,13 +423,36 @@ async function renderLocal(iso, plants) {
   if (seq === seqs[k]) body.replaceChildren(...parts);
 }
 
-export function renderNearby(iso) { renderWeather(iso); renderLocal(iso, false); renderLocal(iso, true); }
+export function renderNearby(iso) { renderWeather(iso); renderLocal(iso, false); renderLocal(iso, true); if (iso === ctx.today()) followMe(); }
+
+// If you chose "Use my location", PausKIT checks once a day where you are (only if you already allowed
+// location for this site, so it never pops up a prompt) and updates your place when you've moved.
+const placeName = async (lat, lon) => {
+  try {
+    const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=en`).then((x) => x.json());
+    return [r.city || r.locality, r.principalSubdivision, r.countryName].filter(Boolean).join(", ").replace(/\s*\[[^\]]*\]/g, "") || null;
+  } catch { return null; }
+};
+let followed = "";
+async function followMe() {
+  const p = getPlace(), today = ctx.today();
+  if (!p?.gps || p.checked === today || followed === today || !navigator.geolocation) return;
+  followed = today;
+  try { if (navigator.permissions && (await navigator.permissions.query({ name: "geolocation" })).state !== "granted") return; } catch { return; }
+  navigator.geolocation.getCurrentPosition(async (pos) => {
+    const lat = r2(pos.coords.latitude), lon = r2(pos.coords.longitude);
+    const moved = Math.hypot(lat - p.lat, (lon - p.lon) * Math.cos(lat * Math.PI / 180)) > 0.02; // ~2 km
+    if (!moved) { store.set(K.place, { ...p, checked: today }); return; }
+    const name = (await placeName(lat, lon)) || "My location";
+    ctx.setPlace({ name, lat, lon, cc: "", gps: true, checked: today });
+  }, () => {}, { enableHighAccuracy: false, timeout: 10000, maximumAge: 3 * 3600e3 });
+}
 
 // ── Settings: your place + section toggles ───────────────────
 export function initNearby({ today, track, openSettings, rerender, isOn }) {
   ctx = { today, track: track || (() => {}), openSettings: openSettings || (() => {}), isOn: isOn || (() => true) };
-  const show = () => { const p = getPlace(); $("#placeNow").textContent = p ? `📍 ${p.name}` : "No place set yet."; $("#placeClear").hidden = !p; };
-  const setPlace = (p) => { if (p) store.set(K.place, p); else store.del(K.place); store.del(K.wx); store.del(K.nat); store.del(K.recent); store.del("pk_nat_day_a"); store.del("pk_nat_day_p"); store.del("pk_nat_mam"); show(); rerender(); };
+  const show = () => { const p = getPlace(); $("#placeNow").textContent = p ? `📍 ${p.name}${p.gps ? " · follows your location daily" : ""}` : "No place set yet."; $("#placeClear").hidden = !p; };
+  const setPlace = ctx.setPlace = (p) => { if (p) store.set(K.place, p); else store.del(K.place); store.del(K.wx); store.del(K.nat); store.del(K.recent); store.del("pk_nat_day_a"); store.del("pk_nat_day_p"); store.del("pk_nat_mam"); store.del("pk_nat_rt"); show(); rerender(); };
   $("#placeClear").onclick = () => setPlace(null);
   let timer;
   $("#placeSearch").addEventListener("input", () => {
@@ -408,7 +474,7 @@ export function initNearby({ today, track, openSettings, rerender, isOn }) {
     if (!navigator.geolocation) { $("#placeNow").textContent = "Your browser can't share your location. Type your town instead."; return; }
     $("#placeNow").textContent = "Finding you…";
     navigator.geolocation.getCurrentPosition(
-      (pos) => { setPlace({ name: "My location", lat: r2(pos.coords.latitude), lon: r2(pos.coords.longitude), cc: "" }); ctx.track("place_set", "gps"); },
+      async (pos) => { const lat = r2(pos.coords.latitude), lon = r2(pos.coords.longitude); setPlace({ name: (await placeName(lat, lon)) || "My location", lat, lon, cc: "", gps: true, checked: ctx.today() }); ctx.track("place_set", "gps"); },
       () => { $("#placeNow").textContent = "Couldn't get your location. Type your town instead."; },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 3600e3 });
   };

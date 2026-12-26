@@ -3,6 +3,7 @@ import { THOUGHTS, PROMPTS, FACTS } from "./content.js";
 import { MYSTERIES, MYSTERIES_START, MYSTERY_LINKS } from "./mysteries.js";
 import { renderNearby, initNearby, refreshNearbySettings, getWeather, getPlace, moonFor } from "./nearby.js";
 import { initForYou, renderForYou, noteCard } from "./foryou.js";
+import { footer, initExtras } from "./extras.js";
 import * as Sections from "./sections.js";
 import { CURATED, CURATED_START } from "./curated.js";
 import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START, FACTS_SOURCED, FACTS_SOURCED_START } from "./daily.js";
@@ -286,19 +287,11 @@ function renderPage() {
   $("#thoughtText").textContent = day.thought.text;
   $("#thoughtMore").textContent = day.thought.more;
   $("#thoughtAsk").textContent = day.thought.ask;
-  const tl = $("#thoughtLinks"), links = day.thought.links || [];
-  tl.replaceChildren(); tl.hidden = !links.length;
-  if (links.length) {
-    tl.append(el("b", { textContent: "Go deeper:" }), " ");
-    links.forEach((l, i) => { if (i) tl.append(el("span", { className: "dot", textContent: "·" })); tl.append(el("a", { href: l.url, target: "_blank", rel: "noopener", textContent: l.name + " ↗", onclick: () => track("thought_link_click") })); });
-  }
+  $("#thoughtX").replaceChildren(footer({ section: "Food for Thought", title: day.thought.text, context: `${day.thought.more} Question to think about: ${day.thought.ask}`, sources: day.thought.links || [] }, "thought_link_click") || "");
   $("#factText").textContent = day.fact.text;
   $("#factMore").textContent = day.fact.more;
   $("#factTopic").textContent = day.fact.topic || "";
-  const fs = $("#factSource");
-  fs.onclick = () => track("fact_source_click");
-  if (day.fact.source?.url) { fs.href = day.fact.source.url; fs.textContent = `Source: ${day.fact.source.name} ↗`; fs.hidden = false; }
-  else { fs.hidden = true; fs.removeAttribute("href"); }
+  $("#factX").replaceChildren(footer({ section: `Random Fact (${day.fact.topic || "trivia"})`, title: day.fact.text, context: day.fact.more || "", sources: day.fact.source?.url ? [day.fact.source] : [] }, "fact_source_click") || "");
   $("#promptText").textContent = day.prompt.text;
   $("#promptWhy").textContent = day.prompt.why;
   const box = $("#starters");
@@ -385,8 +378,7 @@ function renderCuriosities(iso) {
     if (!it) { items.push(curioSec(s, "Your first one arrives soon: new facts are added every day.", [el("p", { className: "fine", textContent: "Facts come from Wikipedia's 'Did you know' section, where editors check each one against a source." })])); continue; }
     items.push(curioSec(s, it.text, [
       el("p", { textContent: it.more }),
-      el("p", { className: "deeper" }, el("b", { textContent: "Go deeper:" }), " ", outLink(it.link.url, `Wikipedia: ${it.link.name} ↗`, "curio_link_" + s.key)),
-      el("p", { className: "fine", textContent: `From ${it.from}, where editors check each fact against a cited source.` })]));
+      footer({ section: s.name, title: it.text, context: it.more || "", sources: [{ name: `Wikipedia: ${it.link.name}`, url: it.link.url }, { name: "Wikipedia: Did you know", url: "https://en.wikipedia.org/wiki/Wikipedia:Did_you_know" }] }, "curio_link_" + s.key)]));
   }
   for (const d of items) if (openNow.has(d.dataset.sec)) d.open = true;
   box.replaceChildren(...items);
@@ -394,7 +386,7 @@ function renderCuriosities(iso) {
 // Sections written by hand only (Wikipedia's "Did you know" facts weren't catchy enough here)
 const CURATED_ONLY = new Set(["past", "countries", "science", "body", "mysteries", "myths", "inventions", "music", "books", "games"]);
 function curatedSec(s, x) {
-  const go = el("p", { className: "deeper" }, el("b", { textContent: "Go deeper:" }), " ", outLink(x.source.url, x.source.name + " ↗", "curio_link_" + s.key));
+  const go = footer({ section: s.name, title: x.book ? `${x.book.title} by ${x.book.author} (${x.book.year})` : x.text, context: `${x.text} ${x.more} Why it matters: ${x.why}`, sources: [x.source, ...(x.more_sources || [])] }, "curio_link_" + s.key);
   if (x.book) {
     const b = x.book;
     const d = curioSec(s, `${b.title}, by ${b.author} (${b.year}). ${x.text}`, [
@@ -405,31 +397,78 @@ function curatedSec(s, x) {
   }
   return curioSec(s, x.text, [el("p", { textContent: x.more }), el("p", { className: "why" }, el("b", { textContent: "Why it matters: " }), x.why), go]);
 }
-// NASA Astronomy Picture of the Day (dated in US time, so early in Europe we show yesterday's)
-const apodCache = store.get("pk_apod") || {};
-function spaceSec(s, iso) {
-  const sec = curioSec(s, "Loading NASA's picture of the day…", []);
-  const body = sec.querySelector(".more");
-  const show = (a) => {
-    sec.querySelector(".lead").textContent = a.title;
-    const sents = (a.explanation || "").split(/(?<=[.!?])\s+(?=[A-Z])/).slice(0, 3).join(" ");
-    const img = a.media_type === "image" ? a.url : a.thumbnail_url;
-    const page = `https://apod.nasa.gov/apod/ap${a.date.slice(2, 4)}${a.date.slice(5, 7)}${a.date.slice(8, 10)}.html`;
-    body.replaceChildren(img ? el("img", { className: "apod", src: img, alt: a.title, loading: "lazy" }) : "", el("p", { textContent: sents }),
-      el("p", { className: "deeper" }, el("b", { textContent: "Go deeper:" }), " ", outLink(page, "NASA: today's picture, full story ↗", "apod_link")),
-      el("p", { className: "fine", textContent: `NASA Astronomy Picture of the Day, ${a.date}${a.copyright ? ` · Image: ${a.copyright.trim()}` : ""}` }));
-  };
-  const get = async (d, tries) => {
-    if (apodCache[d]) return show(apodCache[d]);
+// Space: a picture with its story (NASA's Astronomy Picture of the Day, or, when NASA's API is down,
+// a picture from NASA's own Image Library), plus the latest space news from trusted outlets
+// (via the Spaceflight News API) and the next rocket launch (The Space Devs' Launch Library).
+const SPACE_Q = ["nebula", "galaxy hubble", "james webb telescope", "aurora from space station", "mars rover", "saturn cassini", "jupiter juno", "earth from orbit", "solar flare", "moon apollo", "comet", "star cluster", "milky way", "astronaut spacewalk"];
+const TRUSTED_SPACE = /^(NASA|ESA|SpaceNews|Spaceflight Now|NASASpaceflight|Space\.com|SpacePolicyOnline|Ars ?Technica|The Planetary Society|Planetary Society|European Spaceflight|Reuters|The Verge|CNBC|BBC|The Guardian|Phys\.org|Universe Today|JPL|National Geographic|Smithsonian)/i;
+const spaceCache = store.get("pk_space") || {};
+const saveSpace = () => { for (const k of Object.keys(spaceCache)) if (spaceCache[k]?.at && Date.now() - spaceCache[k].at > 3 * 864e5) delete spaceCache[k]; store.set("pk_space", spaceCache); };
+async function cachedJSON(key, url, maxAgeMs, ms = 8000) {
+  const c = spaceCache[key];
+  if (c && Date.now() - c.at < maxAgeMs) return c.data;
+  try {
+    const data = await withTimeout(fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), ms);
+    spaceCache[key] = { at: Date.now(), data }; saveSpace(); return data;
+  } catch (e) { if (c) return c.data; throw e; }
+}
+const firstSents = (t, n = 3) => (t || "").replace(/\s+/g, " ").split(/(?<=[.!?])\s+(?=[A-Z])/).slice(0, n).join(" ");
+async function spacePicture(iso) {
+  const d = iso > TODAY ? TODAY : iso;
+  for (const day of [d, addDays(d, -1)]) {
     try {
-      const r = await fetch(`https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&thumbs=true&date=${d}`);
-      if (!r.ok) { if (tries > 0) return get(addDays(d, -1), tries - 1); throw new Error(r.status); }
-      const a = await r.json(); apodCache[d] = a;
-      const keys = Object.keys(apodCache).sort(); while (keys.length > 6) delete apodCache[keys.shift()];
-      store.set("pk_apod", apodCache); show(a);
-    } catch { sec.querySelector(".lead").textContent = "Couldn't reach NASA just now. Try again later."; }
-  };
-  get(iso > TODAY ? TODAY : iso, 1);
+      const a = await cachedJSON("apod_" + day, `https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&thumbs=true&date=${day}`, 30 * 864e5, 6000);
+      const img = a.media_type === "image" ? a.url : a.thumbnail_url;
+      if (!a.title) continue;
+      return { title: a.title, img, text: firstSents(a.explanation), credit: `NASA Astronomy Picture of the Day, ${a.date}${a.copyright ? " · Image: " + a.copyright.trim() : ""}`,
+        src: { name: "NASA: Astronomy Picture of the Day", url: `https://apod.nasa.gov/apod/ap${a.date.slice(2, 4)}${a.date.slice(5, 7)}${a.date.slice(8, 10)}.html` } };
+    } catch { /* NASA's API is often busy: fall back below */ }
+  }
+  const n = dayNum(d), q = SPACE_Q[n % SPACE_Q.length];
+  const r = await cachedJSON("nasaimg_" + q, `https://images-api.nasa.gov/search?q=${encodeURIComponent(q)}&media_type=image&year_start=2000`, 14 * 864e5);
+  const items = (r.collection?.items || []).filter((x) => x.data?.[0]?.description?.length > 80 && x.links?.[0]?.href);
+  if (!items.length) throw new Error("no image");
+  const it = items[Math.floor(n / SPACE_Q.length) % items.length], m = it.data[0];
+  return { title: m.title, img: it.links[0].href, text: firstSents(m.description.replace(/<[^>]+>/g, "")), credit: `NASA Image and Video Library${m.center ? " · " + m.center : ""}${m.date_created ? ", " + m.date_created.slice(0, 10) : ""}`,
+    src: { name: "NASA Image and Video Library", url: `https://images.nasa.gov/details/${encodeURIComponent(m.nasa_id)}` } };
+}
+function spaceSec(s, iso) {
+  const sec = curioSec(s, "Looking up today's sky story…", []);
+  const body = sec.querySelector(".more"), lead = sec.querySelector(".lead");
+  (async () => {
+    const kids = [], sources = [], ctx = [];
+    let pic = null;
+    try { pic = await spacePicture(iso); } catch { /* shown below */ }
+    if (pic) {
+      lead.textContent = pic.title;
+      kids.push(pic.img ? el("img", { className: "apod", src: pic.img, alt: pic.title, loading: "lazy" }) : "", el("p", { textContent: pic.text }), el("p", { className: "fine", textContent: pic.credit }));
+      sources.push(pic.src); ctx.push(pic.text);
+    }
+    if (iso === TODAY) {
+      try {
+        const l = await cachedJSON("launch", "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=3&mode=list&hide_recent_previous=true", 3 * 3600e3);
+        const x = (l.results || []).find((r) => Date.parse(r.net) > Date.now() - 3600e3);
+        if (x) {
+          const when = new Date(x.net).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+          kids.push(el("p", { className: "space-launch" }, el("b", { textContent: "🚀 Next launch: " }), `${x.name}${x.lsp_name ? ` (${x.lsp_name})` : ""}, ${when} your time${x.location ? `, from ${x.location}` : ""}.${x.status?.abbrev && x.status.abbrev !== "Go" ? ` Status: ${x.status.name}.` : ""}`));
+          sources.push({ name: "The Space Devs: Launch Library", url: `https://thespacedevs.com/llapi` }); ctx.push(kids[kids.length - 1].textContent);
+        }
+      } catch { /* optional */ }
+      try {
+        const nw = await cachedJSON("news", "https://api.spaceflightnewsapi.net/v4/articles/?limit=20", 2 * 3600e3);
+        const arts = (nw.results || []).filter((x) => TRUSTED_SPACE.test(x.news_site || "")).slice(0, 3);
+        if (arts.length) {
+          kids.push(el("p", { className: "space-h" }, el("b", { textContent: "Latest from space" })),
+            el("ul", { className: "recent" }, ...arts.map((x) => el("li", {}, outLink(x.url, x.title, "space_news"), ` · ${x.news_site}`))));
+          if (!pic) lead.textContent = arts[0].title;
+          sources.push(...arts.map((x) => ({ name: x.news_site, url: x.url }))); ctx.push("Latest space news: " + arts.map((x) => `${x.title} (${x.news_site}): ${firstSents(x.summary, 2)}`).join(" | "));
+        }
+      } catch { /* optional */ }
+    }
+    if (!kids.length) { lead.textContent = "Couldn't reach the space sources just now. Try again later."; return; }
+    kids.push(footer({ section: "Space", title: pic?.title || "Today's space news", context: ctx.join(" "), sources }, "space_link"));
+    body.replaceChildren(...kids.filter(Boolean));
+  })();
   return sec;
 }
 
@@ -509,6 +548,7 @@ function renderNews() {
   link.onclick = () => track("news_click");
   link.href = n.link;
   link.textContent = `Read the full story at ${n.source} →`;
+  $("#newsX").replaceChildren(footer({ section: `Good News (${n.topic || "news"})`, title: n.headline, context: `${n.story || ""} ${n.why ? "What it means: " + n.why : ""}`, sources: [{ name: n.source, url: n.link }] }, "news_click"), );
 }
 function renderOnThisDay() {
   const box = $("#onThisDay");
@@ -1681,6 +1721,7 @@ Sections.connectAccount({
   Sections.showWhatsNew(() => { openSettings(); $("#setSections").classList.add("pulse"); setTimeout(() => $("#setSections").classList.remove("pulse"), 2500); });
 })();
 initNearby({ today: () => TODAY, track, openSettings, rerender: () => { renderNearby(viewISO); renderForYou(viewISO); }, isOn: Sections.isOn });
+initExtras({ track });
 initForYou({ isOn: Sections.isOn, weather: getWeather, place: getPlace, moon: moonFor, today: () => TODAY, track });
 $("#jnoteBtn").onclick = () => {
   const out = $("#jnoteOut");

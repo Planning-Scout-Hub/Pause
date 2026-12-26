@@ -635,3 +635,33 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .jnote { margin: 8px 0 0; }
 .jnote .fine { margin-left: 6px; }
 #jnoteOut { margin-top: 8px; }
+
+/* One-line sources + "Ask about this" (extras.js) */
+.xtra { margin: 8px 0 10px; display: grid; gap: 6px; }
+.srcs { font-size: 13px; color: var(--muted); margin: 4px 0; line-height: 1.5; }
+.srcs a { color: var(--brown); text-decoration: none; border-bottom: 1px solid rgba(0,0,0,.15); }
+.srcs summary { cursor: pointer; list-style: none; display: inline; }
+.srcs summary::-webkit-details-marker { display: none; }
+.srcs summary b { font-weight: 600; color: var(--brown); }
+.srcs summary::after { content: " ▾"; font-size: 11px; }
+.srcs[open] summary::after { content: " ▴"; }
+.srcs ul { margin: 4px 0 2px; padding-left: 18px; }
+.srcs li { margin: 2px 0; }
+.askbox { border: 1px dashed #d9ccb6; border-radius: 10px; padding: 6px 10px; background: #fffaf0; }
+.askbox > summary { cursor: pointer; list-style: none; font-size: 14px; font-weight: 600; color: var(--brown); }
+.askbox > summary::-webkit-details-marker { display: none; }
+.ask-form { display: flex; gap: 6px; margin: 8px 0 4px; }
+.ask-form input { flex: 1; min-width: 0; font: inherit; font-size: 15px; padding: 8px 10px; border: 1px solid #d9ccb6; border-radius: 8px; background: #fff; }
+.ask-go { font: inherit; font-size: 14px; font-weight: 700; padding: 8px 14px; border: 0; border-radius: 8px; background: var(--green); color: #fff; cursor: pointer; }
+.ask-go:disabled { opacity: .5; }
+.ask-q { margin: 10px 0 2px; font-weight: 700; font-size: 14.5px; }
+.ask-a p { margin: 4px 0; font-size: 14.5px; line-height: 1.5; }
+.ask-wait { color: var(--muted); font-style: italic; }
+.ask-err { color: #9a4a2a; font-size: 14px; }
+.ask-more { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px; }
+.ask-more button { font: inherit; font-size: 13px; text-align: left; background: #f2ece0; border: 0; border-radius: 999px; padding: 5px 11px; cursor: pointer; color: var(--ink); }
+.ask-more button::before { content: "→ "; color: var(--muted); }
+.ask-note { font-size: 12px; color: var(--muted); margin: 6px 0 2px; }
+.sp-seen { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.space-launch { font-size: 14.5px; }
+.space-h { margin: 10px 0 2px; }

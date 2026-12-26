@@ -1,3 +1,4 @@
+import { sourcesLine } from "./extras.js";
 // PausKIT "Just for you": a note matched to your weather, your plans today and (only if you ask)
 // what you wrote. Everything is worked out on this device: your plans and your journal text are
 // never sent anywhere. Every note is checked against the source it links to.
@@ -14,7 +15,7 @@ const link = (href, text) => el("a", { href, target: "_blank", rel: "noopener", 
 const card = (n, kicker) => el("div", { className: "fy-card" },
   kicker ? el("p", { className: "fy-kicker", textContent: kicker }) : "",
   el("p", {}, el("b", { textContent: n.title + " " }), n.text),
-  n.src ? link(n.src[1], `Source: ${n.src[0]} ↗`) : "");
+  n.src ? sourcesLine([{ name: n.src[0], url: n.src[1] }], "foryou_link") : "");
 
 // ── Your weather ─────────────────────────────────────────────
 const SKY = {

@@ -193,6 +193,7 @@
           <p id="newsStory"></p>
           <p class="ask" id="newsWhyWrap">What it means for us: <em id="newsWhy"></em></p>
           <a class="source-link" id="newsLink" target="_blank" rel="noopener"></a>
+          <div id="newsX"></div>
           <div><button class="share-btn" data-share="news" type="button">Share this</button></div>
         </div>
       </details>
@@ -206,7 +207,7 @@
         <div class="more">
           <p id="thoughtMore"></p>
           <p class="ask">Something to sit with: <em id="thoughtAsk"></em></p>
-          <p class="deeper" id="thoughtLinks" hidden></p>
+          <div id="thoughtX"></div>
           <button class="share-btn" data-share="thought" type="button">Share this</button>
         </div>
       </details>
@@ -239,7 +240,7 @@
         </summary>
         <div class="more">
           <p id="factMore"></p>
-          <a class="source-link" id="factSource" target="_blank" rel="noopener" hidden></a>
+          <div id="factX"></div>
           <div id="onThisDay" class="otd" hidden></div>
           <button class="share-btn" data-share="fact" type="button">Share this</button>
         </div>
@@ -526,7 +527,7 @@
       <div class="place-set">
         <b>📍 Your place</b><small>For your local weather, wildlife and plants. Kept only on this device.</small>
         <p class="muted" id="placeNow"></p>
-        <div class="name-edit"><input type="search" id="placeSearch" placeholder="Type your town or city…" autocomplete="off" aria-label="Search for your town"><button type="button" class="save" id="placeGeo" title="Use my current location">Near me</button></div>
+        <div class="name-edit"><input type="search" id="placeSearch" placeholder="Type your town or city…" autocomplete="off" aria-label="Search for your town"><button type="button" class="save" id="placeGeo" title="Use my location (PausKIT follows it once a day)">Near me</button></div>
         <div id="placeOpts" class="place-results"></div>
         <button type="button" class="link" id="placeClear" hidden>Remove my place</button>
       </div>
