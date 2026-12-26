@@ -667,3 +667,13 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .space-h { margin: 10px 0 2px; }
 .inapp { background: #fff4e0; border: 1px solid #ecd3a8; border-radius: 10px; padding: 8px 12px; margin: 6px 0 10px; font-size: 14.5px; }
 .inapp p { margin: 4px 0 8px; }
+.get-why { font-size: 15px; margin: 4px 0 8px; }
+.big-steps li { font-size: 16.5px; line-height: 1.5; margin-bottom: 10px; }
+.big-steps .key { font-size: 15px; padding: 1px 7px; }
+.small { font-size: 13px; }
+.tap-tip { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 9999; max-width: 88vw; background: var(--brown); color: #fff; font-size: 16px; line-height: 1.4; padding: 12px 16px; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.25); text-align: center; animation: pk-bob 1.2s ease-in-out infinite; }
+.tap-tip::after { content: ""; position: absolute; left: 50%; bottom: -9px; margin-left: -9px; border: 9px solid transparent; border-bottom: 0; border-top-color: var(--brown); }
+.tap-tip.top { top: 14px; bottom: auto; animation-name: pk-bob-up; }
+.tap-tip.top::after { top: -9px; bottom: auto; border-top: 0; border-bottom: 9px solid var(--brown); }
+@keyframes pk-bob { 50% { transform: translate(-50%, 6px); } }
+@keyframes pk-bob-up { 50% { transform: translate(-50%, -6px); } }

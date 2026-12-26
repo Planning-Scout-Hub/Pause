@@ -421,30 +421,38 @@
   <div class="modal" id="installModal" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="installTitle">
       <button class="x" data-close aria-label="Close">×</button>
-      <h2 class="hand big" id="installTitle">Get PausKIT</h2>
-      <p class="muted">Free. No app store, no account needed to start.</p>
+      <h2 class="hand big" id="installTitle">Get the PausKIT app</h2>
+      <p class="muted">Free, and no account needed to start.</p>
       <div class="get-tabs" role="tablist">
         <button type="button" role="tab" data-get="iphone">iPhone</button>
         <button type="button" role="tab" data-get="android">Android</button>
         <button type="button" role="tab" data-get="computer">Computer</button>
       </div>
       <div class="get-pane" data-pane="iphone">
+        <p class="get-why">On iPhone, apps that aren't in the App Store are added from Safari. It takes 10 seconds and it's free.</p>
         <div class="inapp" data-inapp hidden>
-          <p><b>First, open this page in Safari.</b> You're in another app's browser, which can't add apps to your Home Screen.</p>
-          <p>Tap <b>•••</b> (or <span class="key">⬆</span>) and choose <b>Open in Safari</b> / <b>Open in browser</b>. Or copy the link and paste it in Safari:</p>
+          <p><b>Step 1: open this page in Safari.</b> You're in another app's browser, which can't add apps.</p>
+          <p>Tap <b>•••</b> and choose <b>Open in Safari</b> (or <b>Open in browser</b>). Or copy the link and paste it in Safari:</p>
           <button type="button" class="save wide" data-copy-link>Copy link: pauskit.com</button>
         </div>
-        <p class="inapp" data-ios="safari">Opened from <b>WhatsApp</b> or <b>Messages</b>? First tap the <b>Safari</b> icon <span class="key">🧭</span> at the bottom right, so the page opens in Safari.</p>
-        <ol class="steps" data-ios="safari">
-          <li>Tap <b>Share</b> <span class="key">⬆</span> at the bottom of Safari. <span class="muted">(Newer iPhones: tap <b>•••</b> first, then <b>Share</b>.)</span></li>
-          <li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
-          <li>Open <b>PausKIT</b> from your Home Screen.</li>
+        <p class="inapp" data-ios="wa">Came from a <b>WhatsApp</b> link? First tap the <b>Safari</b> icon <span class="key">🧭</span> at the bottom right, so the page opens in Safari.</p>
+        <ol class="steps big-steps" data-ios="new">
+          <li>Tap <span class="key">•••</span> in Safari's bar at the bottom of the screen.</li>
+          <li>Tap <b>Share</b>, scroll down and tap <b>Add to Home Screen</b>.</li>
+          <li>Tap <b>Add</b>. PausKIT is now on your Home Screen. Open it from there.</li>
         </ol>
-        <ol class="steps" data-ios="chrome" hidden>
-          <li>Tap <b>Share</b> <span class="key">⬆</span> in the address bar (top right).</li>
-          <li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
-          <li>Open <b>PausKIT</b> from your Home Screen.</li>
+        <ol class="steps big-steps" data-ios="old" hidden>
+          <li>Tap <span class="key">⬆</span> (the square with an arrow) at the bottom of Safari.</li>
+          <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
+          <li>Tap <b>Add</b>. PausKIT is now on your Home Screen. Open it from there.</li>
         </ol>
+        <ol class="steps big-steps" data-ios="chrome" hidden>
+          <li>Tap <span class="key">⬆</span> in the address bar at the top.</li>
+          <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
+          <li>Tap <b>Add</b>. PausKIT is now on your Home Screen. Open it from there.</li>
+        </ol>
+        <p class="muted small">Don't see <b>Add to Home Screen</b>? Scroll to the bottom of that list, tap <b>Edit Actions</b> and add it.</p>
+        <button type="button" class="save wide" data-showme>Show me where to tap</button>
       </div>
       <div class="get-pane" data-pane="android" hidden>
         <button type="button" class="save wide" data-install-now hidden>Install PausKIT now</button>
@@ -578,8 +586,17 @@
     function setup() {
       var m = $("#installModal"), btn = $("#installBtn"); if (!m || !btn) return;
       all("[data-inapp]").forEach(function (e) { e.hidden = !inApp; });
-      all('[data-ios="chrome"]').forEach(function (e) { e.hidden = !chromeIOS; });
-      all('[data-ios="safari"]').forEach(function (e) { e.hidden = chromeIOS; });
+      // Safari 26+ hides Share behind the ••• button; older Safari shows the ⬆ Share button in the bottom bar
+      var v = (ua.match(/Version\/(\d+)/) || [])[1], newSafari = !v || +v >= 26;
+      var mode = chromeIOS ? "chrome" : newSafari ? "new" : "old";
+      all("[data-ios]").forEach(function (e) { var k = e.getAttribute("data-ios"); e.hidden = k === "wa" ? (chromeIOS || inApp) : k !== mode; });
+      all("[data-showme]").forEach(function (b) { b.hidden = inApp; b.addEventListener("click", function () {
+        m.hidden = true;
+        var tip = document.createElement("div"); tip.className = "tap-tip" + (mode === "chrome" ? " top" : "");
+        tip.innerHTML = mode === "chrome" ? "Tap <b>⬆</b> up here, then <b>Add to Home Screen</b>" : mode === "new" ? "Tap <b>•••</b> in the bar below, then <b>Share</b> → <b>Add to Home Screen</b>" : "Tap <b>⬆</b> in the bar below, then <b>Add to Home Screen</b>";
+        tip.onclick = function () { tip.remove(); };
+        document.body.appendChild(tip); setTimeout(function () { tip.remove(); }, 15000);
+      }); });
       window.pkOpenGet = function () { tab(dev); m.hidden = false; };
       btn.addEventListener("click", window.pkOpenGet);
       if (/[?&]get\b/.test(location.search)) window.pkOpenGet();
