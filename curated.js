@@ -111,6 +111,15 @@ export const CURATED = {
     "name": "Wikipedia: Calendar (New Style) Act 1750",
     "url": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"
    }
+  },
+  {
+   "text": "Many ancient Egyptians didn't sleep on a soft pillow: they rested their heads on a headrest of wood or stone.",
+   "more": "A headrest was a curved support on a little stand that held the head up off the bed. Many surviving ones show signs of wear and linen padding; a headrest was cooler, and it kept the sleeper's face up away from insects and scorpions. Pillows did exist, and some fine stone headrests were made just for tombs, because waking up was linked to the sun rising and being reborn.",
+   "why": "Something as 'obvious' as a pillow is really a choice shaped by climate and worries we no longer have. Comfort means different things in different places.",
+   "source": {
+    "name": "The Met: Headrest of Khentika",
+    "url": "https://metmuseum.org/art/collection/search/551282"
+   }
   }
  ],
  "countries": [
@@ -220,6 +229,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Ethiopian calendar",
     "url": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
+   }
+  },
+  {
+   "text": "Iceland is so small that people can use an app to check they aren't dating a relative.",
+   "more": "Iceland is home to fewer than 330,000 people. An app by Sad Engineers Studios draws on an online family-tree database that goes back more than a thousand years and holds information on over 720,000 Icelanders. Two people who both have the app can simply bump their phones to see how closely related they are.",
+   "why": "In a small country, the family tree is never far away. It's a reminder of how closely linked we all are once you go back a few generations.",
+   "source": {
+    "name": "Mental Floss: This App Keeps Icelanders from Dating Their Relatives",
+    "url": "https://www.mentalfloss.com/article/76323/app-keeps-icelanders-dating-their-relatives"
    }
   }
  ],
@@ -331,6 +349,15 @@ export const CURATED = {
     "name": "Physics World: Putting the quantum brakes on light",
     "url": "https://physicsworld.com/a/putting-the-quantum-brakes-on-light/"
    }
+  },
+  {
+   "text": "People have known about static electricity for over 2,500 years, and scientists still can't fully explain it.",
+   "more": "Thales of Miletus recorded around 585 BC that amber attracts light things when rubbed, and our word 'electron' comes from the Greek word for amber. Touching and rubbing two materials, like a shoe on a carpet or a hand stroking a cat, makes charge move between them. But exactly how and why this happens is still not settled science, and researchers still disagree about the details.",
+   "why": "Even the little shock from a door handle hides an unsolved puzzle. Everyday life is full of things nobody fully understands yet.",
+   "source": {
+    "name": "Wikipedia: Triboelectric effect",
+    "url": "https://en.wikipedia.org/wiki/Triboelectric_effect"
+   }
   }
  ],
  "body": [
@@ -440,6 +467,15 @@ export const CURATED = {
    "source": {
     "name": "Sleep (Windred et al., 2024)",
     "url": "https://doi.org/10.1093/sleep/zsad253"
+   }
+  },
+  {
+   "text": "Your nose may be able to tell apart at least a trillion different smells.",
+   "more": "For years, books repeated that humans can tell apart about 10,000 smells, a number nobody had ever properly tested. In 2014, researchers asked 26 volunteers to pick the odd one out among mixtures made from 128 scent molecules, and used the results to estimate at least one trillion. They call it a lower limit worked out with maths from a small study, not an exact count.",
+   "why": "We often think of smell as our weakest sense, but it may be far sharper than we give it credit for. Next time you smell coffee or rain, notice how much detail is there.",
+   "source": {
+    "name": "Science (Bushdid et al., 2014)",
+    "url": "https://doi.org/10.1126/science.1249168"
    }
   }
  ],
@@ -551,6 +587,15 @@ export const CURATED = {
     "name": "Wikipedia: Flight 19",
     "url": "https://en.wikipedia.org/wiki/Flight_19"
    }
+  },
+  {
+   "text": "An ancient clay jar found near Baghdad looks a bit like a battery, and no one is sure what it was for.",
+   "more": "The object, found in 1936 near Khujut Rabu in Iraq, is a ceramic pot holding a copper tube and an iron rod, fixed with bitumen (a natural tar). In 1938 Wilhelm König suggested it worked as a battery, perhaps for coating objects in gold. Most archaeologists and scientists reject that idea: there are no wires, and similar jars were used to store sacred scrolls, so it may have held written spells instead.",
+   "why": "A thrilling theory can spread far faster than the evidence for it. It's worth asking what an object most likely was, not just what it looks like.",
+   "source": {
+    "name": "Wikipedia: Baghdad Battery",
+    "url": "https://en.wikipedia.org/wiki/Baghdad_Battery"
+   }
   }
  ],
  "myths": [
@@ -660,6 +705,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Tsukumogami",
     "url": "https://en.wikipedia.org/wiki/Tsukumogami"
+   }
+  },
+  {
+   "text": "In Māori legend, the days were too short, so the hero Māui lassoed the Sun and made it slow down.",
+   "more": "Long ago, the story goes, the Sun raced across the sky so fast there wasn't enough daylight to work and eat. Māui and his brothers crept to the pit where the Sun slept, laid a huge noose of rope around it and hid behind a clay wall. When the Sun was caught, Māui fought it with his grandmother's magic jawbone until it promised to travel slowly from then on.",
+   "why": "Every long summer evening is, in this story, thanks to one stubborn hero. Myths are often people's way of saying 'thank you' for the things we take for granted.",
+   "source": {
+    "name": "Wikipedia: Māui (Māori mythology)",
+    "url": "https://en.wikipedia.org/wiki/M%C4%81ui"
    }
   }
  ],
@@ -771,6 +825,15 @@ export const CURATED = {
     "name": "Wikipedia: Hero of Alexandria",
     "url": "https://en.wikipedia.org/wiki/Hero_of_Alexandria"
    }
+  },
+  {
+   "text": "Play-Doh started life as a putty for cleaning soot off wallpaper.",
+   "more": "In the 1930s, Noah McVicker of Kutol Products in Cincinnati made the putty because a grocery chain wanted something to clean coal residue from wallpaper. Then a nursery-school teacher, Kay Zufall, read about children making art with it, tried it with her pupils and persuaded the McVickers to sell it as a toy. She and her husband came up with the name Play-Doh, and it launched as a toy in the mid-1950s.",
+   "why": "When a product's first job disappears, a fresh pair of eyes can find it a better one. Sometimes the best ideas come from outside the company.",
+   "source": {
+    "name": "Wikipedia: Play-Doh",
+    "url": "https://en.wikipedia.org/wiki/Play-Doh"
+   }
   }
  ],
  "music": [
@@ -880,6 +943,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Phonautogram",
     "url": "https://en.wikipedia.org/wiki/Phonautogram"
+   }
+  },
+  {
+   "text": "On Spotify, a song now earns nothing at all until it reaches 1,000 plays in a year.",
+   "more": "Since April 2024, a track must reach at least 1,000 streams in the previous 12 months (and a minimum number of different listeners) before it earns royalties, the money paid to artists and rights holders. The money that tiny tracks would have earned isn't kept by Spotify: it's shared out among the eligible tracks instead. Spotify says the total royalty pool stays the same, about two-thirds of its music revenue.",
+   "why": "Behind every play is a set of rules deciding who gets paid, and changing them quietly moves money between the smallest artists and everyone else.",
+   "source": {
+    "name": "Spotify for Artists: Track monetization eligibility",
+    "url": "https://support.spotify.com/ie/artists/article/track-monetization-eligibility/"
    }
   }
  ],
@@ -1075,6 +1147,22 @@ export const CURATED = {
     "genre": "Fantasy · mystery",
     "forWho": "Readers who love puzzles, quiet wonder and strange, beautiful places"
    }
+  },
+  {
+   "text": "A proud village wrestling champion watches his whole world change when strangers arrive.",
+   "more": "Okonkwo is a feared warrior and respected leader in Umuofia, a fictional Igbo community in what is now southeastern Nigeria. The first part of the novel draws you into his family, his fears and the customs of village life. Then European missionaries and colonial rulers arrive in the late 1800s, and the community has to face what they bring.",
+   "why": "Published in 1958, it is seen as the archetypal modern African novel in English and one of the first to win worldwide critical acclaim. It's a staple in schools across Africa and widely studied around the English-speaking world.",
+   "source": {
+    "name": "Wikipedia: Things Fall Apart",
+    "url": "https://en.wikipedia.org/wiki/Things_Fall_Apart"
+   },
+   "book": {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "year": 1958,
+    "genre": "Classic · literary fiction",
+    "forWho": "Readers who like short, powerful stories about people caught up in history"
+   }
   }
  ],
  "games": [
@@ -1184,6 +1272,15 @@ export const CURATED = {
    "source": {
     "name": "VGC: Nintendo reveals the first trailer from The Legend of Zelda movie",
     "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
+   }
+  },
+  {
+   "text": "Before Angry Birds became a worldwide hit, its makers had already made 51 games for other companies.",
+   "more": "The Finnish studio Rovio worked for hire for publishers such as Electronic Arts, and by 2009 it only had the money to make one more game of its own. Angry Birds came out on 11 December 2009; the pigs are believed to have been inspired by that year's swine flu pandemic. A year later it had been downloaded 50 million times, and the series passed five billion downloads by April 2022.",
+   "why": "Overnight successes are often years of quiet practice in disguise. The 52nd try can be the one that works.",
+   "source": {
+    "name": "Wikipedia: Angry Birds (video game)",
+    "url": "https://en.wikipedia.org/wiki/Angry_Birds_(video_game)"
    }
   }
  ]
