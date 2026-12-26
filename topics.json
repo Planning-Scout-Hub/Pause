@@ -703,6 +703,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-09)"
    }
+  },
+  "2026-12-28": {
+   "history": {
+    "id": "319c90fe3daa",
+    "text": "US president Grover Cleveland declined to lay the cornerstone for the Auditorium Building after laborers complained that he was not a union worker.",
+    "more": "The Auditorium Building is a mixed-use early skyscraper at 430 South Michigan Avenue in the Loop community area of Chicago, Illinois, United States. It was designed by Adler & Sullivan, the architectural partnership of Dankmar Adler and Louis Sullivan, and built between 1887 and 1889. The building occupies the northern side of Ida B.",
+    "link": {
+     "name": "Auditorium Building",
+     "url": "https://en.wikipedia.org/wiki/Auditorium_Building"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "774c258d66d1",
+    "text": "\"the godfather of reptile smuggling\" called himself \"a man of mystery somewhat by design\".",
+    "more": "Henry A. Molt Jr. is an American former reptile dealer who was convicted in three cases in 1979 and 1980 of illegally smuggling reptiles into the United States. In 2026, he was featured in the HBO Max/A24 documentary series Monsters of God.",
+    "link": {
+     "name": "Hank Molt",
+     "url": "https://en.wikipedia.org/wiki/Hank_Molt"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "movies": {
+    "id": "cf1672ef1b41",
+    "text": "Wednesday Addams has been described as \"the embodiment of a zeitgeist in which dark aesthetics have become a form of self-expression for an entire generation\".",
+    "more": "Wednesday Addams is the title character and protagonist of the Netflix television series Wednesday. Based on the character of the same name by Charles Addams, she is portrayed by Jenna Ortega. A psychic student at Nevermore Academy, Wednesday uses her powers to investigate murders and prevent foreseen deaths.",
+    "link": {
+     "name": "Wednesday Addams (Wednesday)",
+     "url": "https://en.wikipedia.org/wiki/Wednesday_Addams_(Wednesday)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "art": {
+    "id": "5b7f41dbfa0c",
+    "text": "Alexander McQueen's final runway collection featured models styled as creatures who had evolved to return to the sea.",
+    "more": "Plato's Atlantis is the thirty-fifth collection by British fashion designer Alexander McQueen, released for the Spring/Summer 2010 season of his eponymous fashion house.",
+    "link": {
+     "name": "Plato's Atlantis",
+     "url": "https://en.wikipedia.org/wiki/Plato's_Atlantis"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   },
+   "food": {
+    "id": "69d3176b39f1",
+    "text": "Fatmata Binta used her monetary award from the Basque Culinary World Prize to support women farmers' cultivation of fonio.",
+    "more": "Fatmata Binta is a Sierra Leonean chef, food systems advocate, and cultural ambassador based in Accra, Ghana, whose work has established her as one of the foremost global voices for the preservation and celebration of Fulani culinary heritage.",
+    "link": {
+     "name": "Fatmata Binta",
+     "url": "https://en.wikipedia.org/wiki/Fatmata_Binta"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-06)"
+   },
+   "words": {
+    "id": "289da62a83cd",
+    "text": "The first Inuktitut Bible translated by native speakers was produced by a cathedral dean, a former heavy-equipment operator, a future mayor, a future member of the Order of Canada, and a former oilfield worker.",
+    "more": "The first complete Bible translation into Eastern Canadian Inuktitut began in 1978 and concluded in 2012 with the publication of the full Bible.",
+    "link": {
+     "name": "Complete Bible in Inuktitut",
+     "url": "https://en.wikipedia.org/wiki/Complete_Bible_in_Inuktitut"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "sport": {
+    "id": "b8f8106c8b61",
+    "text": "A Ghanaian player was told not to take off his jersey during a FIFA youth tournament's final match because his physique made him look older than the tournament's age bracket.",
+    "more": "The final match and culmination of the 2009 FIFA U-20 World Cup was played at the Cairo International Stadium in Cairo, Egypt, on 16 October 2009 and was contested between Ghana and Brazil. The match was won by Ghana 4–3 in the penalty shoot-out after the game ended in a goalless draw.",
+    "link": {
+     "name": "2009 FIFA U-20 World Cup final",
+     "url": "https://en.wikipedia.org/wiki/2009_FIFA_U-20_World_Cup_final"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   }
   }
  },
  "used": [
@@ -722,12 +794,14 @@
   "1fda61e03d1a",
   "21927a03e63d",
   "22d3ad9ab6f5",
+  "289da62a83cd",
   "2ad12c25668c",
   "2c297b73fa83",
   "2dfa9dedc721",
   "2e8e5f75da0c",
   "2f25d7e5c0ef",
   "2f8b535f9660",
+  "319c90fe3daa",
   "34af7a82c033",
   "3ebb0f40719c",
   "451aae5d636f",
@@ -738,11 +812,14 @@
   "51fd4434d0c1",
   "54c367e7f4bc",
   "583eacdcc6c6",
+  "5b7f41dbfa0c",
   "601a4ef89909",
   "605aef6de286",
+  "69d3176b39f1",
   "6b498fff8866",
   "6bf8b7d45151",
   "71f6d981848a",
+  "774c258d66d1",
   "77ff94c32c3e",
   "78d127be826a",
   "7a7d102f662d",
@@ -760,9 +837,11 @@
   "9e46d33ea8fd",
   "a64a6ff9cfcd",
   "a971d70ed6ea",
+  "b8f8106c8b61",
   "b97b8a761e4c",
   "c4be4b21fcb5",
   "ca6c87f20957",
+  "cf1672ef1b41",
   "cfc01522cece",
   "d01f139d4e9a",
   "d54ad4880fc5",
@@ -779,6 +858,6 @@
   "fb4241f73203",
   "fcdf14f31306"
  ],
- "updated": "2026-12-26T20:06+01:00",
+ "updated": "2026-12-27T00:35+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
