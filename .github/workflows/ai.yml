@@ -1,0 +1,38 @@
+name: Deploy "Ask about this" AI worker
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/ai.yml"]
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload worker to Cloudflare
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          set -u
+          API="https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers"
+          AUTH="Authorization: Bearer $CF_API_TOKEN"
+          echo '{"main_module":"ai.js","compatibility_date":"2025-01-01","bindings":[{"type":"ai","name":"AI"}]}' > /tmp/meta.json
+          echo "== upload"
+          curl -sS -X PUT "$API/scripts/pauskit-ai" -H "$AUTH" \
+            -F "metadata=@/tmp/meta.json;type=application/json" \
+            -F "ai.js=@worker/ai.js;type=application/javascript+module" | jq -c '{success, errors, messages}'
+          echo "== account subdomain"
+          SUB=$(curl -sS "$API/subdomain" -H "$AUTH")
+          echo "$SUB" | jq -c '{success, errors, result}'
+          if [ "$(echo "$SUB" | jq -r '.result.subdomain // empty')" = "" ]; then
+            echo "== creating account subdomain pauskit"
+            curl -sS -X PUT "$API/subdomain" -H "$AUTH" -H "Content-Type: application/json" -d '{"subdomain":"pauskit"}' | jq -c '{success, errors, result}'
+          fi
+          echo "== enable workers.dev route"
+          curl -sS -X POST "$API/scripts/pauskit-ai/subdomain" -H "$AUTH" -H "Content-Type: application/json" -d '{"enabled":true,"previews_enabled":false}' | jq -c '{success, errors}'
+          S=$(curl -sS "$API/subdomain" -H "$AUTH" | jq -r '.result.subdomain // empty')
+          echo "WORKER_URL=https://pauskit-ai.$S.workers.dev"
+          sleep 20
+          curl -sS "https://pauskit-ai.$S.workers.dev/" || true
