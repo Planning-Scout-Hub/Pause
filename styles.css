@@ -665,3 +665,5 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .sp-seen { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
 .space-launch { font-size: 14.5px; }
 .space-h { margin: 10px 0 2px; }
+.inapp { background: #fff4e0; border: 1px solid #ecd3a8; border-radius: 10px; padding: 8px 12px; margin: 6px 0 10px; font-size: 14.5px; }
+.inapp p { margin: 4px 0 8px; }

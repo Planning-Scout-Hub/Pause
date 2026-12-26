@@ -412,7 +412,7 @@ async function cachedJSON(key, url, maxAgeMs, ms = 8000) {
     spaceCache[key] = { at: Date.now(), data }; saveSpace(); return data;
   } catch (e) { if (c) return c.data; throw e; }
 }
-const firstSents = (t, n = 3) => (t || "").replace(/\s+/g, " ").split(/(?<=[.!?])\s+(?=[A-Z])/).slice(0, n).join(" ");
+const firstSents = (t, n = 3) => (t || "").replace(/\s+/g, " ").replace(/([.!?])\s+(?=[A-Z])/g, "$1\u0001").split("\u0001").slice(0, n).join(" ");
 async function spacePicture(iso) {
   const d = iso > TODAY ? TODAY : iso;
   for (const day of [d, addDays(d, -1)]) {
@@ -1603,7 +1603,6 @@ $("#shareAppBtn").onclick = () => openShare("app");
 // ── Install as an app ────────────────────────────────────────
 let installEvent = null;
 const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-const device = /iphone|ipad|ipod/i.test(navigator.userAgent) ? "iphone" : /android/i.test(navigator.userAgent) ? "android" : "computer";
 if (standalone) $("#installBtn").hidden = true;
 window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvent = e; syncInstall(); });
 function syncInstall() {
@@ -1614,15 +1613,15 @@ function showGetTab(name) {
   document.querySelectorAll(".get-tabs button").forEach((b) => b.classList.toggle("on", b.dataset.get === name));
   document.querySelectorAll(".get-pane").forEach((p) => (p.hidden = p.dataset.pane !== name));
 }
-document.querySelectorAll(".get-tabs button").forEach((b) => (b.onclick = () => showGetTab(b.dataset.get)));
 document.querySelectorAll("[data-install-now]").forEach((b) => (b.onclick = async () => {
   if (!installEvent) return; installEvent.prompt(); const r = await installEvent.userChoice.catch(() => ({})); installEvent = null; syncInstall();
   if (r.outcome === "accepted") { close("#installModal"); toast("PausKIT is installed ✦"); track("install_accepted"); }
 }));
 window.addEventListener("appinstalled", () => { $("#installBtn").hidden = true; track("app_installed"); });
-function openGet() { showGetTab(device); syncInstall(); open("#installModal"); track("get_opened"); }
+// Opening, tabs and closing live in the small script in index.html, so "Get the app" works even if this file can't run
+function openGet(fromBtn) { if (!fromBtn) window.pkOpenGet?.(); syncInstall(); track("get_opened"); }
 document.querySelector('a[download]')?.addEventListener("click", () => track("chrome_addon_download"));
-$("#installBtn").onclick = openGet;
+$("#installBtn").onclick = () => openGet(true);
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 // ── Phone navigation, swiping and typing mode ────────────────
@@ -1673,7 +1672,7 @@ document.getElementById("netRetry")?.addEventListener("click", () => location.re
 (() => { const alt = document.getElementById("netAlt"); if (!alt) return;
   const other = location.hostname.endsWith("pages.dev") ? MAIN_URL : BACKUP_URL;
   alt.href = other + location.search; })();
-if (new URLSearchParams(location.search).has("get")) setTimeout(() => openGet(), 300);
+if (new URLSearchParams(location.search).has("get")) syncInstall();
 // ── New day at the reader's own midnight ──────────────────────
 // The page moves to the new date at 00:00 local time, even if the app stays open (or the phone
 // slept through midnight). If someone is in the middle of writing, we don't pull the page away:

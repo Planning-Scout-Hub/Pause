@@ -429,10 +429,20 @@
         <button type="button" role="tab" data-get="computer">Computer</button>
       </div>
       <div class="get-pane" data-pane="iphone">
-        <ol class="steps">
-          <li>Open this page in <b>Safari</b>. Coming from Instagram? Tap <b>•••</b> then <b>Open in browser</b>.</li>
-          <li>Tap the <b>Share</b> button <span class="key">⬆</span> at the bottom.</li>
-          <li>Scroll down and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+        <div class="inapp" data-inapp hidden>
+          <p><b>First, open this page in Safari.</b> You're in another app's browser, which can't add apps to your Home Screen.</p>
+          <p>Tap <b>•••</b> (or <span class="key">⬆</span>) and choose <b>Open in Safari</b> / <b>Open in browser</b>. Or copy the link and paste it in Safari:</p>
+          <button type="button" class="save wide" data-copy-link>Copy link: pauskit.com</button>
+        </div>
+        <ol class="steps" data-ios="safari">
+          <li>Tap <b>Share</b> <span class="key">⬆</span> at the bottom of Safari. <span class="muted">(Newer iPhones: tap <b>•••</b> first, then <b>Share</b>.)</span></li>
+          <li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+          <li>Open <b>PausKIT</b> from your Home Screen.</li>
+        </ol>
+        <ol class="steps" data-ios="chrome" hidden>
+          <li>Tap <b>Share</b> <span class="key">⬆</span> in the address bar (top right).</li>
+          <li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+          <li>Open <b>PausKIT</b> from your Home Screen.</li>
         </ol>
       </div>
       <div class="get-pane" data-pane="android" hidden>
@@ -552,6 +562,38 @@
     <button type="button" data-nav="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Me</span><i class="dot" id="meDot" hidden></i></button>
   </nav>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+  // "Get the app" works even if the main script can't start (very old browsers, blocked scripts)
+  (function () {
+    var ua = navigator.userAgent, $ = function (q) { return document.querySelector(q); }, all = function (q) { return Array.prototype.slice.call(document.querySelectorAll(q)); };
+    var dev = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "iphone" : /Android/i.test(ua) ? "android" : "computer";
+    var inApp = /Instagram|FBAN|FBAV|FB_IAB|Line\/|TikTok|musical_ly|Snapchat|LinkedInApp|Pinterest|Twitter/i.test(ua);
+    var chromeIOS = /CriOS/i.test(ua);
+    function tab(name) {
+      all(".get-tabs button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-get") === name); });
+      all(".get-pane").forEach(function (p) { p.hidden = p.getAttribute("data-pane") !== name; });
+    }
+    window.pkShowGetTab = tab;
+    function setup() {
+      var m = $("#installModal"), btn = $("#installBtn"); if (!m || !btn) return;
+      all("[data-inapp]").forEach(function (e) { e.hidden = !inApp; });
+      all('[data-ios="chrome"]').forEach(function (e) { e.hidden = !chromeIOS; });
+      all('[data-ios="safari"]').forEach(function (e) { e.hidden = chromeIOS; });
+      window.pkOpenGet = function () { tab(dev); m.hidden = false; };
+      btn.addEventListener("click", window.pkOpenGet);
+      if (/[?&]get\b/.test(location.search)) window.pkOpenGet();
+      all(".get-tabs button").forEach(function (b) { b.addEventListener("click", function () { tab(b.getAttribute("data-get")); }); });
+      all("#installModal [data-close]").forEach(function (b) { b.addEventListener("click", function () { m.hidden = true; }); });
+      m.addEventListener("click", function (e) { if (e.target === m) m.hidden = true; });
+      all("[data-copy-link]").forEach(function (b) { b.addEventListener("click", function () {
+        var u = "https://pauskit.com/", done = function () { b.textContent = "Copied! Now paste it in Safari"; };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(done, function () { prompt("Copy this link:", u); });
+        else prompt("Copy this link:", u);
+      }); });
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setup); else setup();
+  })();
+  </script>
   <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -183,7 +183,7 @@ async function funFact(t, month, lat) {
     if (!page?.extract) return null;
     const season = seasonWords(month, lat);
     const sents = page.extract.split(/\n+/).filter((l) => l.length > 60).join(" ")
-      .split(/(?<=[.!?])\s+(?=[A-Z])/).map((x) => x.trim()).filter((x) => x.length > 45 && x.length < 240 && !DULL.test(x) && !/[=]{2}|\(\s*\)/.test(x));
+      .replace(/([.!?])\s+(?=[A-Z])/g, "$1\u0001").split("\u0001").map((x) => x.trim()).filter((x) => x.length > 45 && x.length < 240 && !DULL.test(x) && !/[=]{2}|\(\s*\)/.test(x));
     const scored = sents.map((x, i) => ({ x, s: (season.test(x) ? 4 : 0) + (FUN.test(x) ? 3 : 0) + (/\d/.test(x) ? 1 : 0) - (i < 2 ? 2 : 0) }));
     scored.sort((a, b) => b.s - a.s);
     const best = scored[0];
