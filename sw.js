@@ -2,8 +2,8 @@
 // content (mysteries, prompts, facts) ships with the app, and news.json is kept from the last visit.
 // Journal data is NOT stored here; it lives in your account (Supabase), and drafts / pages saved
 // offline live on the device (localStorage + IndexedDB, see localdb.js) until they reach the account.
-const CACHE = "pauskit-v45";
-const SHELL = ["./", "index.html", "styles.css", "fonts.css", "app.js", "astro.js", "content.js", "mysteries.js", "daily.js", "nearby.js", "sections.js", "curated.js", "foryou.js", "topics.json", "config.js", "manifest.webmanifest", "news.json",
+const CACHE = "pauskit-v46";
+const SHELL = ["./", "index.html", "styles.css", "fonts.css", "app.js", "astro.js", "content.js", "mysteries.js", "daily.js", "nearby.js", "seasons.js", "sections.js", "curated.js", "foryou.js", "topics.json", "config.js", "manifest.webmanifest", "news.json",
   "notebook.js", "localdb.js",
   "vendor/supabase.js", "vendor/astronomy.min.js", "fonts/shadows.woff2", "fonts/kalam-400.woff2", "fonts/kalam-700.woff2",
   "fonts/nunito-400.woff2", "fonts/nunito-600.woff2", "fonts/nunito-800.woff2", "icons/icon-192.png", "icons/icon-512.png", "icons/logo.svg", "icons/favicon.png"];
