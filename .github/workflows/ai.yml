@@ -1,38 +1,25 @@
-name: Deploy "Ask about this" AI worker
+name: Check "Ask about this" AI worker
+# The worker (worker/ai.js) runs on Cloudflare as "pauskit-ai" (deployed from the Cloudflare dashboard,
+# because the GitHub token only has Workers AI access). This job just checks that it answers.
 on:
   push:
     branches: [main]
     paths: ["worker/**", ".github/workflows/ai.yml"]
+  schedule:
+    - cron: "17 7 * * 1"
 permissions:
   contents: read
 jobs:
-  deploy:
+  check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Upload worker to Cloudflare
-        env:
-          CF_ACCOUNT_ID: 946988b3b2c389cd600ef11788a3370d   # Cloudflare account id (not a secret)
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      - name: Ask a test question
         run: |
-          set -u
-          API="https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers"
-          AUTH="Authorization: Bearer $CF_API_TOKEN"
-          echo '{"main_module":"ai.js","compatibility_date":"2025-01-01","bindings":[{"type":"ai","name":"AI"}]}' > /tmp/meta.json
-          echo "== upload"
-          curl -sS -X PUT "$API/scripts/pauskit-ai" -H "$AUTH" \
-            -F "metadata=@/tmp/meta.json;type=application/json" \
-            -F "ai.js=@worker/ai.js;type=application/javascript+module" | jq -c '{success, errors, messages}'
-          echo "== account subdomain"
-          SUB=$(curl -sS "$API/subdomain" -H "$AUTH")
-          echo "$SUB" | jq -c '{success, errors, result}'
-          if [ "$(echo "$SUB" | jq -r '.result.subdomain // empty')" = "" ]; then
-            echo "== creating account subdomain pauskit"
-            curl -sS -X PUT "$API/subdomain" -H "$AUTH" -H "Content-Type: application/json" -d '{"subdomain":"pauskit"}' | jq -c '{success, errors, result}'
-          fi
-          echo "== enable workers.dev route"
-          curl -sS -X POST "$API/scripts/pauskit-ai/subdomain" -H "$AUTH" -H "Content-Type: application/json" -d '{"enabled":true,"previews_enabled":false}' | jq -c '{success, errors}'
-          S=$(curl -sS "$API/subdomain" -H "$AUTH" | jq -r '.result.subdomain // empty')
-          echo "WORKER_URL=https://pauskit-ai.$S.workers.dev"
-          sleep 20
-          curl -sS "https://pauskit-ai.$S.workers.dev/" || true
+          curl -sS -i -X POST https://pauskit-ai.inger-balaj.workers.dev/ -H "Origin: https://pauskit.com" -H "Content-Type: application/json" \
+            -d '{"section":"Wildlife near you","title":"Wild boar near Barcelona","context":"Wild Boar (Sus scrofa): Mating season. In Catalonia most conceptions happen between October and January.","sources":[{"name":"Wikipedia: Wild boar","url":"https://en.wikipedia.org/wiki/Wild_boar"}],"question":"What should I do if I meet a wild boar on a walk?"}' | tee /tmp/out.txt
+          echo
+          echo "== unrelated question"
+          curl -sS -X POST https://pauskit-ai.inger-balaj.workers.dev/ -H "Origin: https://pauskit.com" -H "Content-Type: application/json" \
+            -d '{"section":"Space","title":"The Cat'"'"'s Eye Nebula","context":"A planetary nebula.","sources":[],"question":"Who will win the next election?"}'
+          echo
+          grep -q '"answer"' /tmp/out.txt
