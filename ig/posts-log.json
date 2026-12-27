@@ -190,6 +190,26 @@
    "hook": "3 bright things to end the year",
    "cta": "comment the number 1-3 + save",
    "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "carousel (journal prompt)",
+   "topic": "Journal prompt: the best gift you ever received that cost nothing",
+   "files": "ig/journal-gift-2026-12-25-*.jpg",
+   "caption": "ig/specs/journal-gift-2026-12-25.caption.txt",
+   "hook": "The best gift that cost nothing",
+   "cta": "answer in 3 words in the comments + save",
+   "status": "prepared, NOT posted (entry added on 2026-12-27; was missing from log)"
+  },
+  {
+   "date": "2026-12-27",
+   "format": "carousel (can you guess? A/B quiz)",
+   "topic": "Longest clocks: Kyoto cherry-blossom diary ~1,200 years (NBC News), bristlecone pine 4,847 years (NPS), 13/17-year prime cicadas (PNAS, Tanaka et al. 2009), Voyager 1 one light-day away (NASA, 18 Nov 2026) - all from FACTS_SOURCED in daily.js",
+   "files": "ig/guess-clocks-2026-12-27-*.jpg",
+   "caption": "ig/specs/guess-clocks-2026-12-27.caption.txt",
+   "hook": "4 of the longest clocks on Earth (and beyond)",
+   "cta": "comment your score out of 4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
   }
  ]
 }

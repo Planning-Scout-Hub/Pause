@@ -1,0 +1,30 @@
+{
+ "name": "guess-clocks-2026-12-27",
+ "slides": [
+  {"type": "cover", "tag": "CAN YOU GUESS?", "title": "4 of the longest clocks on Earth (and beyond)", "size": 84,
+   "body": "As the year ends, some things are still counting.<br>Pick A or B before you swipe. Keep score!", "emoji": "⏳"},
+  {"type": "item", "num": "Q1", "title": "Kyoto has a written record of its cherry blossoms going back about…",
+   "body": "<b>A)</b> 120 years<br><b>B)</b> 1,200 years", "emoji": "🌸"},
+  {"type": "item", "num": "B!", "title": "About 1,200 years",
+   "body": "Researchers pieced together peak bloom dates from the diaries of emperors, aristocrats, governors and monks. In 2021 the trees peaked on 26 March, the earliest in the whole record.",
+   "source": "NBC News"},
+  {"type": "item", "num": "Q2", "title": "The oldest known living trees are…",
+   "body": "<b>A)</b> older than the pyramids of Giza<br><b>B)</b> about as old as the Colosseum", "emoji": "🌲"},
+  {"type": "item", "num": "A!", "title": "Older than the pyramids",
+   "body": "One Great Basin bristlecone pine in California's White Mountains was found to be 4,847 years old. Cold, wind and very slow growth help them last.",
+   "source": "US National Park Service"},
+  {"type": "item", "num": "Q3", "title": "Some cicadas appear only every 13 or 17 years. What do those numbers share?",
+   "body": "<b>A)</b> they're both prime<br><b>B)</b> they match the Moon's cycles", "emoji": "🔢"},
+  {"type": "item", "num": "A!", "title": "Both are prime",
+   "body": "So two neighbouring broods on different cycles come out together only once every 221 years. One idea is that this kept broods from mixing.",
+   "source": "PNAS (Tanaka et al., 2009)"},
+  {"type": "item", "num": "Q4", "title": "A message sent to Voyager 1 (launched 1977) now takes…",
+   "body": "<b>A)</b> about an hour<br><b>B)</b> a whole day", "emoji": "🛰️"},
+  {"type": "item", "num": "B!", "title": "A whole day",
+   "body": "On 18 November 2026 it became the first human-made object to reach one light-day from Earth. The reply takes another 24 hours to come back.",
+   "source": "NASA"},
+  {"type": "cta", "tag": "YOUR TURN", "title": "How many did you get right?",
+   "body": "Comment your score out of 4. And save this to try on someone over the holidays.",
+   "box": "One mystery, one piece of good news and a quiet page to write. Every day, free. pauskit.com · link in bio"}
+ ]
+}
