@@ -120,6 +120,15 @@ export const CURATED = {
     "name": "The Met: Headrest of Khentika",
     "url": "https://metmuseum.org/art/collection/search/551282"
    }
+  },
+  {
+   "text": "Rich Georgians paid real men to live in their gardens as 'ornamental hermits', unwashed and silent.",
+   "more": "In 18th-century England, a fashionable estate might have a little hermitage, and some owners hired a man to live in it for effect. At Painshill, Charles Hamilton offered a contract of seven years on the estate: wear a goat's hair robe, never speak to the servants, and never cut your hair, beard or nails. The legend goes that his hermit, a Mr Remington, was found drinking in the local pub three weeks later.",
+   "why": "Garden gnomes have a strange ancestor. Each era has its status symbols, and some look baffling once the fashion passes.",
+   "source": {
+    "name": "Smithsonian Magazine: Ornamental Hermits Were 18th-Century England's Must-Have Garden Accessory",
+    "url": "https://www.smithsonianmag.com/history/ornamental-hermits-were-18th-century-englands-must-have-garden-accessory-180982469/"
+   }
   }
  ],
  "countries": [
@@ -238,6 +247,15 @@ export const CURATED = {
    "source": {
     "name": "Mental Floss: This App Keeps Icelanders from Dating Their Relatives",
     "url": "https://www.mentalfloss.com/article/76323/app-keeps-icelanders-dating-their-relatives"
+   }
+  },
+  {
+   "text": "Quebec keeps a strategic reserve of maple syrup, the way some countries stockpile oil.",
+   "more": "Quebec makes nearly 70% of the world's maple syrup, and its producers' group keeps barrels of it in storage for bad years. In 2021, after a short, warm spring cut the harvest, it released about 50 million pounds, roughly half the stockpile. In 2012 thieves had stolen more than 3,000 tons of it over several months, worth nearly 19 million Canadian dollars.",
+   "why": "A pancake topping can matter as much to a region as oil or grain. What a place treats as precious says a lot about it.",
+   "source": {
+    "name": "NPR: Canada taps into strategic reserves to deal with massive shortage of maple syrup",
+    "url": "https://www.npr.org/2021/11/25/1059236116/canada-taps-into-strategic-reserves-to-deal-with-massive-shortage-of-maple-syrup"
    }
   }
  ],
@@ -358,6 +376,15 @@ export const CURATED = {
     "name": "Wikipedia: Triboelectric effect",
     "url": "https://en.wikipedia.org/wiki/Triboelectric_effect"
    }
+  },
+  {
+   "text": "At one exact temperature and pressure, water can be ice, liquid water and vapour all at the same time.",
+   "more": "This is called water's 'triple point': 0.01 °C at a pressure of about 0.006 atmospheres, less than 1% of the air pressure around us. At that point ice, liquid water and water vapour can all exist together in balance.",
+   "why": "Whether something is solid, liquid or gas isn't fixed; it depends on both heat and pressure. Change the pressure and even familiar water behaves strangely.",
+   "source": {
+    "name": "Chemistry LibreTexts: Phase Diagrams",
+    "url": "https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_(Moore_et_al.)/10%3A_Solids_Liquids_and_Solutions/10.14%3A_Phase_Diagrams"
+   }
   }
  ],
  "body": [
@@ -476,6 +503,15 @@ export const CURATED = {
    "source": {
     "name": "Science (Bushdid et al., 2014)",
     "url": "https://doi.org/10.1126/science.1249168"
+   }
+  },
+  {
+   "text": "People over 50 who read books were linked to a 20% lower risk of dying over 12 years.",
+   "more": "Researchers followed 3,635 people aged 50 and over from a long-running US health study for up to 12 years. After allowing for other factors, book readers had a 20% lower risk of death than non-readers. Reading books was linked to a bigger advantage than reading newspapers or magazines. This is an observational study, so it shows a link, not proof that reading causes a longer life.",
+   "why": "Curling up with a book may be more than a pleasure. Time spent deep in a story could be part of looking after yourself.",
+   "source": {
+    "name": "Social Science & Medicine (Bavishi, Slade & Levy, 2016)",
+    "url": "https://doi.org/10.1016/j.socscimed.2016.07.014"
    }
   }
  ],
@@ -596,6 +632,15 @@ export const CURATED = {
     "name": "Wikipedia: Baghdad Battery",
     "url": "https://en.wikipedia.org/wiki/Baghdad_Battery"
    }
+  },
+  {
+   "text": "Over 4,000 years ago, people in today's Pakistan and India stamped writing on little seals, and no one can read it.",
+   "more": "The Indus civilisation flourished along rivers in what is now Pakistan and northwest India, and left small seals with short inscriptions, usually about five signs long. With no 'Rosetta Stone' giving the same text in a known language, and no certainty about what language its people spoke, the script is still undeciphered. Indian officials have offered $1 million for a convincing solution, and a 2026 claim using AI has been strongly disputed by other researchers.",
+   "why": "A whole civilisation can leave us its writing and still keep its voice to itself. Not everything from the past is ours to understand.",
+   "source": {
+    "name": "National Geographic: Can AI crack the code to the Indus script? A new study ignites debate",
+    "url": "https://www.nationalgeographic.com/history/article/indus-script-ai-debate"
+   }
   }
  ],
  "myths": [
@@ -714,6 +759,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Māui (Māori mythology)",
     "url": "https://en.wikipedia.org/wiki/M%C4%81ui"
+   }
+  },
+  {
+   "text": "A Ghanaian folk tale says all the world's wisdom once fitted in one pot, until a know-it-all dropped it.",
+   "more": "In this Fante tale, Father Anansi gathers all the wisdom in the world into a great pot and tries to hide it at the top of the tallest tree. The pot hangs in front of him, so he keeps failing to climb. His son, Kweku Tsin, calls up: why not hang it on your back? Furious that he didn't have all the wisdom after all, Anansi throws the pot down, it smashes, and wisdom spreads everywhere.",
+   "why": "Nobody holds all the good ideas, not even the cleverest person in the story. Sometimes the best advice comes from the person you least expect.",
+   "source": {
+    "name": "A Reader's Guide to African Folktales (Laura Gibbs): Wisdom and the Human Race",
+    "url": "https://pressbooks.pub/africanguide/chapter/2-wisdom-and-the-human-race/"
    }
   }
  ],
@@ -834,6 +888,15 @@ export const CURATED = {
     "name": "Wikipedia: Play-Doh",
     "url": "https://en.wikipedia.org/wiki/Play-Doh"
    }
+  },
+  {
+   "text": "The ice lolly is said to have been invented by an 11-year-old who left his drink outside overnight.",
+   "more": "The story goes that in 1905 Frank Epperson, a boy in the San Francisco Bay Area, left a sugary soda drink with a stirring stick in it outside overnight, and found it frozen solid the next morning. Years later he sold his 'Epsicle' at an amusement park and filed a patent in 1924. His children called it 'Pop's 'sicle', and the name Popsicle stuck. Sources differ on some details of the origin story.",
+   "why": "Some inventions start not in labs but with a kid's forgotten mistake. Paying attention to happy accidents is a skill anyone can have.",
+   "source": {
+    "name": "NPR: How An 11-Year-Old Boy Invented The Popsicle",
+    "url": "https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle"
+   }
   }
  ],
  "music": [
@@ -952,6 +1015,15 @@ export const CURATED = {
    "source": {
     "name": "Spotify for Artists: Track monetization eligibility",
     "url": "https://support.spotify.com/ie/artists/article/track-monetization-eligibility/"
+   }
+  },
+  {
+   "text": "At 14, Mozart is said to have heard a secret, guarded piece of music once and written it all down from memory.",
+   "more": "Allegri's Miserere was sung in the Vatican's Sistine Chapel, and copying it or sharing it outside was forbidden, reportedly under threat of excommunication. In 1770, the story goes, young Mozart heard it in Rome and wrote out the whole thing that day. Some historians doubt parts of the tale: he may have known the music already, and he went back that week to check his copy.",
+   "why": "Even legends about genius tend to grow in the telling. It's fun to ask how much is talent, how much is practice, and how much is storytelling.",
+   "source": {
+    "name": "Classic FM: Did a teenage Mozart really transcribe Allegri's Miserere?",
+    "url": "https://www.classicfm.com/composers/mozart/guides/mozart-allegri-miserere"
    }
   }
  ],
@@ -1163,6 +1235,22 @@ export const CURATED = {
     "genre": "Classic · literary fiction",
     "forWho": "Readers who like short, powerful stories about people caught up in history"
    }
+  },
+  {
+   "text": "A girl who never went to school until she was 17 ends up studying at Cambridge.",
+   "more": "Educated is Tara Westover's memoir of growing up in the mountains of Idaho, in a family of survivalists; she first set foot in a classroom at 17. She went on to earn a PhD from Cambridge University. It's a story about how education can change not only what you know, but who you are.",
+   "why": "It debuted at number one on the New York Times bestseller list and stayed on the list for more than two years. It was a finalist for the National Book Critics Circle Award and was one of Barack Obama's favourite books of the year.",
+   "source": {
+    "name": "Penguin Random House: Educated by Tara Westover",
+    "url": "https://www.penguinrandomhouse.com/books/550168/educated-by-tara-westover/"
+   },
+   "book": {
+    "title": "Educated",
+    "author": "Tara Westover",
+    "year": 2018,
+    "genre": "Memoir",
+    "forWho": "Anyone who loves true stories of grit and reinvention"
+   }
   }
  ],
  "games": [
@@ -1281,6 +1369,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Angry Birds (video game)",
     "url": "https://en.wikipedia.org/wiki/Angry_Birds_(video_game)"
+   }
+  },
+  {
+   "text": "One of the first video game Easter eggs was a designer secretly hiding his name, because Atari wouldn't credit him.",
+   "more": "In Atari's 1980 game Adventure, Warren Robinett hid a secret room that displays 'Created by Warren Robinett' in colour-changing letters. To open it, players had to find a hidden one-pixel 'dot' and carry it to the right spot. Atari didn't name its developers at the time, and the room was only found after the game shipped.",
+   "why": "Today's hidden secrets in games began as a small protest by someone who wanted his work noticed. Wanting credit for what you make is very human.",
+   "source": {
+    "name": "Wikipedia: Adventure (1980 video game)",
+    "url": "https://en.wikipedia.org/wiki/Adventure_(1980_video_game)"
    }
   }
  ]

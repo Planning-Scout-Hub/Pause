@@ -173,6 +173,25 @@ export const SEASONS = {
     src: [W("European stonechat")],
   },
 
+  "Turdus merula": {
+    phases: [
+      { m: [3, 4, 5, 6, 7, 8], t: "Nesting: blackbirds nest from March to August in bushes, hedges and climbing plants, and can raise several broods a year. The female builds a sturdy cup of twigs and mud and lays about three to four eggs." },
+      { m: [3, 4, 5, 6], t: "Peak song: the male's rich song can be heard all year, but most often between March and June." },
+      { m: [9, 10, 11], t: "Autumn: berries become a favourite food." },
+      { m: [11, 12, 1, 2], t: "Winter: most blackbirds stay put all year, while some from the north move south for the winter." },
+    ],
+    year: "Almost always feeds on the ground, eating worms, insects, berries and fruit.",
+    src: [["RSPB", "https://www.rspb.org.uk/birds-and-wildlife/blackbird"], ["Woodland Trust", "https://woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/blackbird"], ["BTO", "https://bto.org/learn/about-birds/birdfacts/blackbird"]],
+  },
+  "Parus major": {
+    phases: [
+      { m: [4, 5], t: "Nesting: great tits nest in tree holes and readily use nest boxes, laying seven to nine eggs, usually in April or May. Chicks hatch after about two weeks and leave the nest up to three weeks later." },
+      { m: [6, 7, 8], t: "Summer: insects and other small invertebrates make up much of its diet." },
+      { m: [11, 12, 1, 2], t: "Winter: with insects hard to find, it turns to seeds and berries, and often visits bird feeders." },
+    ],
+    year: "Listen for its two-note 'teacher-teacher' call.",
+    src: [["Woodland Trust", "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/great-tit/"], ["BTO", "https://bto.org/understanding-birds/birdfacts/great-tit"]],
+  },
   // ── Plants ───────────────────────────────────────────────
   "Arbutus unedo": {
     phases: [
