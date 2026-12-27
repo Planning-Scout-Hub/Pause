@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:13+00:00",
+ "updated": "2026-12-27T18:31+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -1911,26 +1911,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "Fasting Helps Diabetes in Mice Study",
-     "story": "Researchers found that intermittent fasting helped mice with diabetes, even when they ate a high-fat diet. The fasting allowed stressed cells in the pancreas to recover and improve insulin storage and release. This happened without the mice eating fewer calories or losing weight. The benefits were seen after several weeks of intermittent fasting.",
-     "why": "This study suggests that managing blood sugar levels might depend on when we eat, not just what we eat. Further research is needed to see if the same benefits apply to humans, which could help us better understand how to control type 2 diabetes.",
-     "topic": "Science",
-     "src_title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
-     "source": "ScienceDaily",
      "link": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
-     "published": "2026-12-11",
-     "written_by": "ai"
+     "src_title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+     "headline": "Fasting Helps Diabetes in Mice Study"
     },
     {
-     "headline": "Metal Restructured at Room Temperature",
-     "story": "Researchers made a surprising discovery that a tiny diamond tip can change the structure of a very heat-resistant metal without needing high temperatures. This metal usually requires intense heat to restructure. The team found that applying mechanical pressure with the diamond tip can reorganize the metal's crystal structure at room temperature. This was an accidental finding that could lead to new ways to work with materials.",
-     "why": "This could mean new ways to repair and work with materials, which might help make smaller and more powerful computer chips. It could also expand the uses of this heat-resistant metal in various industries.",
-     "topic": "Demographics",
-     "src_title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-     "source": "ScienceDaily",
      "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
-     "published": "2026-12-11",
-     "written_by": "ai"
+     "src_title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+     "headline": "Metal Restructured at Room Temperature"
     }
    ],
    "word": {
@@ -3268,82 +3256,208 @@
      }
     ]
    }
+  },
+  "2026-12-28": {
+   "headline": "New Stool Test Detects Colorectal Cancer",
+   "story": "Scientists found that subtle differences in gut bacteria can reveal colorectal cancer. They used a machine learning tool to detect cancer cases from stool samples with good accuracy. This could lead to easier and earlier screening. The tool detected a high percentage of cancer cases from these samples.",
+   "why": "This could mean easier and more accessible cancer screening, which is important because treating cancer is more effective when it's caught early. It might also help us understand how the bacteria in our gut affect our health.",
+   "topic": "AI & Tech",
+   "src_title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "published": "2026-12-26",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Ancient Antelope Fossil Reveals New Insights",
+     "story": "A villager in northern China found an antelope skull 30 years ago while digging for sand. The fossil is likely one of the oldest known specimens of its kind. Researchers now think that two previously separate species might actually be the same. This discovery was made after studying the fossilized skull found by the villager.",
+     "why": "This finding could help us better understand how ancient animals lived and interacted with each other. It also shows how fossils can give us new insights into the past, even years after they're discovered.",
+     "topic": "Science",
+     "src_title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+     "published": "2026-12-26",
+     "written_by": "ai"
+    },
+    {
+     "headline": "New Tool Helps Airlines Reduce Warming",
+     "story": "Scientists have created a 'contrail predictor' to help airlines avoid forming long-lasting contrails, which are like natural ice clouds that form behind planes. These contrails have a warming effect on the planet. The predictor uses a physics-based model to forecast the cold, humid conditions where contrails form. By making small changes to flight routes or altitude, airlines may be able to avoid these conditions.",
+     "why": "This could help reduce the amount of global warming caused by air travel, which is a significant contributor to the problem. However, it's not a replacement for reducing CO₂ emissions, but rather a way to reduce near-term warming.",
+     "topic": "Climate",
+     "src_title": "'Contrail predictor' could help reduce global warming from flights",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html",
+     "published": "2026-12-22",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Healing",
+    "meaning": "Like gut bacteria, small changes can lead to better health, what self-care can you practice today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-28",
+    "events": [
+     {
+      "year": 2018,
+      "text": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
+      "link": "https://en.wikipedia.org/wiki/Netflix"
+     },
+     {
+      "year": 1991,
+      "text": "An unidentified body, later identified as Vivianne Ruiz, was found in garbage bags.",
+      "link": "https://en.wikipedia.org/wiki/Murder_of_Vivianne_Ruiz"
+     },
+     {
+      "year": 1967,
+      "text": "American businesswoman Muriel Siebert became the first woman to own a seat on the New York Stock Exchange.",
+      "link": "https://en.wikipedia.org/wiki/Muriel_Siebert"
+     },
+     {
+      "year": 1926,
+      "text": "Niamey was selected as the capital of the Colony of Niger, replacing Zinder.",
+      "link": "https://en.wikipedia.org/wiki/Niamey"
+     },
+     {
+      "year": 1925,
+      "text": "The Tokyo Grand Sumo Association became the All Japan Sumo Association at the instigation of Prince-Regent Hirohito, laying the foundations for the world's sole professional sumo association.",
+      "link": "https://en.wikipedia.org/wiki/Japan_Sumo_Association"
+     },
+     {
+      "year": 1918,
+      "text": "At the general election in Ireland, Constance Markievicz (pictured) was elected to the House of Commons of the United Kingdom as the first female member of Parliament, although she never took her seat.",
+      "link": "https://en.wikipedia.org/wiki/1918_United_Kingdom_general_election_in_Ireland"
+     },
+     {
+      "year": 1907,
+      "text": "The last confirmed sighting of the now-extinct huia occurred in the Tararua Range on New Zealand's North Island.",
+      "link": "https://en.wikipedia.org/wiki/Huia"
+     },
+     {
+      "year": 1895,
+      "text": "Portuguese conquest of the Gaza Empire: Portuguese cavalry officer Mouzinho de Albuquerque captured and deposed emperor Gungunhana, in what is now Mozambique.",
+      "link": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+     },
+     {
+      "year": 1767,
+      "text": "Taksin the Great was crowned king of the newly established Thonburi Kingdom at the new capital of Thonburi in present-day Thailand.",
+      "link": "https://en.wikipedia.org/wiki/Taksin"
+     },
+     {
+      "year": 1612,
+      "text": "Galileo Galilei became the first person to observe the planet Neptune (pictured), although he mistakenly catalogued it as a fixed star.",
+      "link": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+     },
+     {
+      "year": 1065,
+      "text": "Westminster Abbey, built by Edward the Confessor as the first Romanesque church in England, was first consecrated.",
+      "link": "https://en.wikipedia.org/wiki/Westminster_Abbey"
+     },
+     {
+      "year": 484,
+      "text": "Alaric II (depicted) succeeded his father Euric as King of the Visigoths.",
+      "link": "https://en.wikipedia.org/wiki/Alaric_II"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-27",
+  "date": "12-28",
   "events": [
    {
-    "year": 2024,
-    "text": "Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.",
-    "link": "https://en.wikipedia.org/wiki/President_of_South_Korea"
+    "year": 2018,
+    "text": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
+    "link": "https://en.wikipedia.org/wiki/Netflix"
    },
    {
-    "year": 2009,
-    "text": "During protests in Tehran against the recent presidential election, Iranian security forces opened fire on demonstrators.",
-    "link": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests"
+    "year": 1991,
+    "text": "An unidentified body, later identified as Vivianne Ruiz, was found in garbage bags.",
+    "link": "https://en.wikipedia.org/wiki/Murder_of_Vivianne_Ruiz"
    },
    {
-    "year": 1932,
-    "text": "New York City's Radio City Music Hall (pictured) opened with the world's largest auditorium at the time.",
-    "link": "https://en.wikipedia.org/wiki/Radio_City_Music_Hall"
+    "year": 1967,
+    "text": "American businesswoman Muriel Siebert became the first woman to own a seat on the New York Stock Exchange.",
+    "link": "https://en.wikipedia.org/wiki/Muriel_Siebert"
    },
    {
-    "year": 1922,
-    "text": "The Imperial Japanese Navy commissioned Hōshō, the world's first purpose-built aircraft carrier.",
-    "link": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy"
+    "year": 1926,
+    "text": "Niamey was selected as the capital of the Colony of Niger, replacing Zinder.",
+    "link": "https://en.wikipedia.org/wiki/Niamey"
    },
    {
-    "year": 1831,
-    "text": "HMS Beagle departed Plymouth, England, on a voyage to South America that later established Charles Darwin as a naturalist.",
-    "link": "https://en.wikipedia.org/wiki/HMS_Beagle"
+    "year": 1925,
+    "text": "The Tokyo Grand Sumo Association became the All Japan Sumo Association at the instigation of Prince-Regent Hirohito, laying the foundations for the world's sole professional sumo association.",
+    "link": "https://en.wikipedia.org/wiki/Japan_Sumo_Association"
    },
    {
-    "year": 1657,
-    "text": "Citizens of New Netherland presented the Flushing Remonstrance to Peter Stuyvesant, the director general of the colonial province, requesting an exemption to his ban on Quaker worship.",
-    "link": "https://en.wikipedia.org/wiki/New_Netherland"
+    "year": 1918,
+    "text": "At the general election in Ireland, Constance Markievicz (pictured) was elected to the House of Commons of the United Kingdom as the first female member of Parliament, although she never took her seat.",
+    "link": "https://en.wikipedia.org/wiki/1918_United_Kingdom_general_election_in_Ireland"
    },
    {
-    "year": 1521,
-    "text": "A period of unrest in Wittenberg following the arrival of three men of the Radical Reformation, known as the Zwickau prophets, was quelled after Martin Luther's release from custody.",
-    "link": "https://en.wikipedia.org/wiki/Wittenberg"
+    "year": 1907,
+    "text": "The last confirmed sighting of the now-extinct huia occurred in the Tararua Range on New Zealand's North Island.",
+    "link": "https://en.wikipedia.org/wiki/Huia"
    },
    {
-    "year": 537,
-    "text": "The reconstructed Hagia Sophia in Constantinople was inaugurated; built as a church, it later became a mosque and a museum.",
-    "link": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+    "year": 1895,
+    "text": "Portuguese conquest of the Gaza Empire: Portuguese cavalry officer Mouzinho de Albuquerque captured and deposed emperor Gungunhana, in what is now Mozambique.",
+    "link": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+   },
+   {
+    "year": 1767,
+    "text": "Taksin the Great was crowned king of the newly established Thonburi Kingdom at the new capital of Thonburi in present-day Thailand.",
+    "link": "https://en.wikipedia.org/wiki/Taksin"
+   },
+   {
+    "year": 1612,
+    "text": "Galileo Galilei became the first person to observe the planet Neptune (pictured), although he mistakenly catalogued it as a fixed star.",
+    "link": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+   },
+   {
+    "year": 1065,
+    "text": "Westminster Abbey, built by Edward the Confessor as the first Romanesque church in England, was first consecrated.",
+    "link": "https://en.wikipedia.org/wiki/Westminster_Abbey"
+   },
+   {
+    "year": 484,
+    "text": "Alaric II (depicted) succeeded his father Euric as King of the Visigoths.",
+    "link": "https://en.wikipedia.org/wiki/Alaric_II"
    }
   ]
  },
- "prepared_for": "2026-12-27",
- "candidates_today": 150,
+ "prepared_for": "2026-12-28",
+ "candidates_today": 127,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 1,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 0,
-  "https://www.goodgoodgood.co/articles/rss.xml": 5,
-  "https://www.sciencedaily.com/rss/top/science.xml": 20,
-  "https://www.sciencedaily.com/rss/top/health.xml": 15,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 11,
+  "https://www.goodgoodgood.co/articles/rss.xml": 4,
+  "https://www.sciencedaily.com/rss/top/science.xml": 21,
+  "https://www.sciencedaily.com/rss/top/health.xml": 17,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 10,
   "https://phys.org/rss-feed/breaking/": 30,
   "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": 19,
-  "https://news.mit.edu/rss/research": 9,
+  "https://techxplore.com/rss-feed/breaking/": 10,
+  "https://news.mit.edu/rss/research": 5,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 2,
-  "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 1,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 8,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 4,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 1,
+  "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 5,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
   "https://phys.org/rss-feed/earth-news/": 30,
   "https://www.carbonbrief.org/feed": 4,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 13,
-  "https://phys.org/rss-feed/science-news/social-sciences/": 30,
+  "https://www.pewresearch.org/feed/": 12,
+  "https://phys.org/rss-feed/science-news/social-sciences/": 27,
   "https://www.sciencedaily.com/rss/mind_brain.xml": 5,
-  "https://www.sciencedaily.com/rss/space_time.xml": 6,
-  "https://phys.org/rss-feed/space-news/": 30,
+  "https://www.sciencedaily.com/rss/space_time.xml": 5,
+  "https://phys.org/rss-feed/space-news/": 20,
   "https://www.technologyreview.com/feed/": 10
  },
  "errors": []
