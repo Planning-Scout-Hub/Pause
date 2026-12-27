@@ -775,6 +775,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-09)"
    }
+  },
+  "2026-12-29": {
+   "history": {
+    "id": "fd04044319c6",
+    "text": "A rehearsal for a 1998 planned raid to capture Osama bin Laden lasted four days and stretched across three time zones.",
+    "more": "In 1998, the Central Intelligence Agency (CIA) of the United States planned to capture Osama bin Laden from Tarnak Farm, a compound in Afghanistan. At the time, bin Laden was a notorious financier of terrorism and a major target for American officials. The plan for the raid was first drafted in the fall of 1997.",
+    "link": {
+     "name": "Planned Tarnak Farm raid",
+     "url": "https://en.wikipedia.org/wiki/Planned_Tarnak_Farm_raid"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "8bea8c43d22a",
+    "text": "Samoa has 225 species of fern, more than New Zealand, a country 85 times larger.",
+    "more": "The flora of Samoa comprises a range of vascular and non-vascular plants found in the Samoan Islands. The flora comprises 833 native and naturalised flowering plants, 482 bryophyte species, and 225 species of ferns and fern allies. The islands that support this flora are of volcanic origin, with peaks rising to 1,858 m (6,096 ft).",
+    "link": {
+     "name": "Flora of Samoa",
+     "url": "https://en.wikipedia.org/wiki/Flora_of_Samoa"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "movies": {
+    "id": "2e4d7f8c74e1",
+    "text": "The video game Old Skies was praised for its handling of a time traveler revisiting events surrounding the September 11 attacks.",
+    "more": "Old Skies is a point-and-click adventure game created by Dave Gilbert and published by Wadjet Eye Games in 2025. It is a science fiction story about a time traveler who is employed by an agency that sends her into the past of New York City to observe or make minor alterations to historical events.",
+    "link": {
+     "name": "Old Skies",
+     "url": "https://en.wikipedia.org/wiki/Old_Skies"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "art": {
+    "id": "c1a43f569f4a",
+    "text": "Rimbi Temple appears to be cleaved in two.",
+    "more": "Rimbi Temple, also known as Cungkup Pulo, is a Hindu temple in Jombang Regency, East Java, Indonesia. Built during the 14th century by the Majapahit Kingdom in commemoration of Queen Tribhuwana Wijayatunggadewi, the temple was rediscovered in the 19th century. It is partially collapsed, with the surviving portion reaching a height of 12 metres (39 ft).",
+    "link": {
+     "name": "Rimbi Temple",
+     "url": "https://en.wikipedia.org/wiki/Rimbi_Temple"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "food": {
+    "id": "28beb25826c0",
+    "text": "Gwen went viral in 2025 due to the way she ate one of her country's most beloved street foods.",
+    "more": "Gweneth Llaguno Apuli, known mononymously as Gwen, is a Filipino singer, rapper, dancer, and model. She began her career in modeling in her home province of Albay, where she first attracted attention in the Mr. and Ms. Teen Pacific Heartthrob beauty pageant in 2019. That same year, she joined the reality competition show Pinoy Big Brother: Otso.",
+    "link": {
+     "name": "Gwen (singer)",
+     "url": "https://en.wikipedia.org/wiki/Gwen_(singer)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-06)"
+   },
+   "words": {
+    "id": "b696000c8ab8",
+    "text": "Vietnamese cattle herder Sô Y Tiết won a Latin Grammy Award.",
+    "more": "Sô Y Tiết, also known under the mononym of Ytiet, is a Vietnamese singer-songwriter and cattle herder. During a difficult childhood, he and his sister were often forced to beg for food and money. He was put into an orphanage and was later adopted by a foster mother and worked as a cattle herder.",
+    "link": {
+     "name": "Sô Y Tiết",
+     "url": "https://en.wikipedia.org/wiki/S%C3%B4_Y_Ti%E1%BA%BFt"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "sport": {
+    "id": "9a52d2964363",
+    "text": "Leo Lomski lost a boxing world championship by one second.",
+    "more": "Leo Joseph Lomski was an American boxer. Nicknamed the \"Aberdeen Assassin\", he achieved a record of 257–18 over the course of his career, spanning from 1918 to 1933. A light heavyweight, he was in contention for the 1928 world championship, though lost to Tommy Loughran.",
+    "link": {
+     "name": "Leo Lomski",
+     "url": "https://en.wikipedia.org/wiki/Leo_Lomski"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   }
   }
  },
  "used": [
@@ -795,9 +867,11 @@
   "21927a03e63d",
   "22d3ad9ab6f5",
   "289da62a83cd",
+  "28beb25826c0",
   "2ad12c25668c",
   "2c297b73fa83",
   "2dfa9dedc721",
+  "2e4d7f8c74e1",
   "2e8e5f75da0c",
   "2f25d7e5c0ef",
   "2f8b535f9660",
@@ -829,16 +903,20 @@
   "880940ee8a21",
   "88d2346fcbd5",
   "88ed682c72b5",
+  "8bea8c43d22a",
   "8ce74bc2d3f5",
   "8d16046b56d4",
   "91b591c986a1",
   "9478708bc72a",
   "94c98c4dc02e",
+  "9a52d2964363",
   "9e46d33ea8fd",
   "a64a6ff9cfcd",
   "a971d70ed6ea",
+  "b696000c8ab8",
   "b8f8106c8b61",
   "b97b8a761e4c",
+  "c1a43f569f4a",
   "c4be4b21fcb5",
   "ca6c87f20957",
   "cf1672ef1b41",
@@ -856,8 +934,9 @@
   "f79ecf66dc7d",
   "f9aeb30956ac",
   "fb4241f73203",
-  "fcdf14f31306"
+  "fcdf14f31306",
+  "fd04044319c6"
  ],
- "updated": "2026-12-27T20:10+01:00",
+ "updated": "2026-12-28T00:44+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
