@@ -847,15 +847,90 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-09)"
    }
+  },
+  "2026-12-30": {
+   "history": {
+    "id": "0924946abb27",
+    "text": "Between 1861 and 1930, 50,000 people from the Swedish province of Dalsland emigrated abroad—more than the total population in 2024.",
+    "more": "The history of Dalsland covers the parts of Sweden that are today considered part of the province of Dalsland, as well as areas that have historically been regarded as belonging to it. The human history of Dalsland began after the end of the latest ice age.",
+    "link": {
+     "name": "History of Dalsland",
+     "url": "https://en.wikipedia.org/wiki/History_of_Dalsland"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "b17e9941cdef",
+    "text": "Pan Pan is thought to have had more than 130 descendants.",
+    "more": "Pan Pan was a male giant panda who lived at the Giant Panda Protection and Research Centre in Chengdu, China. After being rescued from the wild, Pan Pan was nursed back to health by Li Wuke, who was taking care of another male panda named An An.",
+    "link": {
+     "name": "Pan Pan (giant panda)",
+     "url": "https://en.wikipedia.org/wiki/Pan_Pan_(giant_panda)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "movies": {
+    "id": "bbc4a9f1ca07",
+    "text": "Kanye West recorded \"Beauty and the Beast\" in his Tokyo hotel room.",
+    "more": "\"Beauty and the Beast\" is a song by American rapper Kanye West from his twelfth studio album, Bully (2026). It was released as a promotional single on February 9, 2025, exclusively through West's Yeezy website, and was later released to music streaming services along with \"Preacher Man\" and \"Damn\" on June 20, 2025, via a 3-track extended play (EP).",
+    "link": {
+     "name": "Beauty and the Beast (Kanye West song)",
+     "url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(Kanye_West_song)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "art": {
+    "id": "cbfcf7793c9f",
+    "text": "The London Life Building included four bowling alleys for employees.",
+    "more": "The London Life Building, also known as the Canada Life Building, is an office building in London, Ontario, Canada, that previously served as the headquarters of the London Life Insurance Company. Construction on the building, designed by John Mackenzie Moore in the Neo-Classical Revival style, began in 1926. It was dedicated by Lieutenant-Governor William Donald Ross in 1928.",
+    "link": {
+     "name": "London Life Building",
+     "url": "https://en.wikipedia.org/wiki/London_Life_Building"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "food": {
+    "id": "02dbfd0d7506",
+    "text": "Fried chicken was popularized in the Philippines by a Filipino born in Grenada who sometimes pretended to be African-American.",
+    "more": "Thomas Pritchard was an Afro-Caribbean restaurateur and chef who founded the Manila restaurant Tom's Dixie Kitchen in 1916.",
+    "link": {
+     "name": "Tom Pritchard (restaurateur)",
+     "url": "https://en.wikipedia.org/wiki/Tom_Pritchard_(restaurateur)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-06)"
+   },
+   "words": {
+    "id": "992ce5e6f76c",
+    "text": "The combination of Bulgarian choral music and Tuvan throat singing on Fly, Fly My Sadness was inspired by multiple albums being played at the same time.",
+    "more": "Fly, Fly My Sadness is a 1996 album made as a collaboration between The Bulgarian Voices Angelite, Huun-Huur-Tu, Sergey Starostin, and arranged by Mikhail Alperin. The album features a distinctive combination of Bulgarian folk choir and Tuvan throat singing.",
+    "link": {
+     "name": "Fly, Fly My Sadness",
+     "url": "https://en.wikipedia.org/wiki/Fly%2C_Fly_My_Sadness"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-07)"
+   },
+   "sport": {
+    "id": "11b3bab7bf64",
+    "text": "NFL player Pepper Petrella ran 73 bombing missions during World War II.",
+    "more": "John Anton \"Pepper\" Petrella was an American professional football player who was a halfback for the Pittsburgh Steelers of the National Football League (NFL). He played college football for the Penn State Nittany Lions.",
+    "link": {
+     "name": "Pepper Petrella",
+     "url": "https://en.wikipedia.org/wiki/Pepper_Petrella"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   }
   }
  },
  "used": [
   "00e4628d1e51",
+  "02dbfd0d7506",
   "08faef04bdb4",
+  "0924946abb27",
   "0a47123e4012",
   "0b9334d7f19f",
   "0bad97f9b514",
   "0e24a32c604f",
+  "11b3bab7bf64",
   "14c8fc6ad23a",
   "16ab1bc725c6",
   "17e5b95e095d",
@@ -909,16 +984,20 @@
   "91b591c986a1",
   "9478708bc72a",
   "94c98c4dc02e",
+  "992ce5e6f76c",
   "9a52d2964363",
   "9e46d33ea8fd",
   "a64a6ff9cfcd",
   "a971d70ed6ea",
+  "b17e9941cdef",
   "b696000c8ab8",
   "b8f8106c8b61",
   "b97b8a761e4c",
+  "bbc4a9f1ca07",
   "c1a43f569f4a",
   "c4be4b21fcb5",
   "ca6c87f20957",
+  "cbfcf7793c9f",
   "cf1672ef1b41",
   "cfc01522cece",
   "d01f139d4e9a",
@@ -937,6 +1016,6 @@
   "fcdf14f31306",
   "fd04044319c6"
  ],
- "updated": "2026-12-28T00:44+01:00",
+ "updated": "2026-12-29T00:57+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
