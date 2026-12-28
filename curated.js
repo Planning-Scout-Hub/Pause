@@ -129,6 +129,15 @@ export const CURATED = {
     "name": "Smithsonian Magazine: Ornamental Hermits Were 18th-Century England's Must-Have Garden Accessory",
     "url": "https://www.smithsonianmag.com/history/ornamental-hermits-were-18th-century-englands-must-have-garden-accessory-180982469/"
    }
+  },
+  {
+   "text": "Egyptian paintings show people wearing cones on their heads, and in 2019 archaeologists finally found real ones.",
+   "more": "For centuries, Egyptian art showed guests and nobles with tall cones on top of their heads, and some scholars thought they were just an artist's symbol. Then archaeologists at Amarna, a city built by the pharaoh Akhenaten more than 3,300 years ago, found two real cones buried with two people. They were hollow and made of wax, probably beeswax; what they were for is still unknown, though the lead researcher suspects they were meant to help in the afterlife.",
+   "why": "Sometimes a strange detail in an old picture isn't imagination at all. People in the past did things we'd never guess, and they left the clues in plain sight.",
+   "source": {
+    "name": "Science News: Archaeologists have finally found ancient Egyptian wax head cones",
+    "url": "https://www.sciencenews.org/article/ancient-egyptians-head-cones"
+   }
   }
  ],
  "countries": [
@@ -256,6 +265,15 @@ export const CURATED = {
    "source": {
     "name": "NPR: Canada taps into strategic reserves to deal with massive shortage of maple syrup",
     "url": "https://www.npr.org/2021/11/25/1059236116/canada-taps-into-strategic-reserves-to-deal-with-massive-shortage-of-maple-syrup"
+   }
+  },
+  {
+   "text": "In Turkmenistan's desert, a giant gas crater nicknamed the 'Gateway to Hell' has been on fire since 1971.",
+   "more": "In 1971, Soviet scientists drilling for gas accidentally hit an underground pocket of gas, and the ground collapsed into a crater about 70 metres wide. They set the gas on fire, hoping it would burn off, but it kept burning for decades and became a tourist sight about five hours' drive north of the capital, Ashgabat. In 2022 the president ordered the fire put out, and by 2025 officials said only a faint flame remained.",
+   "why": "A quick fix meant to last a few weeks turned into a landmark that burned for half a century. Some 'temporary' decisions end up shaping a place for generations.",
+   "source": {
+    "name": "RTÉ News (2025)",
+    "url": "https://www.rte.ie/news/newslens/2025/0806/1527158-turkmenistan"
    }
   }
  ],
@@ -385,6 +403,15 @@ export const CURATED = {
     "name": "Chemistry LibreTexts: Phase Diagrams",
     "url": "https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_(Moore_et_al.)/10%3A_Solids_Liquids_and_Solutions/10.14%3A_Phase_Diagrams"
    }
+  },
+  {
+   "text": "About a trillion tiny particles from the Sun and space are shooting straight through your body every second.",
+   "more": "They're called neutrinos: particles so small and so shy that they almost never bump into anything, so they pass through people, buildings and even the whole Earth. Most of the ones hitting you come from the Sun and other objects in our galaxy, and huge numbers left over from the first moments of the universe are still around. Because they so rarely interact, scientists need giant detectors to catch even a few.",
+   "why": "You feel perfectly still, yet right now you're being crossed by an invisible stream from the Sun. The universe is far busier around us than our senses let on.",
+   "source": {
+    "name": "Fermilab NOvA Experiment: What is a neutrino?",
+    "url": "https://novaexperiment.fnal.gov/what-is-a-neutrino/"
+   }
   }
  ],
  "body": [
@@ -512,6 +539,15 @@ export const CURATED = {
    "source": {
     "name": "Social Science & Medicine (Bavishi, Slade & Levy, 2016)",
     "url": "https://doi.org/10.1016/j.socscimed.2016.07.014"
+   }
+  },
+  {
+   "text": "In a sleep-lab study, writing a to-do list before bed helped people fall asleep faster than writing about what they'd done.",
+   "more": "Researchers at Baylor University had 57 healthy adults aged 18 to 30 spend five minutes before bed writing either tomorrow's to-do list or a list of tasks they had already finished, then measured their sleep overnight. The to-do group fell asleep in about 16 minutes on average, compared with about 25 minutes for the other group, and the more specific their lists, the faster they dropped off. It was a small study of young people without sleep problems, so the authors say larger studies are needed.",
+   "why": "Parking tomorrow's tasks on paper may stop your mind circling them in the dark. A few lines in a notebook could be a gentle way to end the day.",
+   "source": {
+    "name": "Journal of Experimental Psychology: General (Scullin et al., 2018)",
+    "url": "https://doi.org/10.1037/xge0000374"
    }
   }
  ],
@@ -641,6 +677,15 @@ export const CURATED = {
     "name": "National Geographic: Can AI crack the code to the Indus script? A new study ignites debate",
     "url": "https://www.nationalgeographic.com/history/article/indus-script-ai-debate"
    }
+  },
+  {
+   "text": "A cargo ship abandoned in the Arctic ice in 1931 kept being spotted drifting with no crew for 38 years.",
+   "more": "The SS Baychimo belonged to the Hudson's Bay Company and got trapped in pack ice off Alaska in October 1931. After a blizzard in November, the ship was simply gone, but people kept seeing it: in 1933, 1934, 1935, 1939, and on and off until 1969. A few groups even climbed aboard in the 1930s but couldn't tow it ashore, and searches in the 2000s have never found it.",
+   "why": "We imagine lost ships sinking in a moment. This one wandered the ocean on its own for decades, a reminder that the sea keeps its own secrets.",
+   "source": {
+    "name": "ExplorersWeb: Exploration Mysteries: The SS Baychimo, 38 Years as a Ghost Ship",
+    "url": "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/"
+   }
   }
  ],
  "myths": [
@@ -768,6 +813,15 @@ export const CURATED = {
    "source": {
     "name": "A Reader's Guide to African Folktales (Laura Gibbs): Wisdom and the Human Race",
     "url": "https://pressbooks.pub/africanguide/chapter/2-wisdom-and-the-human-race/"
+   }
+  },
+  {
+   "text": "Scottish folklore says the wild haggis has legs shorter on one side, so it can run round hills without falling over.",
+   "more": "Haggis is a real Scottish dish, but Scottish folklore jokingly describes the wild haggis as a little animal of the Highland hills. Its legs are said to be of unequal length so it can lope easily along steep hillsides. A 2003 survey by a haggis company of 1,000 American visitors to Scotland found about a third believed in it.",
+   "why": "Every culture loves a good leg-pull, and the best ones are told with a perfectly straight face. A little playful nonsense keeps traditions alive and fun.",
+   "source": {
+    "name": "Atlas Obscura: The Myth and Mystery of Scotland's Wild Haggis",
+    "url": "https://www.atlasobscura.com/articles/what-is-haggis"
    }
   }
  ],
@@ -897,6 +951,15 @@ export const CURATED = {
     "name": "NPR: How An 11-Year-Old Boy Invented The Popsicle",
     "url": "https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle"
    }
+  },
+  {
+   "text": "Silly Putty was a failed attempt to make fake rubber during World War II.",
+   "more": "When Japan's invasion of Southeast Asia in 1942 cut the Allies off from natural rubber, scientists searched for a substitute. Earl Warrick at Dow Corning and James Wright at General Electric each mixed silicone oil with boric acid, but the stretchy, bouncy goo didn't behave like rubber, so it was set aside. An advertising consultant, Peter Hodgson, renamed it Silly Putty and sold it in plastic eggs for Easter 1950; Apollo 8 astronauts even took some to the Moon's orbit in 1968.",
+   "why": "Something useless for one job can be perfect for another. A 'failure' may just be waiting for the right person to see it differently.",
+   "source": {
+    "name": "Science History Institute: A Successful Failure",
+    "url": "https://www.sciencehistory.org/stories/magazine/a-successful-failure/"
+   }
   }
  ],
  "music": [
@@ -1024,6 +1087,15 @@ export const CURATED = {
    "source": {
     "name": "Classic FM: Did a teenage Mozart really transcribe Allegri's Miserere?",
     "url": "https://www.classicfm.com/composers/mozart/guides/mozart-allegri-miserere"
+   }
+  },
+  {
+   "text": "Pop songs are often about three minutes long because of the size of old records.",
+   "more": "From around the 1920s, music was sold on 10-inch shellac 'singles' that could hold just over three minutes of music; squeezing the grooves closer stored more, but made the sound worse. Decades later, a song still usually needed to be on a single to be played on radio or jukeboxes. So songwriters learned to say everything in about three minutes, and the habit stuck.",
+   "why": "The length of the songs you hum today was shaped by a technical limit from a century ago. Even creative art is quietly moulded by the tools it's made with.",
+   "source": {
+    "name": "Classic FM: Why are pop songs 3 minutes long?",
+    "url": "https://www.classicfm.com/discover-music/why-are-pop-songs-3-minutes/"
    }
   }
  ],
@@ -1251,6 +1323,22 @@ export const CURATED = {
     "genre": "Memoir",
     "forWho": "Anyone who loves true stories of grit and reinvention"
    }
+  },
+  {
+   "text": "A boy in 1945 Barcelona finds a forgotten book, then discovers someone is burning every copy of it.",
+   "more": "In Carlos Ruiz Zafón's novel, Daniel, the son of a bookseller still mourning his mother, discovers a mysterious novel called The Shadow of the Wind by Julián Carax, in a city slowly healing after the Spanish Civil War. When he looks for more of Carax's books, he learns that someone has been systematically destroying every copy. His search pulls him into the hidden side of Barcelona and a story of secrets and doomed love.",
+   "why": "It became a New York Times bestseller, and The New York Times Book Review described it as 'Gabriel García Márquez meets Umberto Eco meets Jorge Luis Borges'. Readers love it as a love letter to books and to Barcelona itself.",
+   "source": {
+    "name": "Penguin Random House: The Shadow of the Wind by Carlos Ruiz Zafón",
+    "url": "https://www.penguinrandomhouse.com/books/158823"
+   },
+   "book": {
+    "title": "The Shadow of the Wind",
+    "author": "Carlos Ruiz Zafón",
+    "year": 2001,
+    "genre": "Translated fiction · gothic mystery",
+    "forWho": "Book lovers who enjoy a page-turning mystery with a strong sense of place"
+   }
   }
  ],
  "games": [
@@ -1378,6 +1466,15 @@ export const CURATED = {
    "source": {
     "name": "Wikipedia: Adventure (1980 video game)",
     "url": "https://en.wikipedia.org/wiki/Adventure_(1980_video_game)"
+   }
+  },
+  {
+   "text": "Memory chips have become so pricey that Sony's boss says there's no rush to bring out a PlayStation 6.",
+   "more": "In an interview posted on Sony's website in December 2026, Sony's president Hiroki Totoki said the company doesn't need to push a move to a new console generation aggressively, and wants to hear players' feedback first. Prices of the memory chips used in consoles have been rising, and an analyst in the interview estimated they could rise 50% to 60% on average. Sony has sold 100 million PS5s, and a PS5 Pro now costs $900 in the US.",
+   "why": "A new console isn't just about better graphics: the cost of tiny parts decides when we get it and what we pay. The gadgets we buy are tied to a worldwide chain of supply and demand.",
+   "source": {
+    "name": "VGC: Sony president and CEO says there's no need to aggressively push PS6 yet",
+    "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/"
    }
   }
  ]
