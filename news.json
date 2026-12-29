@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:09+00:00",
+ "updated": "2026-12-29T20:52+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -2049,26 +2049,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "NASA Challenges Researchers to Analyze Space Data",
-     "story": "NASA is inviting researchers to study existing data from space experiments to find new insights. This data comes from tests on plants, animals, and humans in space or simulated space conditions. The goal is to learn more about keeping astronauts healthy and growing food in space. Researchers can submit their findings to help with future missions.",
-     "why": "This research could help us better understand how to sustain life on long space missions, which is important for future trips to the moon and Mars. By analyzing existing data, scientists may discover new ways to protect astronaut health and grow food in space.",
-     "topic": "Space",
-     "src_title": "NASA Data to Discovery Challenge",
-     "source": "NASA",
      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-     "published": "2026-12-14",
-     "written_by": "ai"
+     "src_title": "NASA Data to Discovery Challenge",
+     "headline": "NASA Challenges Researchers to Analyze Space Data"
     },
     {
-     "headline": "Pomegranate Compound Helps Heart Function",
-     "story": "Researchers found that a compound produced after eating pomegranates improved heart function in early tests. This compound, called urolithin A, helped heart muscle relax and reduced scarring in animal models and engineered human heart tissue. It also limited abnormal enlargement of heart muscle cells. The tests showed improvements in heart function of up to 80%.",
-     "why": "This could be good news for people with a common form of heart failure, as current treatments are limited. If developed further, this compound might help improve quality of life for those with this condition.",
-     "topic": "AI & Tech",
-     "src_title": "Pomegranate compound boosts heart function by up to 80% in early tests",
-     "source": "ScienceDaily",
      "link": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
-     "published": "2026-12-14",
-     "written_by": "ai"
+     "src_title": "Pomegranate compound boosts heart function by up to 80% in early tests",
+     "headline": "Pomegranate Compound Helps Heart Function"
     }
    ],
    "word": {
@@ -3416,62 +3404,168 @@
      }
     ]
    }
+  },
+  "2026-12-30": {
+   "headline": "Meditation Helps Reduce Mistakes",
+   "story": "Researchers found that just 20 minutes of meditation can strengthen brain activity that helps us recognize mistakes. This was discovered in a study where participants practiced a type of meditation called open monitoring meditation. The study suggests that regular mindfulness practice could improve attention and reduce errors. The findings came from an experiment with people who had no previous meditation experience.",
+   "why": "This could mean that taking a few minutes to meditate each day might help us stay focused and avoid careless mistakes in our daily lives. It's early research, but the potential benefits of regular mindfulness practice look promising.",
+   "topic": "Mind & Brain",
+   "src_title": "How just 20 minutes of meditation could help you make fewer mistakes",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+   "published": "2026-12-28",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Earth's Tectonic Plates Movement Measured",
+     "story": "A research team used radio telescopes to measure the movement of Earth's tectonic plates for the first time. They found that the plates move about 1.7 centimeters per year. This was made possible by precise measurements between telescopes in Sweden and the US. The technique has since been used for global timekeeping, navigation, and climate monitoring.",
+     "why": "Understanding the movement of tectonic plates can help us better track Earth's shape and rotation, which is important for navigation and climate monitoring. This knowledge can also help us learn more about earthquakes and volcanic eruptions.",
+     "topic": "Space",
+     "src_title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+     "published": "2026-12-29",
+     "written_by": "ai"
+    },
+    {
+     "headline": "Boosting Quantum Signals Midway",
+     "story": "Researchers found a way to improve quantum signal transmission by boosting it halfway through its journey. This simple trick makes transmission more successful without reducing signal quality. The team placed a quantum amplifier midway along a communication channel and saw a substantial increase in successful signal transmission. This breakthrough could help build a faster, long-distance quantum internet.",
+     "why": "This could mean more reliable and secure communication over long distances, which is important for future technologies like ultra-secure communications and distributed quantum computing. It brings us a step closer to making a quantum internet a reality.",
+     "topic": "AI & Tech",
+     "src_title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+     "published": "2026-12-29",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Focus",
+    "meaning": "Like meditation, calm moments help us focus, what could you achieve today?",
+    "theme": "Calm",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "12-30",
+    "events": [
+     {
+      "year": 2009,
+      "text": "Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed down the Wei River before finally reaching the Yellow River six days…",
+      "link": "https://en.wikipedia.org/wiki/Lanzhou%E2%80%93Zhengzhou%E2%80%93Changsha_pipeline"
+     },
+     {
+      "year": 2009,
+      "text": "Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day of Ashura.",
+      "link": "https://en.wikipedia.org/wiki/2009_Iranian_pro-government_rallies"
+     },
+     {
+      "year": 2005,
+      "text": "Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most active in recorded history until 2020.",
+      "link": "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta"
+     },
+     {
+      "year": 1958,
+      "text": "The Guatemalan Air Force fired on Mexican fishing boats that had strayed into Guatemalan territory, triggering an eight-month conflict.",
+      "link": "https://en.wikipedia.org/wiki/Guatemalan_Air_Force"
+     },
+     {
+      "year": 1954,
+      "text": "The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.",
+      "link": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+     },
+     {
+      "year": 1940,
+      "text": "The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.",
+      "link": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway"
+     },
+     {
+      "year": 1902,
+      "text": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
+      "link": "https://en.wikipedia.org/wiki/Discovery_Expedition"
+     },
+     {
+      "year": 999,
+      "text": "In Ireland, the combined forces of Munster and Meath crushed a rebellion by Leinster and Dublin.",
+      "link": "https://en.wikipedia.org/wiki/AD_999"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-29",
+  "date": "12-30",
   "events": [
    {
-    "year": 1959,
-    "text": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
-    "link": "https://en.wikipedia.org/wiki/Richard_Feynman"
+    "year": 2009,
+    "text": "Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed down the Wei River before finally reaching the Yellow River six days…",
+    "link": "https://en.wikipedia.org/wiki/Lanzhou%E2%80%93Zhengzhou%E2%80%93Changsha_pipeline"
    },
    {
-    "year": 1913,
-    "text": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man.",
-    "link": "https://en.wikipedia.org/wiki/Cecil_B._DeMille"
+    "year": 2009,
+    "text": "Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day of Ashura.",
+    "link": "https://en.wikipedia.org/wiki/2009_Iranian_pro-government_rallies"
    },
    {
-    "year": 1860,
-    "text": "To counter the French Navy's Gloire, the world's first ironclad warship, the Royal Navy launched HMS Warrior, the world's first iron-hulled armoured warship.",
-    "link": "https://en.wikipedia.org/wiki/French_Navy"
+    "year": 2005,
+    "text": "Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most active in recorded history until 2020.",
+    "link": "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta"
    },
    {
-    "year": 1845,
-    "text": "The Republic of Texas was annexed by the United States, becoming the 28th state to be admitted to the Union.",
-    "link": "https://en.wikipedia.org/wiki/Republic_of_Texas"
+    "year": 1958,
+    "text": "The Guatemalan Air Force fired on Mexican fishing boats that had strayed into Guatemalan territory, triggering an eight-month conflict.",
+    "link": "https://en.wikipedia.org/wiki/Guatemalan_Air_Force"
+   },
+   {
+    "year": 1954,
+    "text": "The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.",
+    "link": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+   },
+   {
+    "year": 1940,
+    "text": "The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.",
+    "link": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway"
+   },
+   {
+    "year": 1902,
+    "text": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
+    "link": "https://en.wikipedia.org/wiki/Discovery_Expedition"
+   },
+   {
+    "year": 999,
+    "text": "In Ireland, the combined forces of Munster and Meath crushed a rebellion by Leinster and Dublin.",
+    "link": "https://en.wikipedia.org/wiki/AD_999"
    }
   ]
  },
- "prepared_for": "2026-12-29",
- "candidates_today": 100,
+ "prepared_for": "2026-12-30",
+ "candidates_today": 94,
  "feeds": {
   "https://reasonstobecheerful.world/feed/": 0,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 0,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 3,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 1,
-  "https://www.goodgoodgood.co/articles/rss.xml": 2,
-  "https://www.sciencedaily.com/rss/top/science.xml": 18,
-  "https://www.sciencedaily.com/rss/top/health.xml": 15,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 8,
+  "https://www.goodgoodgood.co/articles/rss.xml": 5,
+  "https://www.sciencedaily.com/rss/top/science.xml": 19,
+  "https://www.sciencedaily.com/rss/top/health.xml": 16,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 10,
   "https://phys.org/rss-feed/breaking/": 30,
-  "https://medicalxpress.com/rss-feed/breaking/": 30,
-  "https://techxplore.com/rss-feed/breaking/": 7,
-  "https://news.mit.edu/rss/research": 5,
+  "https://medicalxpress.com/rss-feed/breaking/": 24,
+  "https://techxplore.com/rss-feed/breaking/": 8,
+  "https://news.mit.edu/rss/research": 0,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 1,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 0,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
-  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 3,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 3,
+  "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 0,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 2,
   "https://phys.org/rss-feed/earth-news/": 23,
-  "https://www.carbonbrief.org/feed": 3,
+  "https://www.carbonbrief.org/feed": 0,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 11,
-  "https://phys.org/rss-feed/science-news/social-sciences/": 12,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 4,
-  "https://www.sciencedaily.com/rss/space_time.xml": 3,
-  "https://phys.org/rss-feed/space-news/": 12,
+  "https://www.pewresearch.org/feed/": 6,
+  "https://phys.org/rss-feed/science-news/social-sciences/": 14,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 2,
+  "https://www.sciencedaily.com/rss/space_time.xml": 5,
+  "https://phys.org/rss-feed/space-news/": 11,
   "https://www.technologyreview.com/feed/": 10
  },
  "errors": []
