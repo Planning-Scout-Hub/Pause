@@ -1,0 +1,22 @@
+{
+ "name": "time-2026-12-29",
+ "slides": [
+  {"type":"cover","tag":"FOOD FOR THOUGHT","title":"4 strange things about time","size":112,
+   "body":"The last days of the year. A good moment to wonder where it went.","emoji":"⏳"},
+  {"type":"item","num":"1","title":"Physics barely cares which way time flows",
+   "body":"Most basic equations work just as well backwards. Yet eggs break and never unbreak. Physicists link this 'arrow of time' to entropy, which means the universe must have begun astonishingly ordered. Why? Still an open question.",
+   "source":"Arrow of time, named by Arthur Eddington (1927)"},
+  {"type":"item","num":"2","title":"Time doesn't really slow down in danger",
+   "body":"Volunteers fell backwards into a net wearing a display flashing numbers too fast to read. In mid-fall they still couldn't read them. But afterwards they judged their fall about 36% longer than other people's. Fear packs memory more densely.",
+   "source":"Stetson, Fiesta & Eagleman, PLoS ONE (2007)"},
+  {"type":"item","num":"3","title":"A famous economist predicted a 15-hour week",
+   "body":"In 1930 John Maynard Keynes predicted his grandchildren's real problem would be what to do with all their free time. Productivity soared. Working hours didn't fall the way he imagined.",
+   "source":"Keynes, 'Economic Possibilities for our Grandchildren' (1930)"},
+  {"type":"item","num":"4","title":"Your cells keep count",
+   "body":"In 1961 Leonard Hayflick found ordinary human cells in a dish stop dividing after roughly 40 to 60 divisions. Is it a clock, a safety brake against cancer, or both? Researchers are still working it out.",
+   "source":"Hayflick & Moorhead, Experimental Cell Research (1961)"},
+  {"type":"cta","tag":"YOUR TURN","title":"Time only flows one way.",
+   "body":"What's one thing you'd regret not doing before this year runs out? Tell us in the comments, and save this for New Year's Eve.",
+   "box":"One mystery, one piece of good news and a quiet page to write. Every day, free. pauskit.com · link in bio"}
+ ]
+}
