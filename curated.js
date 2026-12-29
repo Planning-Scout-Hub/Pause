@@ -138,6 +138,15 @@ export const CURATED = {
     "name": "Science News: Archaeologists have finally found ancient Egyptian wax head cones",
     "url": "https://www.sciencenews.org/article/ancient-egyptians-head-cones"
    }
+  },
+  {
+   "text": "Nearly 2,000 years ago, people in Pompeii grabbed hot food from street counters, the Roman version of a takeaway.",
+   "more": "In Pompeii, the Roman town buried by a volcano in 79 AD, archaeologists fully dug out one of these snack bars, called a thermopolium ('hot drinks counter'), in the area known as Regio V. Deep terracotta jars set into its counter still held traces of pork, fish, snails and beef. The front of the counter is painted with bright pictures, including a chicken and two ducks hanging upside down, which experts think show at least some of what was on sale.",
+   "why": "Grabbing a quick hot bite on the way somewhere feels modern, but ordinary Romans were doing it too. Some everyday habits are far older than we think.",
+   "source": {
+    "name": "RTÉ News (2020): Ancient street food shop uncovered in Pompeii",
+    "url": "https://www.rte.ie/news/world/2020/1226/1186515-pompeii-italy"
+   }
   }
  ],
  "countries": [
@@ -274,6 +283,15 @@ export const CURATED = {
    "source": {
     "name": "RTÉ News (2025)",
     "url": "https://www.rte.ie/news/newslens/2025/0806/1527158-turkmenistan"
+   }
+  },
+  {
+   "text": "The Netherlands has more bicycles than people: over 22 million bikes for about 18 million residents.",
+   "more": "In the Netherlands, cycling is simply how many people get around. A 2018 UN Environment Programme article counted over 22 million bicycles for 18 million residents, so many Dutch people own more than one. One study it mentions estimates that cycling adds about half a year to Dutch life expectancy.",
+   "why": "How a country designs its streets shapes how its people live every day. If cycling is safe and easy, it stops being a sport and simply becomes the way you get about.",
+   "source": {
+    "name": "UN Environment Programme: #FridayFact: The Netherlands is home to more bicycles than people",
+    "url": "https://www.unep.org/en/news-and-stories/story/fridayfact-netherlands-home-more-bicycles-people"
    }
   }
  ],
@@ -412,6 +430,15 @@ export const CURATED = {
     "name": "Fermilab NOvA Experiment: What is a neutrino?",
     "url": "https://novaexperiment.fnal.gov/what-is-a-neutrino/"
    }
+  },
+  {
+   "text": "If you squeezed all the empty space out of every human's atoms, all 8 billion of us would fit inside a sugar cube.",
+   "more": "An atom is mostly empty space: almost all its mass sits in a tiny centre called the nucleus, with even tinier electrons far around it. Astronomy magazine explains that if you took the whole human race and removed the empty space in and between our atoms, everyone's combined nuclei would fill just about 1 cubic centimetre, the size of a sugar cube. That cube would still weigh as much as all of humanity of people.",
+   "why": "Everything that feels solid, from your hand to the table, is mostly emptiness held in shape by invisible forces. 'Solid' is more of a feeling than a fact.",
+   "source": {
+    "name": "Astronomy: The cubic centimeter: A cosmic measuring cup",
+    "url": "https://www.astronomy.com/science/the-cubic-centimeter-a-cosmic-measuring-cup/"
+   }
   }
  ],
  "body": [
@@ -548,6 +575,15 @@ export const CURATED = {
    "source": {
     "name": "Journal of Experimental Psychology: General (Scullin et al., 2018)",
     "url": "https://doi.org/10.1037/xge0000374"
+   }
+  },
+  {
+   "text": "In a sleep study, caffeine taken six hours before bed still cut sleep by more than an hour, and people didn't notice.",
+   "more": "In 2013, researchers gave 12 healthy sleepers a strong caffeine pill or a dummy pill at bedtime, 3 hours before, or 6 hours before, without them knowing which. A sleep monitor showed caffeine reduced sleep even when taken 6 hours before bed, by more than an hour. But in their own sleep diaries, people didn't report a problem at the 6-hour mark. It was a small study using a large dose, so it shows what can happen rather than what happens to everyone.",
+   "why": "How long caffeine lingers is easy to underestimate, because the effect can be real even when you don't feel it. That afternoon coffee may be quietly part of the story of a restless night.",
+   "source": {
+    "name": "Journal of Clinical Sleep Medicine (Drake et al., 2013)",
+    "url": "https://doi.org/10.5664/jcsm.3170"
    }
   }
  ],
@@ -686,6 +722,15 @@ export const CURATED = {
     "name": "ExplorersWeb: Exploration Mysteries: The SS Baychimo, 38 Years as a Ghost Ship",
     "url": "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/"
    }
+  },
+  {
+   "text": "A Roman legion of around 5,400 soldiers seems to vanish from history, and no one knows what happened to it.",
+   "more": "The Ninth Legion was stationed in Roman Britain, and its last record there is an inscription in York from around 108 AD saying it built a gate. After that it disappears from the written records. For a long time people believed it was wiped out in Britain, but there is no physical evidence for that; others think it was moved to the Netherlands, where an altar mentioning it was found, or destroyed later in the east. Historians still debate it.",
+   "why": "Even an army of thousands can slip through the gaps in history when the records stop. Much of what we 'know' about the past is pieced together from a few lucky survivors.",
+   "source": {
+    "name": "ExplorersWeb: Exploration Mysteries: Disappearance of the Ninth Legion",
+    "url": "https://explorersweb.com/exploration-mysteries-disappearance-of-the-ninth-legion/"
+   }
   }
  ],
  "myths": [
@@ -822,6 +867,15 @@ export const CURATED = {
    "source": {
     "name": "Atlas Obscura: The Myth and Mystery of Scotland's Wild Haggis",
     "url": "https://www.atlasobscura.com/articles/what-is-haggis"
+   }
+  },
+  {
+   "text": "Italy's Christmas witch turned down an invitation from the Three Wise Men because she had too much housework.",
+   "more": "In Italian folklore, La Befana is a kindly old woman on a broom who visits homes at Epiphany, on 6 January, often coming down the chimney to leave sweets, fruit and presents for children. The legend says the Wise Men stopped at her house on their way to see baby Jesus and asked her to come, but she waved them on because she was too busy with chores. She later set off after them with her broom, too late, and has been flying around delivering gifts ever since, even sweeping up as she goes.",
+   "why": "Every culture has someone who can't leave the cleaning, and Italy made her a gift-bringer. It's a gentle joke about putting off what matters for the dusting.",
+   "source": {
+    "name": "JSTOR Daily: A Visit from La Befana",
+    "url": "https://daily.jstor.org/a-visit-from-la-befana"
    }
   }
  ],
@@ -960,6 +1014,15 @@ export const CURATED = {
     "name": "Science History Institute: A Successful Failure",
     "url": "https://www.sciencehistory.org/stories/magazine/a-successful-failure/"
    }
+  },
+  {
+   "text": "Tea bags may have caught on by accident, when customers brewed tea samples still in their little silk bags.",
+   "more": "The best-known story says that in 1908 a tea merchant, Thomas Sullivan, sent out samples in small silk bags. Customers who had used the bags to brew their tea complained, and Sullivan soon began selling his tea in bags. Historians say there's little documented proof of the details, and two women in Milwaukee had already applied for a patent for a mesh 'tea-leaf holder' in 1901.",
+   "why": "Sometimes the customer invents the product, and the seller just has to notice. Many handy things began as someone using an item 'wrong'.",
+   "source": {
+    "name": "Smithsonian Magazine: Ever Wonder Who Invented the Tea Bag?",
+    "url": "https://www.smithsonianmag.com/smart-news/ever-wonder-who-invented-tea-bag-180961469/"
+   }
   }
  ],
  "music": [
@@ -1096,6 +1159,15 @@ export const CURATED = {
    "source": {
     "name": "Classic FM: Why are pop songs 3 minutes long?",
     "url": "https://www.classicfm.com/discover-music/why-are-pop-songs-3-minutes/"
+   }
+  },
+  {
+   "text": "In blind tests, top violinists usually couldn't tell a priceless old Italian violin from a brand-new one.",
+   "more": "Researcher Claudia Fritz ran tests where players couldn't see which violin they were holding. In 2012, 21 professional violinists tried new violins and old ones by Stradivari or Guarneri, and 62 percent chose a new one to take home. In a 2014 follow-up with 10 soloists in a home and a 300-seat concert hall, the new violins scored far better, and players guessed old versus new wrongly half the time.",
+   "why": "Part of what we hear is what we know: a famous name can make something sound better. It's a useful reminder when people say old things are always more 'authentic'.",
+   "source": {
+    "name": "National Geographic: Stradivarius Violins Aren't Better Than New Ones: Round Two",
+    "url": "https://www.nationalgeographic.com/science/article/stradivarius-violins-arent-better-than-new-ones-round-two"
    }
   }
  ],
@@ -1339,6 +1411,22 @@ export const CURATED = {
     "genre": "Translated fiction · gothic mystery",
     "forWho": "Book lovers who enjoy a page-turning mystery with a strong sense of place"
    }
+  },
+  {
+   "text": "A blacksmith's son becomes the most powerful man at Henry VIII's court.",
+   "more": "Wolf Hall is set in 1520s England, when King Henry VIII wants to end his twenty-year marriage to marry Anne Boleyn, against the wishes of the Pope and most of Europe. It follows Thomas Cromwell, the son of a blacksmith, as he rises to power as a sharp political operator at the king's side. You see the famous Tudor story from inside his head, as it happens.",
+   "why": "It won the Booker Prize in 2009, and its sequel Bring Up the Bodies won it too. The judges called it 'extraordinary in its technique, its confidence', and the BBC series made from it won BAFTA and Golden Globe awards.",
+   "source": {
+    "name": "The Booker Prizes: Wolf Hall",
+    "url": "https://thebookerprizes.com/the-booker-library/books/wolf-hall"
+   },
+   "book": {
+    "title": "Wolf Hall",
+    "author": "Hilary Mantel",
+    "year": 2009,
+    "genre": "Historical fiction",
+    "forWho": "Anyone who loves history, palace power games or a gripping, clever narrator"
+   }
   }
  ],
  "games": [
@@ -1475,6 +1563,15 @@ export const CURATED = {
    "source": {
     "name": "VGC: Sony president and CEO says there's no need to aggressively push PS6 yet",
     "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/"
+   }
+  },
+  {
+   "text": "The most famous cheat code in gaming exists because its creator found his own game too hard.",
+   "more": "In 1986, Kazuhisa Hashimoto was bringing Konami's space shooter Gradius to the Nintendo NES and couldn't beat it while testing. So he added a secret button sequence, Up, Up, Down, Down, Left, Right, Left, Right, B, A, Start, that gave his ship all the power-ups. It stayed in the finished game, gave players 30 lives in Contra, and has since turned up in hundreds of games and even on websites.",
+   "why": "Even the people who make something sometimes need a little help with it. A private shortcut can turn into something millions of people share.",
+   "source": {
+    "name": "Atlas Obscura: Cheating Wonders: A Brief History of the Konami Code",
+    "url": "https://www.atlasobscura.com/articles/cheating-wonders-a-brief-history-of-the-konami-code"
    }
   }
  ]
