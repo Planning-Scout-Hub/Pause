@@ -147,6 +147,15 @@ export const CURATED = {
     "name": "RTÉ News (2020): Ancient street food shop uncovered in Pompeii",
     "url": "https://www.rte.ie/news/world/2020/1226/1186515-pompeii-italy"
    }
+  },
+  {
+   "text": "Roman gladiators ate mostly grains and beans, and may have drunk plant ash to strengthen their bones.",
+   "more": "Scientists studied the bones of 22 gladiators buried at Ephesus, an ancient city in today's Turkey, in the 2nd and 3rd centuries AD. Like ordinary people in the city, they lived mainly on wheat, barley and beans, with little animal protein. But their bones held far more strontium, a mineral the researchers think may have come from a plant-ash drink mentioned in ancient texts.",
+   "why": "We picture gladiators as meat-eating hulks, but their fuel was humble grains and beans. A special drink to help the body recover after hard exercise is a very old idea.",
+   "source": {
+    "name": "PLOS ONE (Lösch et al., 2014)",
+    "url": "https://doi.org/10.1371/journal.pone.0110489"
+   }
   }
  ],
  "countries": [
@@ -292,6 +301,15 @@ export const CURATED = {
    "source": {
     "name": "UN Environment Programme: #FridayFact: The Netherlands is home to more bicycles than people",
     "url": "https://www.unep.org/en/news-and-stories/story/fridayfact-netherlands-home-more-bicycles-people"
+   }
+  },
+  {
+   "text": "In Norway, you can look up almost anyone's income and tax bill online, but they can see that you looked.",
+   "more": "Norway's tax office publishes lists showing each person's name, year of birth, area, net income, net wealth and the tax they paid. Anyone aged 16 or over can log in and search, for up to 500 people a month. The searches aren't secret: people can log in and see the name of everyone who looked them up.",
+   "why": "In many countries, asking what someone earns feels rude. What we treat as private is often a matter of local custom, not a law of nature.",
+   "source": {
+    "name": "Skatteetaten (Norwegian Tax Administration): Search the tax lists",
+    "url": "https://www.skatteetaten.no/en/forms/search-the-tax-lists/?pageid=10599"
    }
   }
  ],
@@ -439,6 +457,15 @@ export const CURATED = {
     "name": "Astronomy: The cubic centimeter: A cosmic measuring cup",
     "url": "https://www.astronomy.com/science/the-cubic-centimeter-a-cosmic-measuring-cup/"
    }
+  },
+  {
+   "text": "In space, two clean pieces of metal can touch and simply fuse together, with no heat and no glue.",
+   "more": "On Earth, metal is covered by a very thin layer that forms when it reacts with oxygen in the air, and this stops the atoms of two pieces from bonding. In the near-empty vacuum of space, if that layer gets rubbed off, there's almost no oxygen to rebuild it, so the bare metal can join up. This is called cold welding, and it's widely thought to be why the main antenna of NASA's Galileo probe never fully opened in 1991.",
+   "why": "Things that look solid and separate are kept apart by a film you can't even see. Spacecraft engineers have to plan around a problem you'll never meet in your kitchen.",
+   "source": {
+    "name": "Live Science: Why does metal stick together in space?",
+    "url": "https://livescience.com/chemistry/why-does-metal-stick-together-in-space"
+   }
   }
  ],
  "body": [
@@ -584,6 +611,15 @@ export const CURATED = {
    "source": {
     "name": "Journal of Clinical Sleep Medicine (Drake et al., 2013)",
     "url": "https://doi.org/10.5664/jcsm.3170"
+   }
+  },
+  {
+   "text": "When a favourite song gives you chills, your brain releases dopamine, a chemical linked to reward and pleasure.",
+   "more": "In a 2011 study at McGill University in Canada, volunteers listened to instrumental music they had chosen because it gave them chills, while scanners watched their brains. Their brains released more dopamine during that music than during music they felt neutral about. One brain area was busiest in the seconds before the big moment, and another during the chills themselves; it was a small study, with dopamine scans from eight people.",
+   "why": "The thrill of a great song is something very physical happening inside you. Even waiting for the best bit is part of the pleasure.",
+   "source": {
+    "name": "Nature Neuroscience (Salimpoor et al., 2011)",
+    "url": "https://doi.org/10.1038/nn.2726"
    }
   }
  ],
@@ -731,6 +767,15 @@ export const CURATED = {
     "name": "ExplorersWeb: Exploration Mysteries: Disappearance of the Ninth Legion",
     "url": "https://explorersweb.com/exploration-mysteries-disappearance-of-the-ninth-legion/"
    }
+  },
+  {
+   "text": "Nearly 4,000 years ago, people on Crete wrote in a script that no one today can read.",
+   "more": "The Minoans, a Bronze Age civilisation centred on the Greek island of Crete, used a script now called Linear A from about 1850 to 1450 BCE, mostly on clay tablets for keeping records. A later script, Linear B, reused about 70% of its symbols and was deciphered in 1952: it turned out to be an early form of Greek. Linear A still can't be read, mainly because the texts that survive are too few and too short to crack.",
+   "why": "We can see the words these people wrote, yet their meaning stays locked away. Some of the past may always stay just out of reach.",
+   "source": {
+    "name": "World History Encyclopedia: Linear A Script",
+    "url": "https://www.worldhistory.org/Linear_A_Script/"
+   }
   }
  ],
  "myths": [
@@ -876,6 +921,15 @@ export const CURATED = {
    "source": {
     "name": "JSTOR Daily: A Visit from La Befana",
     "url": "https://daily.jstor.org/a-visit-from-la-befana"
+   }
+  },
+  {
+   "text": "Slavic folklore's famous witch skips the broomstick: she flies in a grinding bowl and rows with the masher.",
+   "more": "Baba Yaga comes from the folk tales of Eastern Europe. Instead of a broom, she gets around in a mortar, the heavy bowl used for pounding grain or spices, with the pestle as her oar, and she lives in a house that stands on chicken legs. In some tales she's a fearsome villain, in others a kind old woman who helps the hero.",
+   "why": "Every culture builds its witches out of the things in its own kitchen. Even a scary story turns wonderfully silly when you really picture it.",
+   "source": {
+    "name": "Mental Floss: Why Baba Yaga flies in a mortar instead of a broomstick",
+    "url": "https://www.mentalfloss.com/culture/folklore-mythology/why-baba-yaga-flies-mortar-instead-broomstick"
    }
   }
  ],
@@ -1023,6 +1077,15 @@ export const CURATED = {
     "name": "Smithsonian Magazine: Ever Wonder Who Invented the Tea Bag?",
     "url": "https://www.smithsonianmag.com/smart-news/ever-wonder-who-invented-tea-bag-180961469/"
    }
+  },
+  {
+   "text": "The implantable pacemaker was born when an engineer fitted the wrong part into a circuit.",
+   "more": "In 1956, Wilson Greatbatch was building a device to record the sounds of the heart when he put in a resistor with the wrong value. The circuit began giving off a steady electrical pulse, and he realised a pulse like that could help keep a human heart beating in rhythm. The first Greatbatch pacemaker was implanted in a patient in 1960.",
+   "why": "A mistake is only a mistake until someone notices what it could be for. Some of the most useful things began with something going wrong on a workbench.",
+   "source": {
+    "name": "University at Buffalo: Internal Pacemaker",
+    "url": "https://www.buffalo.edu/research/about-us/units.host.html/content/shared/smbs/research_highlights/pacemaker.detail.html"
+   }
   }
  ],
  "music": [
@@ -1168,6 +1231,15 @@ export const CURATED = {
    "source": {
     "name": "National Geographic: Stradivarius Violins Aren't Better Than New Ones: Round Two",
     "url": "https://www.nationalgeographic.com/science/article/stradivarius-violins-arent-better-than-new-ones-round-two"
+   }
+  },
+  {
+   "text": "The saxophone was invented by one man, Adolphe Sax, and his very first designs were made of wood.",
+   "more": "Adolphe Sax was a Belgian-born instrument maker working in Paris. He wanted to combine the easy-to-play mouthpiece of a clarinet with the easy fingering of large woodwinds, and in 1846 he applied for patents on his new instruments. He soon switched to brass, and French army bands were among the first to take it up.",
+   "why": "An instrument that now feels timeless was once one person's brand-new idea, and it still carries his name.",
+   "source": {
+    "name": "Smithsonian Magazine (Smart News, 2017)",
+    "url": "https://www.smithsonianmag.com/smart-news/first-saxophone-made-of-wood-180962541/"
    }
   }
  ],
@@ -1427,6 +1499,22 @@ export const CURATED = {
     "genre": "Historical fiction",
     "forWho": "Anyone who loves history, palace power games or a gripping, clever narrator"
    }
+  },
+  {
+   "text": "An envoy from Earth lands on a frozen planet where people have no fixed gender.",
+   "more": "A lone human envoy is sent to an icebound world called Winter to invite it to join a growing union of planets. Its people are neither always male nor always female, taking on a male or female identity only for a short time each month. To succeed, he has to bridge the gap between his own way of seeing the world and theirs.",
+   "why": "It won both of science fiction's top prizes, the Hugo and the Nebula, and is still praised as startlingly ahead of its time. The Minneapolis Star-Tribune called it 'an instant classic'.",
+   "source": {
+    "name": "Penguin Random House: The Left Hand of Darkness by Ursula K. Le Guin",
+    "url": "https://www.penguinrandomhouse.com/books/342990/"
+   },
+   "book": {
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "year": 1969,
+    "genre": "Science fiction",
+    "forWho": "Anyone who likes big ideas, icy landscapes and stories about understanding someone very different from you."
+   }
   }
  ],
  "games": [
@@ -1572,6 +1660,15 @@ export const CURATED = {
    "source": {
     "name": "Atlas Obscura: Cheating Wonders: A Brief History of the Konami Code",
     "url": "https://www.atlasobscura.com/articles/cheating-wonders-a-brief-history-of-the-konami-code"
+   }
+  },
+  {
+   "text": "Americans spent a record $7.14 billion on video games in November, beating a record set in the 2020 pandemic boom.",
+   "more": "Figures from the research firm Circana show US spending on games in November 2026 rose 31% on a year earlier, passing the previous November record of $6.97 billion from 2020. Grand Theft Auto VI, launched on 19 November, drove much of it; a remake of the Zelda classic Ocarina of Time came second, and the Nintendo Switch 2 was the best-selling console.",
+   "why": "Games are now one of the biggest ways people spend their free time and money. A single long-awaited release can lift a whole industry.",
+   "source": {
+    "name": "VGC: GTA 6 smashes US sales records, fuelling the games industry's biggest November on record",
+    "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
    }
   }
  ]
