@@ -919,6 +919,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-09)"
    }
+  },
+  "2026-12-31": {
+   "history": {
+    "id": "1574c91c0ff3",
+    "text": "A future president was married to his landlady for almost twenty years.",
+    "more": "Inggit Garnasih was the second wife of Sukarno, who later became President of Indonesia. They met in 1921, when she and her husband Sanusi took Sukarno and his wife Siti Oetari as boarders. The two began an extramarital affair that culminated in them divorcing their spouses and marrying on 24 March 1923.",
+    "link": {
+     "name": "Inggit Garnasih",
+     "url": "https://en.wikipedia.org/wiki/Inggit_Garnasih"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "e031abeab050",
+    "text": "An asteroid collision in the Nysa–Polana complex might have caused an impact shower on the Moon 800 million years ago.",
+    "more": "The Nysa–Polana complex is a group of overlapping asteroid families in the low-inclination region of the inner main asteroid belt. In terms of proper orbital elements, asteroids in this complex orbit the Sun at semi-major axes approximately between 2.3 and 2.5 astronomical units (AU), with low orbital inclinations between 2° and 4° and eccentricities between 0.1 and 0.2.",
+    "link": {
+     "name": "Nysa–Polana complex",
+     "url": "https://en.wikipedia.org/wiki/Nysa%E2%80%93Polana_complex"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "movies": {
+    "id": "14598ce38891",
+    "text": "The birth of a Peppa Pig character was announced by a town crier outside St Mary's Hospital, London.",
+    "more": "Evie Pig is a character on the British preschool animated children's television series Peppa Pig. The decision to have the titular character Peppa Pig's mother Mummy Pig have another baby was made after the show's 20th anniversary in 2024. The pregnancy was announced on Good Morning Britain in February 2025.",
+    "link": {
+     "name": "Evie Pig",
+     "url": "https://en.wikipedia.org/wiki/Evie_Pig"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "art": {
+    "id": "606d77f2cf96",
+    "text": "A New York City mansion once had a tunnel to the Hudson River.",
+    "more": "The Schinasi House is a residence at 351 Riverside Drive, at the northeast corner with West 107th Street, on the Upper West Side of Manhattan in New York City, New York, US. It was built in 1907 for the tobacco baron Morris Schinasi. Completed in 1909, it was designed in the neo–French Renaissance style by William Tuthill.",
+    "link": {
+     "name": "Schinasi House",
+     "url": "https://en.wikipedia.org/wiki/Schinasi_House"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "food": {
+    "id": "4a8903219f3e",
+    "text": "Some communities bake flatbread by covering it in sand.",
+    "more": "A flatbread is bread typically made with flour, water, and salt, with or without leavening, which are mixed and rolled into flattened dough. They are usually baked quickly at high temperatures and range from below one millimeter to a few centimeters in thickness.",
+    "link": {
+     "name": "Flatbread",
+     "url": "https://en.wikipedia.org/wiki/Flatbread"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-05)"
+   },
+   "words": {
+    "id": "c027be75ebf3",
+    "text": "An Australian newspaper is mainly written by people who are or have been in prison.",
+    "more": "About Time is an Australian prison newspaper. It is distributed across several states and territories of Australia. The newspaper was launched in July 2024 by Joseph Friedman and Rosie Heselev. It is mainly written by people who are in prison or have been in prison, and is intended to connect incarcerated people.",
+    "link": {
+     "name": "About Time (newspaper)",
+     "url": "https://en.wikipedia.org/wiki/About_Time_(newspaper)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-06)"
+   },
+   "sport": {
+    "id": "6b237a0d0aef",
+    "text": "Bob Krieger, while away from the NFL, flew more than 30 bomber missions over Germany during World War II.",
+    "more": "Robert E. Krieger was an American professional football player. An end, he earned all-city honors in high school, then played college football for the Dartmouth Indians from 1937 to 1940. Krieger kicked the game-winning field goal in the famous Fifth Down Game over Cornell.",
+    "link": {
+     "name": "Bob Krieger",
+     "url": "https://en.wikipedia.org/wiki/Bob_Krieger"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   }
   }
  },
  "used": [
@@ -931,7 +1003,9 @@
   "0bad97f9b514",
   "0e24a32c604f",
   "11b3bab7bf64",
+  "14598ce38891",
   "14c8fc6ad23a",
+  "1574c91c0ff3",
   "16ab1bc725c6",
   "17e5b95e095d",
   "1b2217538704",
@@ -957,6 +1031,7 @@
   "4607d20612b4",
   "47659a237752",
   "48eb3e47222e",
+  "4a8903219f3e",
   "4ceb37f33abb",
   "51fd4434d0c1",
   "54c367e7f4bc",
@@ -964,7 +1039,9 @@
   "5b7f41dbfa0c",
   "601a4ef89909",
   "605aef6de286",
+  "606d77f2cf96",
   "69d3176b39f1",
+  "6b237a0d0aef",
   "6b498fff8866",
   "6bf8b7d45151",
   "71f6d981848a",
@@ -994,6 +1071,7 @@
   "b8f8106c8b61",
   "b97b8a761e4c",
   "bbc4a9f1ca07",
+  "c027be75ebf3",
   "c1a43f569f4a",
   "c4be4b21fcb5",
   "ca6c87f20957",
@@ -1005,6 +1083,7 @@
   "dbfe0dbf4a90",
   "dd81eabfb847",
   "df2fc79a60ad",
+  "e031abeab050",
   "e07798dfadb5",
   "e16c20ac6593",
   "ec2a9950e32f",
@@ -1016,6 +1095,6 @@
   "fcdf14f31306",
   "fd04044319c6"
  ],
- "updated": "2026-12-29T22:34+01:00",
+ "updated": "2026-12-30T02:17+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
