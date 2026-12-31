@@ -991,6 +991,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-09)"
    }
+  },
+  "2027-01-01": {
+   "history": {
+    "id": "ccef2f62c5f7",
+    "text": "Some commuters rowed boats to get to a train station in New York City in the early 20th century.",
+    "more": "Goose Creek was a Long Island Rail Road station on the Rockaway Beach Branch in the middle of Jamaica Bay in Queens, New York City, United States. A station was established at the site in 1888 to serve a settlement that developed along the railroad trestle. Goose Creek became a popular destination for anglers, with fishing clubs, hotels, and boat rental businesses.",
+    "link": {
+     "name": "Goose Creek station",
+     "url": "https://en.wikipedia.org/wiki/Goose_Creek_station"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-11)"
+   },
+   "animals": {
+    "id": "c1cff4a703fa",
+    "text": "The species name of Viburnum awabuki is derived from a Japanese word for its propensity to blow bubbles when exposed to fire.",
+    "more": "Viburnum awabuki, the Awabuki sweet viburnum, is a species of flowering plant in the family Viburnaceae. Many authorities consider it to be a variety of Viburnum odoratissimum, Viburnum odoratissimum var. awabuki. It is native to eastern Asia; Korea, Japan, the Ryukyus, and Taiwan, and is a common ornamental in China.",
+    "link": {
+     "name": "Viburnum awabuki",
+     "url": "https://en.wikipedia.org/wiki/Viburnum_awabuki"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   },
+   "movies": {
+    "id": "111ea41906e8",
+    "text": "Award-winning film director Ross McDonnell was temporarily jailed by the Taliban.",
+    "more": "Ross McDonnell was an Irish film director, cinematographer, and photographer. He was born in Howth, Dublin. He co-created his directorial debut Colony with Carter Gunn in 2009. It won the International Documentary Film Festival Amsterdam's Award for Best First Appearance, and the Grand Jury Prize for Best Feature Film at the Anaheim International Film Festival.",
+    "link": {
+     "name": "Ross McDonnell",
+     "url": "https://en.wikipedia.org/wiki/Ross_McDonnell"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-10)"
+   },
+   "art": {
+    "id": "520ef453b3a7",
+    "text": "Neozoon once made an art exhibition meant to trick visitors to a zoo into thinking that the \"non-toed fur coatie\" was a real animal.",
+    "more": "Neozoon is an all-female vegan artist collective. Formed in 2009, the collective's work addresses human–animal relationships. Neozoon's works include the use of upcycled fur coats, as a way to criticize the fur industry, and short film collages exploring the use of animals in human culture.",
+    "link": {
+     "name": "Neozoon (artist collective)",
+     "url": "https://en.wikipedia.org/wiki/Neozoon_(artist_collective)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "food": {
+    "id": "8b9f3c6f9388",
+    "text": "The owner of La Cocina de Doña Esthela initially thought a phone call announcing she received the \"world's best breakfast\" award was an extortion attempt.",
+    "more": "La Cocina de Doña Esthela is a Mexican restaurant in Valle de Guadalupe, in Ensenada Municipality, Baja California. It is owned by Esthela Bueno, and the restaurant received the Best Breakfast Award from FoodieHub in 2015, which gave fame to the business. In 2024, the restaurant received a Bib Gourmand recommendation in the first Michelin Guide covering restaurants in Mexico.",
+    "link": {
+     "name": "La Cocina de Doña Esthela",
+     "url": "https://en.wikipedia.org/wiki/La_Cocina_de_Do%C3%B1a_Esthela"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-03)"
+   },
+   "words": {
+    "id": "63efb88540dc",
+    "text": "The extinct Maipure language had a separate category of nouns for things that cannot be possessed, such as astronomical objects.",
+    "more": "Maipure is an extinct Arawakan (Maipurean) language formerly spoken in the Venezuelan state of Amazonas. The language began declining, and eventually went extinct, around the late 18th century. The Italian missionary and linguist Filippo S. Gilij documented the only significant information on Maipure.",
+    "link": {
+     "name": "Maipure language",
+     "url": "https://en.wikipedia.org/wiki/Maipure_language"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-06)"
+   },
+   "sport": {
+    "id": "18512e166f81",
+    "text": "South Korean footballer Ahn Jung-hwan's contract with Italian club Perugia was cancelled after he scored the golden goal against Italy in a World Cup match.",
+    "more": "The South Korea versus Italy football match was the final match of the Round of 16 matches of the 2002 FIFA World Cup that took place on 18 June 2002 at the Daejeon World Cup Stadium in Daejeon, South Korea. Co-hosts South Korea defeated then-three-time World Cup champions Italy 2–1 in extra time via a golden goal scored by Ahn Jung-hwan in the 117th minute.",
+    "link": {
+     "name": "South Korea v Italy (2002 FIFA World Cup)",
+     "url": "https://en.wikipedia.org/wiki/South_Korea_v_Italy_(2002_FIFA_World_Cup)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-09)"
+   }
   }
  },
  "used": [
@@ -1002,12 +1074,14 @@
   "0b9334d7f19f",
   "0bad97f9b514",
   "0e24a32c604f",
+  "111ea41906e8",
   "11b3bab7bf64",
   "14598ce38891",
   "14c8fc6ad23a",
   "1574c91c0ff3",
   "16ab1bc725c6",
   "17e5b95e095d",
+  "18512e166f81",
   "1b2217538704",
   "1b8d04036921",
   "1d09469dff46",
@@ -1034,12 +1108,14 @@
   "4a8903219f3e",
   "4ceb37f33abb",
   "51fd4434d0c1",
+  "520ef453b3a7",
   "54c367e7f4bc",
   "583eacdcc6c6",
   "5b7f41dbfa0c",
   "601a4ef89909",
   "605aef6de286",
   "606d77f2cf96",
+  "63efb88540dc",
   "69d3176b39f1",
   "6b237a0d0aef",
   "6b498fff8866",
@@ -1055,6 +1131,7 @@
   "880940ee8a21",
   "88d2346fcbd5",
   "88ed682c72b5",
+  "8b9f3c6f9388",
   "8bea8c43d22a",
   "8ce74bc2d3f5",
   "8d16046b56d4",
@@ -1073,9 +1150,11 @@
   "bbc4a9f1ca07",
   "c027be75ebf3",
   "c1a43f569f4a",
+  "c1cff4a703fa",
   "c4be4b21fcb5",
   "ca6c87f20957",
   "cbfcf7793c9f",
+  "ccef2f62c5f7",
   "cf1672ef1b41",
   "cfc01522cece",
   "d01f139d4e9a",
@@ -1095,6 +1174,6 @@
   "fcdf14f31306",
   "fd04044319c6"
  ],
- "updated": "2026-12-30T21:54+01:00",
+ "updated": "2026-12-31T01:59+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
