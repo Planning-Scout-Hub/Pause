@@ -156,6 +156,15 @@ export const CURATED = {
     "name": "PLOS ONE (Lösch et al., 2014)",
     "url": "https://doi.org/10.1371/journal.pone.0110489"
    }
+  },
+  {
+   "text": "For over 150 years, England taxed windows, so people bricked theirs up to pay less.",
+   "more": "In 1696, King William III brought in a tax based on how many windows a house had, to make up money the government was losing. Soon after, people began bricking up windows to avoid paying. It lasted until 1851, when doctors and others argued that living without daylight was making people ill.",
+   "why": "Next time you pass an old building with a 'window' filled in with bricks, it may be a 300-year-old way of dodging a tax bill.",
+   "source": {
+    "name": "The National Archives (UK): Window tax",
+    "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/"
+   }
   }
  ],
  "countries": [
@@ -310,6 +319,15 @@ export const CURATED = {
    "source": {
     "name": "Skatteetaten (Norwegian Tax Administration): Search the tax lists",
     "url": "https://www.skatteetaten.no/en/forms/search-the-tax-lists/?pageid=10599"
+   }
+  },
+  {
+   "text": "In one Canadian town, people often leave their car and house doors unlocked, in case a neighbour meets a polar bear.",
+   "more": "Churchill, on the shore of Hudson Bay in Manitoba, is famous for the polar bears that pass close by each year. Residents often leave doors unlocked so anyone who runs into a bear has a quick place to escape. The town also uses radar to spot bears approaching.",
+   "why": "Locking up is so automatic for most of us that it's strange to imagine a place where an open door is the safety rule.",
+   "source": {
+    "name": "CBC News (2019): Manitoba town learns to coexist with polar bears, thanks to radar and unlocked car doors",
+    "url": "https://www.cbc.ca/amp/1.5019273"
    }
   }
  ],
@@ -466,6 +484,15 @@ export const CURATED = {
     "name": "Live Science: Why does metal stick together in space?",
     "url": "https://livescience.com/chemistry/why-does-metal-stick-together-in-space"
    }
+  },
+  {
+   "text": "The huge 2011 earthquake in Japan made Earth spin slightly faster, shortening the day by about 1.8 millionths of a second.",
+   "more": "The magnitude 9.0 earthquake on 11 March 2011 moved a vast amount of rock, changing how Earth's mass is spread out. A NASA scientist, Richard Gross, calculated that this made the planet rotate a little faster, and shifted the axis Earth's mass balances around by about 17 centimetres. These were early estimates that could be refined.",
+   "why": "The ground under our feet feels perfectly fixed, but the whole planet is a spinning ball that tiny shifts inside it can speed up or slow down.",
+   "source": {
+    "name": "NASA Jet Propulsion Laboratory: Japan Quake May Have Shortened Earth Days, Moved Axis",
+    "url": "https://www.jpl.nasa.gov/news/japan-quake-may-have-shortened-earth-days-moved-axis/"
+   }
   }
  ],
  "body": [
@@ -620,6 +647,15 @@ export const CURATED = {
    "source": {
     "name": "Nature Neuroscience (Salimpoor et al., 2011)",
     "url": "https://doi.org/10.1038/nn.2726"
+   }
+  },
+  {
+   "text": "In a classic hospital study, patients whose window looked out on trees went home sooner than those facing a brick wall.",
+   "more": "Researcher Roger Ulrich compared 23 pairs of patients recovering from gall bladder surgery in a hospital between 1972 and 1981. Those with a view of trees stayed an average of 7.96 days, against 8.70 days for those facing a brick wall, and needed fewer strong painkillers. It was a small study that looked back at hospital records rather than a controlled trial, so it shows a link rather than proof.",
+   "why": "What we can see from where we sit may matter more than it seems, so a desk by a window or a plant in sight could be worth a thought.",
+   "source": {
+    "name": "Science (Ulrich, 1984)",
+    "url": "https://doi.org/10.1126/science.6143402"
    }
   }
  ],
@@ -776,6 +812,15 @@ export const CURATED = {
     "name": "World History Encyclopedia: Linear A Script",
     "url": "https://www.worldhistory.org/Linear_A_Script/"
    }
+  },
+  {
+   "text": "In 1518, a woman in Strasbourg began dancing in the street, and within a month about 400 people were dancing too.",
+   "more": "It began on 14 July 1518, when a woman called Frau Troffea started dancing and couldn't stop. Over 30 people had joined her by the end of the week, and the city later sent the dancers to a shrine to be cured. Ideas about the cause range from a poisonous mould on rye bread to mass hysteria brought on by hard times, but no one knows for sure.",
+   "why": "It's a reminder that people in a group can be swept along by something none of them would do alone, and that we still don't fully understand how.",
+   "source": {
+    "name": "National Geographic: France's strangest epidemic wasn't the bubonic plague. It was a dance.",
+    "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+   }
   }
  ],
  "myths": [
@@ -930,6 +975,15 @@ export const CURATED = {
    "source": {
     "name": "Mental Floss: Why Baba Yaga flies in a mortar instead of a broomstick",
     "url": "https://www.mentalfloss.com/culture/folklore-mythology/why-baba-yaga-flies-mortar-instead-broomstick"
+   }
+  },
+  {
+   "text": "In Norse myth, Thor lost a drinking contest, a cat-lifting contest and a wrestling match with an old woman, all in one evening.",
+   "more": "In the Prose Edda, written down in Iceland by Snorri Sturluson, Thor visits a giant king called Utgarda-Loki and is set three tests he fails. The next day the giant admits it was all trickery: the drinking horn was connected to the sea, the cat was the giant serpent that circles the world, and the old woman was Old Age herself, who beats everyone in the end.",
+   "why": "Even the god of thunder looked silly until he learned the tests were rigged. Sometimes 'failing' just means you were up against something impossible.",
+   "source": {
+    "name": "Norse Mythology for Smart People: The Tale of Utgarda-Loki",
+    "url": "https://norse-mythology.org/tale-utgarda-loki/"
    }
   }
  ],
@@ -1086,6 +1140,15 @@ export const CURATED = {
     "name": "University at Buffalo: Internal Pacemaker",
     "url": "https://www.buffalo.edu/research/about-us/units.host.html/content/shared/smbs/research_highlights/pacemaker.detail.html"
    }
+  },
+  {
+   "text": "A popular sweetener was discovered when a chemist spilled something on his hands, then found his dinner roll tasted sweet.",
+   "more": "In 1878, Constantin Fahlberg was working in Ira Remsen's chemistry lab at Johns Hopkins University in the US. That evening at dinner he noticed his roll had a remarkably sweet crust, so he went back to the lab and tasted the things on his workbench until he found the source. The sweet substance became saccharin.",
+   "why": "Some of the stuff in our kitchen cupboards exists only because someone was curious about a strange surprise instead of ignoring it.",
+   "source": {
+    "name": "Science History Institute (Distillations): The Pursuit of Sweet",
+    "url": "https://sciencehistory.org/distillations/the-pursuit-of-sweet"
+   }
   }
  ],
  "music": [
@@ -1240,6 +1303,15 @@ export const CURATED = {
    "source": {
     "name": "Smithsonian Magazine (Smart News, 2017)",
     "url": "https://www.smithsonianmag.com/smart-news/first-saxophone-made-of-wood-180962541/"
+   }
+  },
+  {
+   "text": "A six-second drum solo from a forgotten 1960s B-side is used in at least 2,000 songs, and the band never saw a cent.",
+   "more": "The 'Amen break' comes from 'Amen, Brother', the flip side of a record by the Winstons, a soul and funk band from Washington, D.C. Its drummer, Gregory Coleman, played a short burst that producers in many genres later copied, or 'sampled', over and over, but the band never earned money from it.",
+   "why": "Songs you love may be built on someone else's few seconds of brilliance, which makes 'who really made this?' a more complicated question than it looks.",
+   "source": {
+    "name": "NPR: Funk Band Behind 'Amen Break' Drum Riff Receives Long Overdue Notoriety",
+    "url": "https://www.npr.org/transcripts/542087087"
    }
   }
  ],
@@ -1515,6 +1587,22 @@ export const CURATED = {
     "genre": "Science fiction",
     "forWho": "Anyone who likes big ideas, icy landscapes and stories about understanding someone very different from you."
    }
+  },
+  {
+   "text": "A medieval monastery, a hidden library and a friar who solves puzzles like Sherlock Holmes.",
+   "more": "In 1327, the Franciscan friar William of Baskerville arrives at a wealthy abbey in northern Italy, where the monks are suspected of heresy. When a series of mysterious deaths strikes the abbey, he turns detective, and the clues lead to its great, forbidden library. Around the mystery swirl puzzles about books, faith and the power struggles of the time.",
+   "why": "Written by the Italian philosopher Umberto Eco, it was a sensation when it came out in 1980 and has sold more than 50 million copies. TIME counts it among the 100 best mystery and thriller books of all time, and readers love that it works both as a gripping whodunit and a feast of ideas.",
+   "source": {
+    "name": "TIME: The 100 Best Mystery and Thriller Books of All Time, The Name of the Rose",
+    "url": "https://time.com/collection/best-mystery-thriller-books/6309187/the-name-of-the-rose"
+   },
+   "book": {
+    "title": "The Name of the Rose",
+    "author": "Umberto Eco (translated by William Weaver)",
+    "year": 1980,
+    "genre": "Historical mystery (translated fiction)",
+    "forWho": "Anyone who loves a clever whodunit, history and a big, rich book to sink into"
+   }
   }
  ],
  "games": [
@@ -1669,6 +1757,15 @@ export const CURATED = {
    "source": {
     "name": "VGC: GTA 6 smashes US sales records, fuelling the games industry's biggest November on record",
     "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
+   }
+  },
+  {
+   "text": "Monopoly grew out of a game designed to show how unfair greedy landlords could be.",
+   "more": "Lizzie Magie, an American woman who wanted to spread her ideas about land and wealth, patented 'The Landlord's Game' in January 1904. It had two sets of rules: one where players built monopolies and drove others out, and one where everyone was rewarded as wealth was created. Decades later a man called Charles Darrow claimed to have invented Monopoly, and Magie was paid $500 for her patent, with no royalties.",
+   "why": "The game many families play every holiday was meant as a lesson about winners and losers, which may change how that final bankrupting roll feels.",
+   "source": {
+    "name": "British Library: Lizzie Magie and the history of Monopoly",
+    "url": "https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly"
    }
   }
  ]
