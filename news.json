@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:19+00:00",
+ "updated": "2026-12-31T20:36+00:00",
  "days": {
   "2026-11-03": {
    "headline": "New Drug May Help Fight Alzheimer's",
@@ -2212,26 +2212,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "AI Learns Faces in 3D",
-     "story": "Scientists found a way to help AI models recognize faces based on their underlying 3D shapes. This is different from how AI usually works, which is by looking at surface details like hair and skin. In early tests, training AI on synthetic faces with varied expressions improved its ability to recognize 3D facial shapes. This approach is similar to how babies learn to recognize faces.",
-     "why": "This could help AI models be better at recognizing faces, even when things like lighting or hair change. It might also make facial recognition more accurate and reliable, by focusing on the underlying geometry of a face rather than surface details.",
-     "topic": "Mind & Brain",
-     "src_title": "How emotions can help AI learn to recognize the 3D shapes of faces",
-     "source": "Tech Xplore",
      "link": "https://techxplore.com/news/2026-12-emotions-ai-3d.html",
-     "published": "2026-12-15",
-     "written_by": "ai"
+     "src_title": "How emotions can help AI learn to recognize the 3D shapes of faces",
+     "headline": "AI Learns Faces in 3D"
     },
     {
-     "headline": "Data Security Meets AI",
-     "story": "As organizations use more artificial intelligence, they face a challenge in making data accessible without exposing sensitive information. This is a problem because security concerns mean a lot of enterprise data goes unused. One possible solution is to build protection into data infrastructure, allowing teams to use information more freely. Data tokenization is one approach that preserves data properties for applications like analytics and AI.",
-     "why": "This could mean that businesses can use their data more effectively while keeping sensitive information safe. It's about finding a balance between security and accessibility, which is important as organizations rely more on data and AI.",
-     "topic": "AI & Tech",
-     "src_title": "Making data security an advantage in the AI era",
-     "source": "MIT Technology Review",
      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-     "published": "2026-12-16",
-     "written_by": "ai"
+     "src_title": "Making data security an advantage in the AI era",
+     "headline": "Data Security Meets AI"
     }
    ],
    "word": {
@@ -3564,82 +3552,208 @@
      }
     ]
    }
+  },
+  "2027-01-01": {
+   "headline": "Immune System Boosted Against Cancer",
+   "story": "Scientists found that blocking a certain protein can help immune cells fight cancer better. This happens because the cells change how they produce and use energy. In early tests, this change made the immune cells more powerful and able to destroy cancer cells. The immune cells could also sustain their activity for longer and multiply more rapidly.",
+   "why": "This discovery could lead to new cancer treatments that help the body's natural defenses fight tumors more effectively. It's about enhancing the immune system's ability to recognize and eliminate cancer cells, which could be a promising approach in the fight against cancer.",
+   "topic": "Health",
+   "src_title": "Blocking just one protein supercharges the immune system against cancer",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+   "published": "2026-12-26",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Satellite Data Helps Track Space Weather",
+     "story": "Researchers used data from a small satellite to study how solar radiation affects the Earth's upper atmosphere. They found that the atmosphere responds differently to extreme ultraviolet radiation and geomagnetic storms. This response can cause satellites to experience more drag, leading to orbital changes. The team analyzed routine navigation data to gain these insights.",
+     "why": "Understanding space weather is important because it can disrupt essential systems like communications and navigation networks. By using satellite data to track space weather, we may be able to improve our ability to monitor and prepare for these disruptions.",
+     "topic": "Climate",
+     "src_title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+     "source": "Phys.org",
+     "link": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+     "published": "2026-12-29",
+     "written_by": "ai"
+    },
+    {
+     "headline": "AI learns to drive in simulator",
+     "story": "An artificial intelligence system learned to drive by watching human drivers and practicing in a simulator. It drove on virtual roads over 30,000 times, learning from its mistakes. The system was trained using a large number of driving videos and practice sessions. This training earned an innovation prize in a global competition.",
+     "why": "This research could help improve the safety and reliability of self-driving cars by teaching them to handle rare but critical situations. It's an important step in developing autonomous vehicles that can drive safely in a variety of conditions.",
+     "topic": "AI & Tech",
+     "src_title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+     "source": "Tech Xplore",
+     "link": "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+     "published": "2026-12-29",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Strenght",
+    "meaning": "Like immune cells, inner strength helps fight challenges, what will you overcome today?",
+    "theme": "The Body",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "01-01",
+    "events": [
+     {
+      "year": 2019,
+      "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+      "link": "https://en.wikipedia.org/wiki/NASA"
+     },
+     {
+      "year": 2005,
+      "text": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
+      "link": "https://en.wikipedia.org/wiki/Jeanna_Giese"
+     },
+     {
+      "year": 1998,
+      "text": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+      "link": "https://en.wikipedia.org/wiki/Juan_Maldacena"
+     },
+     {
+      "year": 1995,
+      "text": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+      "link": "https://en.wikipedia.org/wiki/World_Trade_Organization"
+     },
+     {
+      "year": 1994,
+      "text": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
+      "link": "https://en.wikipedia.org/wiki/Far-left_politics"
+     },
+     {
+      "year": 1965,
+      "text": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
+      "link": "https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Afghanistan"
+     },
+     {
+      "year": 1957,
+      "text": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
+      "link": "https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand"
+     },
+     {
+      "year": 1948,
+      "text": "British Railways came into existence when the \"Big Four\" railway companies were nationalised.",
+      "link": "https://en.wikipedia.org/wiki/British_Rail"
+     },
+     {
+      "year": 1928,
+      "text": "Joseph Stalin's personal secretary, Boris Bazhanov, crossed the Iranian border and defected from the Soviet Union.",
+      "link": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+     },
+     {
+      "year": 1926,
+      "text": "Ireland's first broadcaster, 2RN, began broadcasting.",
+      "link": "https://en.wikipedia.org/wiki/2RN"
+     },
+     {
+      "year": 1914,
+      "text": "The St. Petersburg–Tampa Airboat Line in the U.S. state of Florida became the first scheduled airline using a winged aircraft.",
+      "link": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line"
+     },
+     {
+      "year": 1892,
+      "text": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
+      "link": "https://en.wikipedia.org/wiki/Ellis_Island"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "12-31",
+  "date": "01-01",
   "events": [
    {
-    "year": 1999,
-    "text": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
-    "link": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    "year": 2019,
+    "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+    "link": "https://en.wikipedia.org/wiki/NASA"
+   },
+   {
+    "year": 2005,
+    "text": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
+    "link": "https://en.wikipedia.org/wiki/Jeanna_Giese"
    },
    {
     "year": 1998,
-    "text": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
-    "link": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism"
+    "text": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+    "link": "https://en.wikipedia.org/wiki/Juan_Maldacena"
    },
    {
-    "year": 1983,
-    "text": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
-    "link": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair"
+    "year": 1995,
+    "text": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+    "link": "https://en.wikipedia.org/wiki/World_Trade_Organization"
    },
    {
-    "year": 1960,
-    "text": "The farthing (example pictured), a British coin first minted in England in the 13th century, ceased to be legal tender.",
-    "link": "https://en.wikipedia.org/wiki/History_of_the_British_farthing"
+    "year": 1994,
+    "text": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
+    "link": "https://en.wikipedia.org/wiki/Far-left_politics"
    },
    {
-    "year": 1909,
-    "text": "The Manhattan Bridge, connecting Lower Manhattan to Downtown Brooklyn and considered to be the forerunner of modern suspension bridges, opened to traffic.",
-    "link": "https://en.wikipedia.org/wiki/Manhattan_Bridge"
+    "year": 1965,
+    "text": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
+    "link": "https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Afghanistan"
    },
    {
-    "year": 1907,
-    "text": "New York City held its first annual ball drop event in Times Square as part of New Year's Eve celebrations.",
-    "link": "https://en.wikipedia.org/wiki/Times_Square_Ball"
+    "year": 1957,
+    "text": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
+    "link": "https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand"
    },
    {
-    "year": 1857,
-    "text": "Queen Victoria announced the choice of Ottawa , then a small logging town, to be the capital of the British colony of Canada.",
-    "link": "https://en.wikipedia.org/wiki/Queen_Victoria"
+    "year": 1948,
+    "text": "British Railways came into existence when the \"Big Four\" railway companies were nationalised.",
+    "link": "https://en.wikipedia.org/wiki/British_Rail"
    },
    {
-    "year": 1759,
-    "text": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in Dublin to begin brewing a stout, Guinness.",
-    "link": "https://en.wikipedia.org/wiki/Arthur_Guinness"
+    "year": 1928,
+    "text": "Joseph Stalin's personal secretary, Boris Bazhanov, crossed the Iranian border and defected from the Soviet Union.",
+    "link": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+   },
+   {
+    "year": 1926,
+    "text": "Ireland's first broadcaster, 2RN, began broadcasting.",
+    "link": "https://en.wikipedia.org/wiki/2RN"
+   },
+   {
+    "year": 1914,
+    "text": "The St. Petersburg–Tampa Airboat Line in the U.S. state of Florida became the first scheduled airline using a winged aircraft.",
+    "link": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line"
+   },
+   {
+    "year": 1892,
+    "text": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
+    "link": "https://en.wikipedia.org/wiki/Ellis_Island"
    }
   ]
  },
- "prepared_for": "2026-12-31",
- "candidates_today": 109,
+ "prepared_for": "2027-01-01",
+ "candidates_today": 112,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 0,
+  "https://reasonstobecheerful.world/feed/": 1,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
-  "https://www.goodnewsnetwork.org/category/news/science/feed/": 1,
-  "https://www.goodnewsnetwork.org/category/news/health/feed/": 2,
-  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
+  "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
+  "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
   "https://www.goodgoodgood.co/articles/rss.xml": 5,
   "https://www.sciencedaily.com/rss/top/science.xml": 22,
-  "https://www.sciencedaily.com/rss/top/health.xml": 18,
+  "https://www.sciencedaily.com/rss/top/health.xml": 19,
   "https://www.sciencedaily.com/rss/top/technology.xml": 12,
   "https://phys.org/rss-feed/breaking/": 30,
-  "https://medicalxpress.com/rss-feed/breaking/": 26,
-  "https://techxplore.com/rss-feed/breaking/": 10,
-  "https://news.mit.edu/rss/research": 0,
+  "https://medicalxpress.com/rss-feed/breaking/": 29,
+  "https://techxplore.com/rss-feed/breaking/": 11,
+  "https://news.mit.edu/rss/research": 1,
   "https://www.nasa.gov/news-release/feed/": 10,
   "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 2,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 0,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 1,
-  "https://phys.org/rss-feed/earth-news/": 27,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 0,
+  "https://phys.org/rss-feed/earth-news/": 29,
   "https://www.carbonbrief.org/feed": 0,
   "https://ourworldindata.org/atom.xml": 0,
   "https://www.pewresearch.org/feed/": 5,
   "https://phys.org/rss-feed/science-news/social-sciences/": 19,
   "https://www.sciencedaily.com/rss/mind_brain.xml": 6,
-  "https://www.sciencedaily.com/rss/space_time.xml": 5,
-  "https://phys.org/rss-feed/space-news/": 19,
+  "https://www.sciencedaily.com/rss/space_time.xml": 6,
+  "https://phys.org/rss-feed/space-news/": 20,
   "https://www.technologyreview.com/feed/": 10
  },
  "errors": []
