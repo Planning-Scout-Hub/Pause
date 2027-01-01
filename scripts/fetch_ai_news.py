@@ -12,12 +12,10 @@ FEEDS = [
     ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed", False),
     ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", False),
     ("Ars Technica", "https://arstechnica.com/ai/feed/", False),
-    ("The Guardian", "https://www.theguardian.com/technology/artificialintelligence/rss", False),
+    ("The Guardian", "https://www.theguardian.com/technology/artificialintelligenceai/rss", False),
     ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/", False),
     ("Wired", "https://www.wired.com/feed/tag/ai/latest/rss", False),
     ("BBC News", "https://feeds.bbci.co.uk/news/technology/rss.xml", True),
-    ("Reuters", "https://www.reutersagency.com/feed/?best-topics=tech&post_type=best", True),
-    ("Google DeepMind", "https://deepmind.google/blog/rss.xml", False),
     ("Google", "https://blog.google/technology/ai/rss/", False),
     ("OpenAI", "https://openai.com/news/rss.xml", False),
 ]
@@ -161,7 +159,7 @@ def main():
 Rules:
 - Use ONLY facts stated in the source text. Never add names, numbers, dates or claims that are not in it.
 - Plain words: explain any technical term in a few words. No hype ("revolutionary", "game-changing"), no doom.
-- If something is a claim by a company, say so ("the company says").
+- Only when the source reports a company's own claim, say so ("the company says"). Don't add that phrase otherwise.
 Return JSON only:
 {{"headline": "a clear headline, max 12 words",
   "story": "3 to 4 short sentences: what happened and who did it",
