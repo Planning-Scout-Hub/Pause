@@ -1,0 +1,52 @@
+{
+ "updated": "2027-01-01T21:04+00:00",
+ "stories": [
+  {
+   "at": "2027-01-01T21:04+00:00",
+   "date": "2027-01-01",
+   "headline": "New Laws Limit AI and Social Media",
+   "story": "New laws are in effect in many states to limit online mental health hazards and other issues. The laws include bans on algorithmic social media feeds for kids and demands for transparency from AI companies. These laws change how the internet works in some states. The company says these laws will provide data points for evaluating their effects.",
+   "why": "These laws could mean that people, especially kids, are protected from potential online hazards. It is not yet clear how effective these laws will be in addressing issues like mental health and energy costs.",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "orig_title": "Meet the new tech laws of 2027",
+   "written_by": "ai",
+   "also": [
+    {
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    },
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ]
+  }
+ ],
+ "feeds": {
+  "MIT Technology Review": 0,
+  "The Verge": 3,
+  "Ars Technica": 1,
+  "The Guardian": 0,
+  "TechCrunch": 3,
+  "Wired": 1,
+  "BBC News": 0,
+  "Reuters": 0,
+  "Google DeepMind": 0,
+  "Google": 0,
+  "OpenAI": 0
+ },
+ "errors": [
+  "The Guardian: HTTP Error 404: Not Found",
+  "Reuters: HTTP Error 404: Not Found",
+  "Google DeepMind: not well-formed (invalid token): line 1, column 0"
+ ],
+ "about": "One important AI story every few hours from trusted outlets, retold simply using only facts from the source."
+}
