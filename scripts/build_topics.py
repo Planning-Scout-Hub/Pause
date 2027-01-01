@@ -27,6 +27,10 @@ FIRST_MONTH = (2025, 1)          # how far back the archive is read
 SORT_PER_RUN = int(os.environ.get("SORT_PER_RUN", "800"))
 BATCH = 20
 MIN_SCORE = 3
+# Second pass (Inga, 1 Jan 2027): content must be thought-provoking and a conversation starter, not trivia about
+# someone's private life. Each usable hook gets a 'depth' score 1-10; only MIN_DEPTH and above are shown.
+MIN_DEPTH = 7
+DEPTH_PER_RUN = int(os.environ.get("DEPTH_PER_RUN", "700"))
 
 # Only these sections use Wikipedia's "Did you know" facts. The others (How People Used to Live, Countries,
 # Science, Body & medicine, Mysteries, Myths, Inventions, Music, Books, Games) are hand-written in curated.js.
@@ -211,6 +215,32 @@ def sort_hooks(pool):
     print(f"  sorted {done} hooks this run; {sum('topic' not in h for h in pool['hooks'])} still waiting")
 
 
+def depth_hooks(pool):
+    todo = [h for h in pool["hooks"] if h.get("topic") in TOPICS and h.get("score", 0) >= MIN_SCORE and "depth" not in h]
+    todo.sort(key=lambda h: (h.get("score", 0), h["month"]), reverse=True)
+    todo = todo[:DEPTH_PER_RUN]
+    done = 0
+    for i in range(0, len(todo), BATCH):
+        part = todo[i:i + BATCH]
+        facts = "\n".join(f"{n + 1}. {h['text']}" for n, h in enumerate(part))
+        prompt = ("Rate each fact for a calm daily page read by curious adults. Score 1-10 for how THOUGHT-PROVOKING it is and how likely "
+                  "it is to start a real conversation ('that changes how I see people, society, nature or the world' / 'what would you have done?').\n"
+                  "Score LOW (1-4): trivia about an obscure person's private life, marriages or odd personal details; lists of names, dates, "
+                  "awards or statistics; sports results; local politics; anything only specialists care about; anything sad or grim without insight.\n"
+                  "Score HIGH (8-10): surprising ideas, inventions, discoveries, social customs or turning points with a wider meaning; "
+                  "moral dilemmas; facts that overturn a common belief; nature that makes you see life differently.\n\n"
+                  f"Facts:\n{facts}\n\nReply with exactly one line per fact, in this form and nothing else:\nnumber|score")
+        out = call_model(prompt)
+        if out is None:
+            print("  no model available; depth scoring skipped"); break
+        for line in out.splitlines():
+            m = re.match(r"^\s*(\d+)\s*[|.:)-]\s*(\d{1,2})", line.strip())
+            if m and 1 <= int(m.group(1)) <= len(part) and 1 <= int(m.group(2)) <= 10:
+                part[int(m.group(1)) - 1]["depth"] = int(m.group(2)); done += 1
+        time.sleep(0.3)
+    print(f"  depth-scored {done} hooks; {sum(1 for h in pool['hooks'] if h.get('depth', 0) >= MIN_DEPTH)} pass the bar")
+
+
 # ── Building the day's items ─────────────────────────────────
 SUMMARY_CACHE = {}
 
@@ -243,9 +273,10 @@ def build_day(pool, topics, iso):
     for key in TOPICS:
         if key in day:
             continue
-        cands = [h for h in pool["hooks"] if h.get("topic") == key and h.get("score", 0) >= MIN_SCORE and h["id"] not in used and suitable(h["text"])]
-        # most surprising first; among equals, the most recently featured (stable choice for a given pool)
-        cands.sort(key=lambda h: (h["score"], h["month"]), reverse=True)
+        cands = [h for h in pool["hooks"] if h.get("topic") == key and h.get("score", 0) >= MIN_SCORE and h.get("depth", 0) >= MIN_DEPTH
+                 and h["id"] not in used and suitable(h["text"])]
+        # most thought-provoking first, then most surprising; among equals, the most recently featured
+        cands.sort(key=lambda h: (h["depth"], h["score"], h["month"]), reverse=True)
         for h in cands[:12]:
             s = summary(h["articles"][0])
             if not s or s["title"] in taken_articles or not suitable(s["more"]):
@@ -273,6 +304,14 @@ def main():
     print(f"Pool: {len(pool['hooks'])} hooks")
     print("Sorting into topics…")
     sort_hooks(pool)
+    print("Scoring depth…")
+    depth_hooks(pool)
+    # today's and future items that don't meet the depth bar are replaced
+    shallow = {h["id"] for h in pool["hooks"] if "depth" in h and h["depth"] < MIN_DEPTH}
+    for iso, day in topics["days"].items():
+        if iso >= today.isoformat():
+            for k in [k for k, v in day.items() if v.get("id") in shallow]:
+                del day[k]
     os.makedirs(os.path.dirname(POOL), exist_ok=True)
     json.dump(pool, open(POOL, "w"), ensure_ascii=False, separators=(",", ":"))
     by = {}

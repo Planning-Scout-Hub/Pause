@@ -5,7 +5,7 @@ import { renderNearby, initNearby, refreshNearbySettings, getWeather, getPlace, 
 import { initForYou, renderForYou, noteCard } from "./foryou.js";
 import { footer, initExtras } from "./extras.js";
 import * as Sections from "./sections.js";
-import { CURATED, CURATED_START } from "./curated.js";
+import { CURATED, CURATED_START, TOPIC_START } from "./curated.js";
 import { PROMPTS_DAILY, FACTS_DAILY, DAILY_START, FACTS_SOURCED, FACTS_SOURCED_START } from "./daily.js";
 import * as Astro from "./astro.js";
 import { InkPad, inkCanvas, hasInk } from "./notebook.js";
@@ -302,6 +302,7 @@ function renderPage() {
   if (day.sky || astroOn()) renderSky();
   renderWriter();
   renderNews();
+  renderAINews();
   renderOnThisDay();
   applySections();
   renderNearby(viewISO);
@@ -328,12 +329,18 @@ async function loadNews() {
 function refreshNewsIfOld(minutes = 10) { if (Date.now() - newsFetchedAt > minutes * 60000) { loadNews(); loadTopics(); } }
 
 // ── Your sections: what each person chose to see ─────────────
+// The reader's own order of sections (Settings → Your sections → Arrange order)
+function applyOrder() {
+  const ord = Sections.order();
+  document.querySelectorAll("#secs [data-sec]").forEach((e) => { const i = ord.indexOf(e.dataset.sec); e.style.order = i < 0 ? 999 : i; });
+}
 function applySections() {
   for (const s of Sections.SECTIONS) {
     if (s.key === "sky" || s.group === "curious") continue; // sky follows the astrology setting; curiosities are built below
     const e = document.querySelector(`[data-sec="${s.key}"]`);
     if (e) e.hidden = !Sections.isOn(s.key);
   }
+  applyOrder();
   const n = Sections.SECTIONS.filter((s) => Sections.isOn(s.key)).length;
   if ($("#setSectionsSub")) $("#setSectionsSub").textContent = `${n} on · choose what you see each day`;
 }
@@ -353,7 +360,7 @@ function curioSec(s, lead, bodyKids) {
     el("summary", {}, el("h2", { className: "hand" }, el("span", { className: "ico", ariaHidden: "true", textContent: s.icon }), " " + s.name),
       el("p", { className: "lead", textContent: lead }), el("span", { className: "more-link", textContent: "tell me more" })),
     el("div", { className: "more" }, ...bodyKids));
-  d.dataset.sec = s.key;
+  d.dataset.sec = s.key; d.style.order = Sections.order().indexOf(s.key);
   return d;
 }
 const outLink = (href, text, ev) => el("a", { href, target: "_blank", rel: "noopener", textContent: text, onclick: () => track(ev || "curio_link") });
@@ -367,7 +374,7 @@ function renderCuriosities(iso) {
     // Hand-written, checked items come first (Day N after CURATED_START shows item N)
     const cur = CURATED[s.key];
     if (cur) {
-      const n = Math.round((Date.parse(iso) - Date.parse(CURATED_START)) / 864e5), x = n >= 0 ? cur[n] : null;
+      const n = Math.round((Date.parse(iso) - Date.parse(TOPIC_START[s.key] || CURATED_START)) / 864e5), x = n >= 0 ? cur[n] : null;
       if (x) { items.push(curatedSec(s, x)); continue; }
       if (CURATED_ONLY.has(s.key)) { items.push(curioSec(s, "Today's one is on its way: check back a little later.", [])); continue; }
     }
@@ -478,10 +485,17 @@ function openSections(from = "settings") {
   chooserFrom = from; store.del("pk_choose_after_signup");
   $("#sectionsTitle").textContent = from === "signup" ? "Welcome! Make PausKIT yours" : "Make PausKIT yours";
   let timer;
-  Sections.renderChooser($("#chooser"), (p) => {
-    clearTimeout(timer);
-    timer = setTimeout(async () => { await Sections.setPrefs(p); applyAstro(); renderPage(); }, 250);
-  });
+  const p = Sections.prefs(); p.order = Sections.order(p);
+  const changed = () => { clearTimeout(timer); timer = setTimeout(async () => { await Sections.setPrefs(p); applyAstro(); renderPage(); }, 250); };
+  Sections.renderChooser($("#chooser"), changed, p);
+  const tab = (t) => {
+    document.querySelectorAll("[data-ctab]").forEach((b) => { const on = b.dataset.ctab === t; b.classList.toggle("on", on); b.setAttribute("aria-selected", String(on)); });
+    $("#chooser").hidden = t !== "pick"; $("#orderer").hidden = t !== "order";
+    if (t === "order") Sections.renderOrderer($("#orderer"), p, changed);
+    if (t === "pick") Sections.renderChooser($("#chooser"), changed, p);
+  };
+  document.querySelectorAll("[data-ctab]").forEach((b) => (b.onclick = () => { tab(b.dataset.ctab); track("sections_tab", b.dataset.ctab); }));
+  tab(from === "order" ? "order" : "pick");
   open("#sectionsModal"); track("sections_open", from);
 }
 $("#sectionsDone").onclick = () => {
@@ -528,6 +542,36 @@ function markNewsShown(n) {
   const used = store.get(K.newsUsed) || [], k = storyKey(n);
   if (!used.includes(k)) { used.push(k); store.set(K.newsUsed, used.slice(-300)); }
 }
+// ── AI News: one important AI story every few hours (ai_news.json, written by .github/workflows/ai_news.yml) ──
+let aiNews = store.get("pk_ai_news") || null;
+async function loadAINews() {
+  try {
+    const d = await withTimeout(fetch("ai_news.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }), 8000);
+    const changed = !aiNews || d.updated !== aiNews.updated;
+    aiNews = { updated: d.updated, stories: (d.stories || []).slice(0, 20) }; store.set("pk_ai_news", aiNews);
+    if (changed) renderAINews();
+  } catch { /* keep what we have */ }
+}
+function renderAINews() {
+  const lead = $("#aiLead"), body = $("#aiBody");
+  if (!lead || !Sections.isOn("ainews")) return;
+  const list = aiNews?.stories || [];
+  const x = viewISO >= TODAY ? list[0] : list.find((s) => s.date <= viewISO);
+  if (!x) { lead.textContent = navigator.onLine === false ? "AI news will load when you're back online." : "The first AI story is on its way: check back soon."; body.replaceChildren(); return; }
+  const ago = Math.round((Date.now() - Date.parse(x.at)) / 3600e3);
+  lead.textContent = x.headline;
+  const earlier = list.filter((s) => s !== x && s.date >= addDays(x.date, -3)).slice(0, 3);
+  body.replaceChildren(
+    el("p", { className: "fine", textContent: viewISO >= TODAY ? (ago < 1 ? "Updated within the last hour" : ago < 24 ? `Updated ${ago} hour${ago === 1 ? "" : "s"} ago` : `From ${niceDate(x.date)}`) + " · refreshed every few hours" : `From ${niceDate(x.date)}` }),
+    el("p", { textContent: x.story }),
+    x.why ? el("p", { className: "ask" }, "What it means for us: ", el("em", { textContent: x.why })) : "",
+    el("a", { className: "source-link", href: x.link, target: "_blank", rel: "noopener", textContent: `Read the full story at ${x.source} →`, onclick: () => track("ainews_click", x.source) }),
+    earlier.length ? el("div", { className: "ai-earlier" }, el("p", { className: "space-h" }, el("b", { textContent: "Earlier in AI" })),
+      el("ul", { className: "recent" }, ...earlier.map((e) => el("li", {}, el("a", { href: e.link, target: "_blank", rel: "noopener", textContent: e.headline, onclick: () => track("ainews_earlier") }), ` · ${e.source}`)))) : "",
+    footer({ section: "AI News", title: x.headline, context: `${x.story} ${x.why ? "What it means: " + x.why : ""}`, sources: [{ name: x.source, url: x.link }, ...(x.also || []).map((a) => ({ name: a.source, url: a.link }))] }, "ainews_link"));
+}
+setInterval(() => { if (document.visibilityState === "visible" && Sections.isOn("ainews")) loadAINews(); }, 30 * 60e3);
+
 function renderNews() {
   const n = newsFor(viewISO);
   const show = (on) => { $("#newsBody").hidden = !on; $("#newsMore").hidden = !on; };
@@ -1722,15 +1766,28 @@ Sections.connectAccount({
 initNearby({ today: () => TODAY, track, openSettings, rerender: () => { renderNearby(viewISO); renderForYou(viewISO); }, isOn: Sections.isOn });
 initExtras({ track });
 initForYou({ isOn: Sections.isOn, weather: getWeather, place: getPlace, moon: moonFor, today: () => TODAY, track });
-$("#jnoteBtn").onclick = () => {
+// A note on what I wrote: reads today's typed page, or what was already saved for this day
+async function pageTextFor(date) {
+  const typed = ta.value.trim();
+  if (typed) return typed;
+  let rows = entriesCache.filter((e) => e.entry_date === date);
+  if (!rows.length) {
+    try { rows = (await guestItems()).map((x) => x.entry).filter((e) => e.entry_date === date); } catch { /* none */ }
+    if (!rows.length && user && !user.offline) { try { rows = (await withTimeout(api.listEntries(), 8000)).filter((e) => e.entry_date === date); } catch { /* offline */ } }
+  }
+  return rows.map((e) => (e.body || "").trim()).filter(Boolean).join("\n\n");
+}
+$("#jnoteBtn").onclick = async () => {
   const out = $("#jnoteOut");
   if (out.childElementCount) { out.replaceChildren(); return; }
-  out.replaceChildren(noteCard(writeMode === "hand" ? "" : ta.value)); track("journal_note");
-  if (writeMode === "hand") out.replaceChildren(el("div", { className: "fy-card" }, el("p", { textContent: "Notes work with typed pages for now: PausKIT can't read handwriting yet." })));
+  if (writeMode === "hand" && !ta.value.trim()) { out.replaceChildren(el("div", { className: "fy-card" }, el("p", { textContent: "Notes work with typed pages for now: PausKIT can't read handwriting yet." }))); return; }
+  out.replaceChildren(el("p", { className: "fine", textContent: "Reading your page…" }));
+  out.replaceChildren(noteCard(await pageTextFor(viewISO))); track("journal_note");
 };
 renderPage();
 showOldDrafts();
 loadNews();
+loadAINews();
 loadTopics();
 showNetbar(false);
 api.init()

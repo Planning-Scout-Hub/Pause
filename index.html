@@ -160,6 +160,7 @@
         <p>Read one good thing, then write a few lines. No sign-up: your page is saved on this device.</p>
         <button type="button" class="save" id="welcomeGo">Write today's page ✎</button>
       </div>
+      <div class="secs" id="secs">
       <details class="sec" data-sec="foryou" hidden>
         <summary>
           <h2 class="hand"><span class="ico" aria-hidden="true">✦</span> Just for You</h2>
@@ -198,6 +199,14 @@
         </div>
       </details>
 
+      <details class="sec" data-sec="ainews" hidden>
+        <summary>
+          <h2 class="hand"><span class="ico" aria-hidden="true">🤖</span> AI News</h2>
+          <p class="lead" id="aiLead">Loading the latest AI story…</p>
+          <span class="more-link">what happened, and why it matters</span>
+        </summary>
+        <div class="more" id="aiBody"></div>
+      </details>
       <details class="sec" data-sec="thought">
         <summary>
           <h2 class="hand"><span class="ico" aria-hidden="true">☁</span> Food for Thought</h2>
@@ -262,6 +271,7 @@
         <div class="more" id="plantsBody"></div>
       </details>
       <div id="curiosities"></div>
+      </div>
     </section>
 
     <!-- RIGHT PAGE -->
@@ -297,7 +307,7 @@
       </div>
       <div class="jnote" data-sec="jnote" hidden>
         <button type="button" class="link" id="jnoteBtn">✍ A note on what I wrote</button>
-        <span class="fine">Read only on your device</span>
+        <span class="fine">A thoughtful reflection to help you go deeper</span>
         <div id="jnoteOut"></div>
       </div>
     </section>
@@ -338,7 +348,12 @@
       <button class="x" data-close aria-label="Close">×</button>
       <h2 class="hand big" id="sectionsTitle">Make PausKIT yours</h2>
       <p class="muted" id="sectionsMsg">Tap to choose what you'd like on your page each day. Each one brings something new daily. You can change this anytime in Settings.</p>
+      <div class="chooser-tabs" role="tablist">
+        <button type="button" role="tab" class="on" data-ctab="pick" aria-selected="true">Choose sections</button>
+        <button type="button" role="tab" data-ctab="order" aria-selected="false">Arrange order</button>
+      </div>
       <div id="chooser"></div>
+      <div id="orderer" hidden></div>
       <button type="button" class="save wide" id="sectionsDone">Done</button>
     </div>
   </div>

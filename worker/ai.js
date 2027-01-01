@@ -28,7 +28,38 @@ async function wikiExtract(sources, title) {
 }
 
 function json(body, status, origin) {
-  return new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": origin, "Access-Control-Allow-Methods": "POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", Vary: "Origin" } });
+  return new Response(status === 204 ? null : JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": origin, "Access-Control-Allow-Methods": "POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", Vary: "Origin" } });
+}
+
+// "A note on what I wrote": a short reflection from a thoughtful therapist/philosopher's point of view.
+const REFLECT = `You are a warm, wise companion who thinks like a good therapist and a philosopher. A person has shared today's private journal page with you.
+Write a short reflective note (110 to 180 words) addressed to them as "you":
+- Start by reflecting back, in fresh words, what seems to matter most in what they wrote (feelings, tensions, hopes). Be specific to their words; never generic.
+- Offer ONE perspective that opens their thinking: an idea from a real philosopher, psychologist or tradition (for example the Stoics, Buddhism, Viktor Frankl, Carl Rogers, Simone de Beauvoir, Kierkegaard, attachment research). Name the thinker and describe the idea accurately and simply. Never invent quotes; paraphrase unless you are certain of the exact words.
+- Do not diagnose, label, lecture or give medical advice. No toxic positivity. Be gentle and honest.
+- If they describe serious distress or danger, say kindly that talking to someone they trust or a professional could help.
+- Plain language, in the same language they wrote in. No markdown symbols.
+After the note, on new lines, write exactly:
+ASK: <a deep question for them to journal about next>
+ASK: <another deep question>
+READ: <the exact English Wikipedia article title for the thinker or idea you mentioned>`;
+async function reflect(b, env, origin) {
+  const page = clip(b.context, 4000);
+  if (page.length < 3) return json({ error: "Write something first." }, 400, origin);
+  const history = (Array.isArray(b.history) ? b.history : []).slice(-4).map((m) => ({ role: m?.role === "assistant" ? "assistant" : "user", content: clip(m?.content, 900) }));
+  const q = clip(b.question, 400);
+  const messages = [{ role: "system", content: REFLECT }, { role: "user", content: `MY JOURNAL PAGE:\n${page}` }, ...history, ...(q && history.length ? [{ role: "user", content: q }] : [])];
+  for (const model of MODELS) {
+    try {
+      const r = await env.AI.run(model, { messages, max_tokens: 520, temperature: 0.5 });
+      const raw = String(r?.response || "").trim(); if (!raw) continue;
+      const more = [...raw.matchAll(/^\s*ASK:\s*(.+)$/gim)].map((m) => clip(m[1], 160)).slice(0, 3);
+      const read = (/^\s*READ:\s*(.+)$/im.exec(raw) || [])[1];
+      const answer = raw.replace(/^\s*(ASK|READ):.*$/gim, "").replace(/[*#`]/g, "").trim();
+      return json({ answer, more, reference: read ? { name: `Wikipedia: ${clip(read, 80)}`, url: `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(clip(read, 80))}` } : null }, 200, origin);
+    } catch { /* next model */ }
+  }
+  return json({ error: "The AI is resting right now. Please try again later." }, 503, origin);
 }
 
 export default {
@@ -44,7 +75,8 @@ export default {
     if (h.length >= 30) return json({ error: "You've asked a lot this hour. Try again a bit later." }, 429, origin);
     h.push(now); hits.set(ip, h);
 
-    let b; try { b = await req.json(); } catch { return json({ error: "Bad request" }, 400, origin); }
+    let b; try { b = JSON.parse(await req.text()); } catch { return json({ error: "Bad request" }, 400, origin); }
+    if (b.mode === "reflect") return reflect(b, env, origin);
     const question = clip(b.question, 400);
     if (question.length < 3) return json({ error: "Please type a question." }, 400, origin);
     const section = clip(b.section, 60), title = clip(b.title, 300), context = clip(b.context, 3000);

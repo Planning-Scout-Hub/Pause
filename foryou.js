@@ -1,4 +1,4 @@
-import { sourcesLine } from "./extras.js";
+import { sourcesLine, reflectBox, askAvailable } from "./extras.js";
 // PausKIT "Just for you": a note matched to your weather, your plans today and (only if you ask)
 // what you wrote. Everything is worked out on this device: your plans and your journal text are
 // never sent anywhere. Every note is checked against the source it links to.
@@ -119,17 +119,29 @@ const THEMES = [
 export function noteFor(text) {
   const t = (text || "").trim();
   if (CRISIS.test(t)) return { kind: "support" }; // always first, however short the text
-  if (t.length < 15) return { kind: "short" };
+  if (!t) return { kind: "empty" };
   const hits = THEMES.filter((x) => x.re.test(t)).slice(0, 2).map((x) => x.n);
-  return hits.length ? { kind: "notes", notes: hits } : { kind: "none" };
+  return { kind: "notes", notes: hits };
 }
+const REFLECT_OK = "pk_reflect_ok";
 export function noteCard(text) {
   const r = noteFor(text);
-  if (r.kind === "short") return el("div", { className: "fy-card" }, el("p", { textContent: "Write a few more lines first, then tap again." }));
+  if (r.kind === "empty") return el("div", { className: "fy-card" }, el("p", { textContent: "Write something on today's page (or save it), then tap again." }));
   if (r.kind === "support") return el("div", { className: "fy-card support" },
-    el("p", {}, el("b", { textContent: "You don't have to carry this alone. " }), "If you're having thoughts of ending your life or hurting yourself, please talk to someone now. In Spain, call 024 (free, confidential, 24 hours a day); in an emergency, call 112. Elsewhere, ", link("https://findahelpline.com/", "find a free helpline near you ↗"), "."),
+    el("p", {}, el("b", { textContent: "You don't have to carry this alone. " }), "If you're having thoughts of ending your life or hurting yourself, please talk to someone now. In Spain, call 024 (free, 24 hours, confidential). If you're in immediate danger, call 112."),
+    el("p", {}, "Elsewhere, ", el("a", { href: "https://findahelpline.com", target: "_blank", rel: "noopener", textContent: "findahelpline.com ↗" }), " lists free helplines in your country."),
     el("p", { className: "fine", textContent: "PausKIT read this only on your device. Nothing was sent anywhere." }));
-  if (r.kind === "none") return el("div", { className: "fy-card" }, el("p", { textContent: "Thank you for writing today. Nothing to add: your words speak for themselves." }),
-    el("p", { className: "fine", textContent: "Read only on your device. Nothing was sent anywhere." }));
-  return el("div", { className: "fy-notes" }, ...r.notes.map((n) => card(n)), el("p", { className: "fine", textContent: "Read only on your device. Nothing was sent anywhere." }));
+  const wrap = el("div", { className: "fy-notes" });
+  const tips = r.notes.map((n) => card(n));
+  const showAI = () => { wrap.replaceChildren(reflectBox(text), ...(tips.length ? [el("p", { className: "fine", textContent: "Also, based on words in your page (worked out on your device):" }), ...tips] : [])); };
+  if (!askAvailable()) { wrap.append(...(tips.length ? tips : [el("div", { className: "fy-card" }, el("p", { textContent: "Thank you for writing today. Your words speak for themselves." }))])); return wrap; }
+  let ok = false; try { ok = localStorage.getItem(REFLECT_OK) === "1"; } catch { /* private mode */ }
+  if (ok) { showAI(); return wrap; }
+  wrap.append(el("div", { className: "fy-card" },
+    el("p", {}, el("b", { textContent: "Get a thoughtful note on your page? " }), "PausKIT's AI reads what you wrote and replies like a wise therapist and philosopher would: what seems to matter most, an idea worth exploring, and questions to go deeper."),
+    el("p", { className: "fine", textContent: "To do this, your page is sent to PausKIT's AI helper. It's used only to write your note and isn't stored." }),
+    el("button", { type: "button", className: "save", textContent: "Yes, write my note", onclick: () => { try { localStorage.setItem(REFLECT_OK, "1"); } catch { /* ignore */ } showAI(); } }),
+    " ",
+    el("button", { type: "button", className: "link", textContent: "No thanks", onclick: () => wrap.replaceChildren(...(tips.length ? tips : [el("div", { className: "fy-card" }, el("p", { textContent: "Thank you for writing today. Your words speak for themselves." }))]), el("p", { className: "fine", textContent: "Read only on your device. Nothing was sent anywhere." })) })));
+  return wrap;
 }

@@ -677,3 +677,37 @@ a.save.wide { display: block; text-align: center; text-decoration: none; margin:
 .tap-tip.top::after { top: -9px; bottom: auto; border-top: 0; border-bottom: 9px solid var(--brown); }
 @keyframes pk-bob { 50% { transform: translate(-50%, 6px); } }
 @keyframes pk-bob-up { 50% { transform: translate(-50%, -6px); } }
+.reflect-card .reflect-h { margin: 0 0 4px; }
+.reflect .ask-a p { font-size: 15.5px; line-height: 1.6; }
+.ask-more-h { font-size: 13px; color: var(--muted); margin: 10px 0 2px; }
+/* Reader's own section order */
+.secs { display: flex; flex-direction: column; }
+#curiosities { display: contents; }
+.chooser-tabs { display: flex; gap: 4px; background: #f2ece0; border-radius: 12px; padding: 4px; margin: 8px 0 12px; }
+.chooser-tabs button { flex: 1; font: 700 14px var(--body); border: 0; background: none; padding: 9px 6px; border-radius: 9px; color: var(--muted); cursor: pointer; }
+.chooser-tabs button.on { background: #fff; color: var(--brown); box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.order-list { list-style: none; padding: 0; margin: 8px 0 12px; display: grid; gap: 6px; }
+.order-row { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #eee3d1; border-radius: 12px; padding: 8px 10px; }
+.order-row.dragging { opacity: .5; }
+.order-row .grip { color: #c9b89c; cursor: grab; letter-spacing: -2px; }
+.order-row .order-name { flex: 1; font-weight: 600; font-size: 15px; }
+.order-row .ob { width: 38px; height: 38px; border-radius: 10px; border: 1px solid #e6d8bf; background: #fffaf0; font-size: 17px; cursor: pointer; color: var(--brown); }
+.order-row .ob:disabled { opacity: .3; cursor: default; }
+.order-row .ob.top { font-size: 15px; }
+/* Wildlife & plants extras */
+.sp-photo { padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 10px; flex: none; }
+.sp-photo img { display: block; }
+.sp-tag { display: inline-block; margin-left: 6px; font-size: 11.5px; font-weight: 700; padding: 1px 8px; border-radius: 999px; vertical-align: 2px; }
+.sp-tag.rare { background: #f6e2c4; color: #8b4a17; }
+.sp-tag.common { background: #e3efdc; color: #2f5d2a; }
+.seen-btn { margin-top: 6px; font: 600 13.5px var(--body); border: 1px solid #cfe0c6; background: #f4faf0; color: #2f5d2a; border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+.seen-btn.on { background: #2f5d2a; color: #fff; border-color: #2f5d2a; }
+.nature-challenge { background: #fff6de; border: 1px solid #efd9b3; border-radius: 12px; padding: 10px 12px; margin: 6px 0 10px; font-size: 14.5px; line-height: 1.5; }
+.nature-log { margin: 8px 0; font-size: 14px; }
+.nature-log summary { cursor: pointer; }
+.nature-log ul { margin: 6px 0; padding-left: 18px; }
+.lightbox { position: fixed; inset: 0; z-index: 10000; background: rgba(20, 14, 8, .88); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.lightbox figure { margin: 0; max-width: 100%; text-align: center; color: #fff; }
+.lightbox img { max-width: 100%; max-height: 75vh; border-radius: 12px; }
+.lightbox figcaption { margin-top: 8px; font-size: 15px; }
+.lightbox .x { position: absolute; top: 12px; right: 16px; font-size: 30px; color: #fff; background: none; border: 0; }

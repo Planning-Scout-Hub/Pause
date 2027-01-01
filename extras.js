@@ -57,7 +57,8 @@ export function askBox(ctx) {
     out.append(qEl, aEl); input.value = ""; btn.disabled = true; bump(); track("ask_sent", ctx.section);
     try {
       const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 30000);
-      const r = await fetch(CONFIG.AI_URL, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal,
+      // sent as text/plain so the browser doesn't need a separate "preflight" check first
+      const r = await fetch(CONFIG.AI_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=UTF-8" }, signal: ctl.signal,
         body: JSON.stringify({ section: ctx.section, title: ctx.title, context: ctx.context, sources: clean(ctx.sources), question: q, history }) });
       clearTimeout(t);
       const d = await r.json().catch(() => ({}));
@@ -78,4 +79,36 @@ export function askBox(ctx) {
 export function footer(ctx, ev) {
   const f = el("div", { className: "xtra" }, sourcesLine(ctx.sources, ev), askBox(ctx));
   return f.childElementCount ? f : null;
+}
+
+// ── A note on what I wrote: reflection from a therapist/philosopher's point of view ──
+// The page is sent to PausKIT's AI helper only when the reader taps the button; it isn't stored there.
+const REFLECT_Q = "Please write me a short, warm reflection on my journal page, the way a wise therapist and philosopher would: reflect back what seems to matter most in what I wrote, share one idea from a real philosopher or psychologist that could open up my thinking (name them and explain it simply), and end with a deep question for me to think about.";
+export function reflectBox(page, opts = {}) {
+  const history = [];
+  const out = el("div", { className: "reflect" });
+  const note = el("p", { className: "ask-note", textContent: "Written by AI from your page, which is sent only for this and not stored. It's food for thought, not therapy." });
+  async function go(q) {
+    if (used() >= DAILY_LIMIT) { out.append(el("p", { className: "ask-err", textContent: "That's today's AI notes used up on this device. More tomorrow!" })); return; }
+    const box = el("div", { className: "ask-a" }, el("p", { className: "ask-wait", textContent: q ? "Thinking about that…" : "Reading your page thoughtfully…" }));
+    if (q) out.append(el("p", { className: "ask-q", textContent: q }));
+    out.append(box); bump(); track(q ? "reflect_more" : "reflect");
+    try {
+      const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 40000);
+      const r = await fetch(CONFIG.AI_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=UTF-8" }, signal: ctl.signal,
+        body: JSON.stringify({ mode: "reflect", section: "Your journal page (a reflection)", title: "", context: page, sources: [], question: q || REFLECT_Q, history }) });
+      clearTimeout(t);
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || !d.answer) throw new Error(d.error || "Couldn't write a note just now.");
+      history.push({ role: "user", content: q || REFLECT_Q }, { role: "assistant", content: d.answer });
+      box.replaceChildren(...d.answer.split(/\n{2,}|\n/).filter((x) => x.trim()).map((p) => el("p", { textContent: p })));
+      if (d.reference) box.append(el("p", { className: "srcs one" }, el("span", { textContent: "Go deeper: " }), a(d.reference, "reflect_read")));
+      if (d.more?.length) box.append(el("p", { className: "ask-more-h", textContent: "Questions to explore (tap one to keep going, or write about it):" }),
+        el("div", { className: "ask-more" }, ...d.more.map((m) => el("button", { type: "button", textContent: m, onclick: () => go(m) }))));
+    } catch (e) {
+      box.replaceChildren(el("p", { className: "ask-err", textContent: e.name === "AbortError" ? "That took too long. Please try again." : (navigator.onLine === false ? "You're offline. Try again when you're back online." : e.message) }));
+    }
+  }
+  go();
+  return el("div", { className: "fy-card reflect-card" }, el("p", { className: "reflect-h" }, el("b", { textContent: "A note on your page" })), out, note);
 }

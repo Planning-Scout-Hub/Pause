@@ -356,6 +356,37 @@ async function renderWeather(iso) {
   }
 }
 
+// ── Your nature log: species you've ticked "I saw it!" (kept on this device) ──
+const LOG = "pk_nature_log";
+const natureLog = () => store.get(LOG) || {};
+function toggleSeen(s) {
+  const log = natureLog(), today = ctx.today();
+  if (log[s.id]?.last === today) { if (log[s.id].count <= 1) delete log[s.id]; else { log[s.id].count--; log[s.id].last = log[s.id].prev || log[s.id].first; } }
+  else log[s.id] = { name: s.name, sci: s.sci, group: s.group, first: log[s.id]?.first || today, prev: log[s.id]?.last, last: today, count: (log[s.id]?.count || 0) + 1 };
+  store.set(LOG, log);
+  ctx.track("nature_seen", s.sci);
+  document.querySelectorAll(".nature-log").forEach(paintLog);
+  return !!log[s.id] && log[s.id].last === today;
+}
+function paintLog(box) {
+  const log = Object.values(natureLog()).sort((a, b) => b.last.localeCompare(a.last));
+  const plants = box.dataset.plants === "1", mine = log.filter((x) => PLANTISH.includes(x.group) === plants);
+  box.hidden = !mine.length;
+  if (!mine.length) return;
+  box.replaceChildren(el("details", {},
+    el("summary", {}, el("b", { textContent: `📒 Your ${plants ? "plant" : "nature"} log: ` }), `${mine.length} species spotted`),
+    el("ul", {}, ...mine.map((x) => el("li", {}, el("b", { textContent: x.name }), " ", el("i", { textContent: x.sci }), ` · ${x.count === 1 ? "once" : x.count + " times"}, last on ${fmtDay(x.last)}`)))));
+}
+// Tap a photo to see it bigger
+function bigPhoto(s) {
+  const url = s.photo.url.replace(/\/square\.(jpe?g|png)/i, "/medium.$1");
+  const lb = el("div", { className: "lightbox", role: "dialog", ariaLabel: s.name, onclick: () => lb.remove() },
+    el("figure", {}, el("img", { src: url, alt: s.name }), el("figcaption", {}, el("b", { textContent: s.name }), " · ", el("i", { textContent: s.sci }), el("br"), el("small", { textContent: s.photo.by || "" }))),
+    el("button", { type: "button", className: "x", ariaLabel: "Close", textContent: "×" }));
+  document.body.append(lb); ctx.track("nature_photo", s.sci);
+}
+const rarity = (s) => s.resident ? null : !s.seen ? null : s.seen.days === 14 && s.seen.count >= 8 ? ["common", "Often seen here right now"] : s.seen.count <= 2 ? ["rare", s.seen.days === 14 ? "A lucky find: rarely spotted" : "Rarely spotted lately"] : null;
+
 function speciesCard(s) {
   const seen = s.seen ? `Seen near you ${s.seen.count === 1 ? "once" : s.seen.count + " times"} in the last ${s.seen.days === 14 ? "2 weeks" : "2 months"}${s.seen.last ? `, latest on ${fmtDay(s.seen.last)}` : ""}.`
     : s.resident ? "Lives around here all year (not spotted in the last 2 months)." : "";
@@ -364,13 +395,22 @@ function speciesCard(s) {
     s.seen?.obs ? { name: "iNaturalist: latest sighting", url: `https://www.inaturalist.org/observations/${s.seen.obs}` } : null,
     { name: "iNaturalist: photos & map", url: `https://www.inaturalist.org/taxa/${s.id}` }].filter(Boolean);
   return el("div", { className: "sp" },
-    s.photo ? el("img", { src: s.photo.url, alt: s.name, loading: "lazy", width: 64, height: 64, title: s.photo.by }) : el("span", { className: "sp-ph", textContent: PLANTISH.includes(s.group) ? "🌿" : s.group === "Aves" ? "🐦" : "🐾" }),
+    s.photo ? el("button", { type: "button", className: "sp-photo", ariaLabel: `See a bigger photo of ${s.name}`, onclick: () => bigPhoto(s) }, el("img", { src: s.photo.url, alt: s.name, loading: "lazy", width: 64, height: 64, title: s.photo.by })) : el("span", { className: "sp-ph", textContent: PLANTISH.includes(s.group) ? "🌿" : s.group === "Aves" ? "🐦" : "🐾" }),
     el("div", {}, el("b", { textContent: s.name }), " ", el("i", { textContent: s.sci }),
+      rarity(s) ? el("span", { className: "sp-tag " + rarity(s)[0], textContent: rarity(s)[1] }) : "",
       seen ? el("p", { className: "sp-seen", textContent: seen }) : "",
       ...s.now.map((t) => el("p", { className: "sp-now" }, el("b", { textContent: "Right now: " }), t)),
       s.next ? el("p", { className: "sp-next" }, el("b", { textContent: `Coming up (from ${MONTHS[s.next.from - 1]}): ` }), s.next.t) : "",
       s.fun ? el("p", { className: "sp-fun", textContent: s.fun.text }) : "",
-      sourcesLine(src, "nature_link")));
+      sourcesLine(src, "nature_link"),
+      seenButton(s)));
+}
+function seenButton(s) {
+  const b = el("button", { type: "button", className: "seen-btn" });
+  const paint = (on) => { b.classList.toggle("on", on); b.textContent = on ? "✓ Seen today · in your log" : (PLANTISH.includes(s.group) ? "I saw this one!" : "I saw it!"); b.setAttribute("aria-pressed", String(on)); };
+  paint(natureLog()[s.id]?.last === ctx.today());
+  b.onclick = () => { const on = toggleSeen(s); paint(on); if (on) b.animate?.([{ transform: "scale(1)" }, { transform: "scale(1.08)" }, { transform: "scale(1)" }], { duration: 300 }); };
+  return b;
 }
 const credit = (place) => el("p", { className: "fine" }, "Live sightings shared by naturalists on ",
   link(`https://www.inaturalist.org/observations?lat=${r2(place.lat)}&lng=${r2(place.lon)}&radius=${RADIUS_KM}&order_by=observed_on`, "iNaturalist ↗"),
@@ -403,15 +443,24 @@ async function renderLocal(iso, plants) {
   }
   try {
     const items = await dayPicks(place, iso, plants); if (seq !== seqs[k]) return;
+    const logBox = el("div", { className: "nature-log" }); logBox.dataset.plants = plants ? "1" : "0"; paintLog(logBox);
+    if (items.length && iso === ctx.today()) {
+      // Today's challenge: the most-seen species right now, so there's a real chance to find it
+      const live = items.filter((x) => x.seen && !x.resident).sort((a, b) => b.seen.count - a.seen.count || a.name.localeCompare(b.name));
+      const ch = live[dayNum(iso) % Math.max(1, Math.min(2, live.length))];
+      if (ch) parts.push(el("div", { className: "nature-challenge" }, el("b", { textContent: "🔎 Today's challenge: " }),
+        `spot ${/^[aeiou]/i.test(ch.name) ? "an" : "a"} ${ch.name.toLowerCase()} ${plants ? "near you" : "when you're out"}. It's been seen ${ch.seen.count === 1 ? "once" : ch.seen.count + " times"} nearby in the last ${ch.seen.days === 14 ? "2 weeks" : "2 months"}. Tick "${plants ? "I saw this one!" : "I saw it!"}" if you find it.`));
+    }
     if (items.length) parts.push(el("h3", { className: "nature-h", textContent: plants ? `Growing near you right now` : `Who's around you right now` }),
-      el("div", { className: "species" }, ...items.map(speciesCard)));
+      el("div", { className: "species" }, ...items.map(speciesCard)), logBox);
     else parts.push(el("p", { className: "fine", textContent: "Not enough local sightings for this month yet. Naturalists near you can add some on iNaturalist." }));
     if (iso === ctx.today()) {
       const recent = (await getRecent(place, iso).catch(() => [])).filter((o) => PLANTISH.includes(o.group) === plants).slice(0, 4); if (seq !== seqs[k]) return;
       if (recent.length) parts.push(el("h3", { className: "nature-h", textContent: "Spotted near you this week" }),
         el("ul", { className: "recent" }, ...recent.map((o) => el("li", {}, link(o.url, o.name), ` · ${new Date(o.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}`))));
     }
-    parts.push(...extra, credit(place));
+    parts.push(...extra, el("p", { className: "fine identify" }, `Saw ${plants ? "a plant" : "an animal"} you can't name? Take a photo and `,
+      link("https://www.inaturalist.org/pages/seek_app", "identify it with Seek by iNaturalist ↗"), " (free)."), credit(place));
     const ab = askBox({ section: plants ? "Plants & fungi near you" : "Wildlife near you", title: `${plants ? "Plants and fungi" : "Animals"} seen recently near ${placeShort(place)} in ${MONTHS[month - 1]}`,
       context: items.map((x) => `${x.name} (${x.sci}): ${[...x.now, x.next ? "Coming up: " + x.next.t : "", x.fun?.text || ""].filter(Boolean).join(" ")}`).join(" | "),
       sources: items.flatMap((x) => (x.src || []).map(([name, url]) => ({ name, url }))).slice(0, 6), placeholder: plants ? "e.g. Can I eat strawberry tree fruit?" : "e.g. What should I do if I meet a wild boar?" });

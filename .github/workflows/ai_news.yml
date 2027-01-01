@@ -1,0 +1,31 @@
+name: AI news
+on:
+  schedule:
+    - cron: "41 5,11,17,23 * * *"   # about every 6 hours
+  push:
+    branches: [main]
+    paths: ["scripts/fetch_ai_news.py", ".github/workflows/ai_news.yml"]
+concurrency:
+  group: ai-news
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  ai-news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick and retell the latest important AI story
+        run: python scripts/fetch_ai_news.py
+        env:
+          CF_ACCOUNT_ID: 946988b3b2c389cd600ef11788a3370d   # Cloudflare account id (not a secret)
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      - name: Save
+        run: |
+          git config user.name "pause-bot"
+          git config user.email "pause-bot@users.noreply.github.com"
+          git add ai_news.json
+          git diff --staged --quiet || (git commit -m "AI news: $(python -c "import json;print(json.load(open('ai_news.json'))['stories'][0]['headline'][:60])")" && git pull --rebase --autostash -q && git push)

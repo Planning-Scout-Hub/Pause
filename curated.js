@@ -2,7 +2,83 @@
 // Every item: text (catchy one-liner), more (clear context), why (how it changes how you see things), source {name,url}.
 // Books also carry book {title, author, year, genre, forWho}. Added daily by the 'PausKIT curiosity writer' scheduled task.
 export const CURATED_START = "2026-12-21";
+// Topics added later start on their own date (day N after it shows item N)
+export const TOPIC_START = { "history": "2027-01-01" };
 export const CURATED = {
+ "history": [
+  {
+   "text": "In 1983, one Soviet officer decided not to believe his computer, and quite possibly prevented a nuclear war.",
+   "more": "On 26 September 1983, Stanislav Petrov was on duty at a Soviet early-warning centre near Moscow when the system reported US missiles heading for the USSR. With no confirmation from radar, he judged it a false alarm and reported a malfunction instead of an attack. He was right: the satellites had been fooled by an unlikely optical illusion.",
+   "why": "We increasingly hand decisions to machines. Petrov's story asks: when should a human be allowed, or even required, to say 'no, the computer is wrong'?",
+   "source": {
+    "name": "APS News: 1983, averting potential nuclear war",
+    "url": "https://www.aps.org/apsnews/2026/09/1983-averting-potential-nuclear-war"
+   }
+  },
+  {
+   "text": "The doctor who proved that washing hands saves mothers' lives was ridiculed by other doctors.",
+   "more": "In 1847, Ignaz Semmelweis made doctors and students at Vienna General Hospital wash their hands with a chlorine solution, and deaths from childbed fever on his ward fell dramatically. Many colleagues rejected the idea, partly because it blamed doctors themselves for their patients' deaths, and the hospital later dropped mandatory handwashing.",
+   "why": "Being right isn't always enough. How often do we resist a good idea because accepting it would mean admitting we caused harm?",
+   "source": {
+    "name": "National Geographic",
+    "url": "https://www.nationalgeographic.com/history/article/handwashing-once-controversial-medical-advice"
+   }
+  },
+  {
+   "text": "London only fixed its deadly sewage problem when the smell reached Parliament's windows.",
+   "more": "In the hot summer of 1858, untreated sewage baking on the banks of the Thames created the 'Great Stink'. MPs sitting right beside the river finally felt it themselves, and funding followed: engineer Joseph Bazalgette built a vast network of sewers, completed in 1875, much of which London still uses today.",
+   "why": "Problems that hurt ordinary people for years can change overnight once they touch the powerful. What problems today are still 'downwind' of decision-makers?",
+   "source": {
+    "name": "London Museum: Great Stink of 1858",
+    "url": "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858"
+   }
+  },
+  {
+   "text": "A volcano in Indonesia helped create Frankenstein.",
+   "more": "Mount Tambora's gigantic eruption in 1815 filled the sky with ash and gases, making 1816 a 'year without a summer' in Europe and North America, with cold, rain and failed harvests. Stuck indoors by the awful weather beside Lake Geneva that summer, Mary Shelley and her friends told ghost stories, and Frankenstein was born.",
+   "why": "Everything is connected: an eruption on one side of the planet changed harvests, hunger and even literature on the other. Our climate shapes our stories more than we notice.",
+   "source": {
+    "name": "Oxford University Press blog",
+    "url": "https://blog.oup.com/2016/06/frankenstein-tambora-volcano-eruption/"
+   }
+  },
+  {
+   "text": "The famous 'tulip mania' crash that supposedly ruined the Dutch economy probably never happened like that.",
+   "more": "The story of people losing everything on tulip bulbs in 1637 comes largely from a popular 1841 book by Charles Mackay. When historian Anne Goldgar searched the Dutch archives, she found few people involved, minor economic effects, and couldn't find anyone who went bankrupt.",
+   "why": "A great story about human foolishness can outlive the facts for nearly two centuries. Which 'lessons from history' do we repeat without checking?",
+   "source": {
+    "name": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/"
+   }
+  },
+  {
+   "text": "Young women were told to shape their brushes with their lips while painting watch dials with radioactive paint.",
+   "more": "In the 1910s and 1920s, factory workers in the US painted glowing radium paint onto watch and instrument dials, pointing the brushes with their lips. Radium was thought to be safe, even healthy. As many fell ill, a group of them took their employers to court, and their fight helped shape the workplace safety protections we take for granted.",
+   "why": "Many rights we now see as obvious exist because people fought for them while they were dying. What 'safe' things today might future generations be shocked by?",
+   "source": {
+    "name": "Marketplace",
+    "url": "https://www.marketplace.org/2017/11/28/economy/radium-girls-workers-rights-labor-law"
+   }
+  },
+  {
+   "text": "On Christmas 1914, enemy soldiers climbed out of their trenches and met in no man's land.",
+   "more": "In the first winter of the First World War, along parts of the Western Front, British and German soldiers stopped fighting at Christmas, sang carols, shook hands, swapped small gifts and buried their dead. It was so unusual that many people at the time, and since, thought it was a myth.",
+   "why": "Even in the worst circumstances, people can recognise each other as human. It raises a hard question: if ordinary soldiers could make peace for a day, who keeps wars going?",
+   "source": {
+    "name": "Imperial War Museums",
+    "url": "https://www.iwm.org.uk/history/the-christmas-truce-of-1914"
+   }
+  },
+  {
+   "text": "In 1518, hundreds of people in Strasbourg danced for days and couldn't stop.",
+   "more": "It began on 14 July 1518, when a woman known as Frau Troffea started dancing in the street. Dozens joined her, and by August the outbreak had reached as many as 400 people. Believing the dancers had to dance it out, the authorities even built a stage and brought in musicians. Historians still debate the cause; one leading theory links it to fear of a curse by St Vitus in a time of hardship.",
+   "why": "Beliefs can move bodies. The story is a reminder of how powerfully fear, stress and what a community expects can shape what we feel and do.",
+   "source": {
+    "name": "History.com",
+    "url": "https://www.history.com/articles/what-was-the-dancing-plague-of-1518"
+   }
+  }
+ ],
  "past": [
   {
    "text": "The people who built Egypt's pyramids were partly paid in beer.",
