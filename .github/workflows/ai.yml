@@ -15,6 +15,9 @@ jobs:
     steps:
       - name: Ask a test question
         run: |
+          echo "== preflight (what browsers send first)"
+          curl -sS -i -X OPTIONS https://pauskit-ai.inger-balaj.workers.dev/ -H "Origin: https://pauskit.com" -H "Access-Control-Request-Method: POST" -H "Access-Control-Request-Headers: content-type" | head -12
+          echo
           curl -sS -i -X POST https://pauskit-ai.inger-balaj.workers.dev/ -H "Origin: https://pauskit.com" -H "Content-Type: application/json" \
             -d '{"section":"Wildlife near you","title":"Wild boar near Barcelona","context":"Wild Boar (Sus scrofa): Mating season. In Catalonia most conceptions happen between October and January.","sources":[{"name":"Wikipedia: Wild boar","url":"https://en.wikipedia.org/wiki/Wild_boar"}],"question":"What should I do if I meet a wild boar on a walk?"}' | tee /tmp/out.txt
           echo
