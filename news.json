@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-31T20:36+00:00",
+ "updated": "2027-01-01T20:55+00:00",
  "days": {
-  "2026-11-03": {
-   "headline": "New Drug May Help Fight Alzheimer's",
-   "story": "Scientists found a drug that can repair DNA damage and reduce brain inflammation, which are key features of Alzheimer's disease. This drug was originally developed for spinal cord injuries. It has already been tested for safety in humans, which could speed up the development process. The drug showed promising results in a mouse model of Alzheimer's disease.",
-   "why": "This discovery could lead to new therapies that target the roots of Alzheimer's disease, potentially offering a new way to address this complex condition. If effective in humans, it might provide a more convenient treatment option since it can be taken by mouth.",
-   "topic": "Health",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261102075806.htm",
-   "published": "2026-11-02",
-   "written_by": "ai",
-   "word": {
-    "word": "Hope",
-    "meaning": "New drug brings hope to fight Alzheimer's",
-    "theme": "The Body",
-    "by": "ai"
-   }
-  },
   "2026-11-04": {
    "headline": "New Robot Helps Improve Solar Cells",
    "story": "Researchers have created a robot platform that combines AI and fast imaging to make better solar cells. Solar cells use a light-absorbing material called perovskite to generate electricity. The robot system helps understand how this material forms and what affects its quality. It can capture changes in the material on very short timescales, which is important for improving solar cells.",
@@ -2281,26 +2265,14 @@
    "written_by": "ai",
    "extras": [
     {
-     "headline": "New AI Training Method Improves Learning",
-     "story": "Researchers have found a new way to help artificial intelligence learn from data, even when that data is incorrect or misleading. They've developed a method called Reference-Guided Training, which uses a reference model to identify which examples are most important for the AI to focus on. This approach helps the AI learn more effectively and makes better predictions. In early tests, it showed promising results in image classification and forecasting tasks.",
-     "why": "This could mean that AI systems become more reliable and accurate in real-world situations, which could have a positive impact on our daily lives. It's a step towards making AI more effective at learning from imperfect data, which is common in many areas of life.",
-     "topic": "AI & Tech",
-     "src_title": "A new way to transfer knowledge between AI models by guiding learning priorities",
-     "source": "Tech Xplore",
      "link": "https://techxplore.com/news/2026-12-knowledge-ai-priorities.html",
-     "published": "2026-12-16",
-     "written_by": "ai"
+     "src_title": "A new way to transfer knowledge between AI models by guiding learning priorities",
+     "headline": "New AI Training Method Improves Learning"
     },
     {
-     "headline": "Cooling Planet with Sunlight Reflection",
-     "story": "Scientists are exploring an idea to cool the planet by reflecting sunlight back into space. This concept, called solar geoengineering, involves releasing tiny particles into the stratosphere to achieve this effect. These particles would need to be continually released to maintain the cooling effect. Researchers are looking into using this method to offset the warming caused by methane.",
-     "why": "This approach could potentially complement cuts in emissions to help mitigate the effects of global warming. It may be particularly useful for addressing the impact of short-lived greenhouse gases like methane.",
-     "topic": "Space",
-     "src_title": "Solar geoengineering could complement emissions cuts by temporarily offsetting methane warming",
-     "source": "Phys.org",
      "link": "https://phys.org/news/2026-12-solar-geoengineering-complement-emissions-temporarily.html",
-     "published": "2026-12-16",
-     "written_by": "ai"
+     "src_title": "Solar geoengineering could complement emissions cuts by temporarily offsetting methane warming",
+     "headline": "Cooling Planet with Sunlight Reflection"
     }
    ],
    "word": {
@@ -3658,103 +3630,162 @@
      }
     ]
    }
+  },
+  "2027-01-02": {
+   "headline": "Blood test improves Alzheimer's diagnosis",
+   "story": "A new blood test can help doctors diagnose Alzheimer's disease more accurately in people with memory and thinking problems. The test detects brain changes associated with the disease. In a large international study, it correctly identified positive and negative results in most cases. It also helped correct misdiagnoses made using standard clinical evaluations alone.",
+   "why": "This could mean more accurate diagnoses for people with cognitive symptoms, which can lead to better care and treatment. It may also help doctors make more informed decisions about patient care.",
+   "topic": "Longevity",
+   "src_title": "FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis",
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html",
+   "published": "2026-12-28",
+   "written_by": "ai",
+   "extras": [
+    {
+     "headline": "Mineral Helps Reduce Gut Inflammation",
+     "story": "Researchers found that a common mineral called selenium can help activate a biological switch that reduces inflammation in the gut. This switch sets off a series of reactions that help bring inflammation to an end and restore tissues to health. In early tests, selenium was shown to stimulate immune cells to remove debris left behind by inflammation. This discovery could lead to more targeted treatments for inflammatory bowel disease and other chronic conditions.",
+     "why": "This could mean more effective treatments for people with inflammatory bowel disease and other chronic inflammatory conditions. It may also help us better understand how to resolve inflammation and bring the body back to a healthy state.",
+     "topic": "Health",
+     "src_title": "A common mineral may hold the key to shutting down gut inflammation",
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+     "published": "2026-12-28",
+     "written_by": "ai"
+    },
+    {
+     "headline": "School Phone Bans Help Students",
+     "story": "Principals at US public middle and high schools reported positive changes after banning cellphones. Most saw better focus and engagement from students, and many reported less cyberbullying and more face-to-face interaction. These observations came from a survey of over 400 schools with different cellphone rules. The strictest policies seemed to have the biggest benefits, but more research is needed to confirm this.",
+     "why": "This could mean that limiting cellphone use at school helps students' mental health and well-being. By reducing cyberbullying and increasing social interaction, schools may be able to support students' emotional development and overall happiness.",
+     "topic": "Mind & Brain",
+     "src_title": "School phone bans help curb cyberbullying and boost mental health, principals say",
+     "source": "Medical Xpress",
+     "link": "https://medicalxpress.com/news/2026-12-school-curb-cyberbullying-boost-mental.html",
+     "published": "2026-12-28",
+     "written_by": "ai"
+    }
+   ],
+   "word": {
+    "word": "Care",
+    "meaning": "Better diagnoses lead to better care, what kindness can you show today?",
+    "theme": "Kindness",
+    "by": "ai"
+   },
+   "otd": {
+    "date": "01-02",
+    "events": [
+     {
+      "year": 2004,
+      "text": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth.",
+      "link": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)"
+     },
+     {
+      "year": 1991,
+      "text": "Sharon Pratt Dixon was sworn in as the mayor of Washington, D.C., becoming the first African-American woman to hold the position.",
+      "link": "https://en.wikipedia.org/wiki/Sharon_Pratt"
+     },
+     {
+      "year": 1967,
+      "text": "Ronald Reagan began his career in government when he was sworn in as the 33rd governor of California.",
+      "link": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+     },
+     {
+      "year": 1959,
+      "text": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
+      "link": "https://en.wikipedia.org/wiki/Luna_1"
+     },
+     {
+      "year": 1920,
+      "text": "Under the leadership of Attorney General A. Mitchell Palmer (pictured), U.S. Department of Justice agents launched a series of raids against radical leftists and anarchists in more than 30 cities and towns across 23…",
+      "link": "https://en.wikipedia.org/wiki/A._Mitchell_Palmer"
+     },
+     {
+      "year": 1860,
+      "text": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
+      "link": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
+     },
+     {
+      "year": 533,
+      "text": "Mercurius, a Roman priest, was elected Pope John II; he was likely the first pope to adopt a new name upon elevation to the papacy.",
+      "link": "https://en.wikipedia.org/wiki/Pope_John_II"
+     }
+    ]
+   }
   }
  },
  "onThisDay": {
-  "date": "01-01",
+  "date": "01-02",
   "events": [
    {
-    "year": 2019,
-    "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
-    "link": "https://en.wikipedia.org/wiki/NASA"
+    "year": 2004,
+    "text": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth.",
+    "link": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)"
    },
    {
-    "year": 2005,
-    "text": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
-    "link": "https://en.wikipedia.org/wiki/Jeanna_Giese"
+    "year": 1991,
+    "text": "Sharon Pratt Dixon was sworn in as the mayor of Washington, D.C., becoming the first African-American woman to hold the position.",
+    "link": "https://en.wikipedia.org/wiki/Sharon_Pratt"
    },
    {
-    "year": 1998,
-    "text": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
-    "link": "https://en.wikipedia.org/wiki/Juan_Maldacena"
+    "year": 1967,
+    "text": "Ronald Reagan began his career in government when he was sworn in as the 33rd governor of California.",
+    "link": "https://en.wikipedia.org/wiki/Ronald_Reagan"
    },
    {
-    "year": 1995,
-    "text": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
-    "link": "https://en.wikipedia.org/wiki/World_Trade_Organization"
+    "year": 1959,
+    "text": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
+    "link": "https://en.wikipedia.org/wiki/Luna_1"
    },
    {
-    "year": 1994,
-    "text": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
-    "link": "https://en.wikipedia.org/wiki/Far-left_politics"
+    "year": 1920,
+    "text": "Under the leadership of Attorney General A. Mitchell Palmer (pictured), U.S. Department of Justice agents launched a series of raids against radical leftists and anarchists in more than 30 cities and towns across 23…",
+    "link": "https://en.wikipedia.org/wiki/A._Mitchell_Palmer"
    },
    {
-    "year": 1965,
-    "text": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
-    "link": "https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Afghanistan"
+    "year": 1860,
+    "text": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
+    "link": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
    },
    {
-    "year": 1957,
-    "text": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
-    "link": "https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand"
-   },
-   {
-    "year": 1948,
-    "text": "British Railways came into existence when the \"Big Four\" railway companies were nationalised.",
-    "link": "https://en.wikipedia.org/wiki/British_Rail"
-   },
-   {
-    "year": 1928,
-    "text": "Joseph Stalin's personal secretary, Boris Bazhanov, crossed the Iranian border and defected from the Soviet Union.",
-    "link": "https://en.wikipedia.org/wiki/Joseph_Stalin"
-   },
-   {
-    "year": 1926,
-    "text": "Ireland's first broadcaster, 2RN, began broadcasting.",
-    "link": "https://en.wikipedia.org/wiki/2RN"
-   },
-   {
-    "year": 1914,
-    "text": "The St. Petersburg–Tampa Airboat Line in the U.S. state of Florida became the first scheduled airline using a winged aircraft.",
-    "link": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line"
-   },
-   {
-    "year": 1892,
-    "text": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
-    "link": "https://en.wikipedia.org/wiki/Ellis_Island"
+    "year": 533,
+    "text": "Mercurius, a Roman priest, was elected Pope John II; he was likely the first pope to adopt a new name upon elevation to the papacy.",
+    "link": "https://en.wikipedia.org/wiki/Pope_John_II"
    }
   ]
  },
- "prepared_for": "2027-01-01",
- "candidates_today": 112,
+ "prepared_for": "2027-01-02",
+ "candidates_today": 106,
  "feeds": {
-  "https://reasonstobecheerful.world/feed/": 1,
+  "https://reasonstobecheerful.world/feed/": 2,
   "https://www.theguardian.com/world/series/the-upside/rss": 0,
   "https://www.goodnewsnetwork.org/category/news/science/feed/": 2,
   "https://www.goodnewsnetwork.org/category/news/health/feed/": 1,
   "https://www.goodnewsnetwork.org/category/news/earth/feed/": 3,
-  "https://www.goodgoodgood.co/articles/rss.xml": 5,
-  "https://www.sciencedaily.com/rss/top/science.xml": 22,
-  "https://www.sciencedaily.com/rss/top/health.xml": 19,
-  "https://www.sciencedaily.com/rss/top/technology.xml": 12,
+  "https://www.goodgoodgood.co/articles/rss.xml": 6,
+  "https://www.sciencedaily.com/rss/top/science.xml": 20,
+  "https://www.sciencedaily.com/rss/top/health.xml": 18,
+  "https://www.sciencedaily.com/rss/top/technology.xml": 11,
   "https://phys.org/rss-feed/breaking/": 30,
-  "https://medicalxpress.com/rss-feed/breaking/": 29,
+  "https://medicalxpress.com/rss-feed/breaking/": 30,
   "https://techxplore.com/rss-feed/breaking/": 11,
   "https://news.mit.edu/rss/research": 1,
   "https://www.nasa.gov/news-release/feed/": 10,
-  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 2,
+  "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml": 3,
   "https://www.sciencedaily.com/rss/mind_brain/memory.xml": 0,
   "https://medicalxpress.com/rss-feed/gerontology-geriatrics-news/": 0,
-  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 0,
-  "https://phys.org/rss-feed/earth-news/": 29,
-  "https://www.carbonbrief.org/feed": 0,
+  "https://www.sciencedaily.com/rss/earth_climate/climate.xml": 1,
+  "https://phys.org/rss-feed/earth-news/": 26,
+  "https://www.carbonbrief.org/feed": 1,
   "https://ourworldindata.org/atom.xml": 0,
-  "https://www.pewresearch.org/feed/": 5,
+  "https://www.pewresearch.org/feed/": 3,
   "https://phys.org/rss-feed/science-news/social-sciences/": 19,
-  "https://www.sciencedaily.com/rss/mind_brain.xml": 6,
+  "https://www.sciencedaily.com/rss/mind_brain.xml": 7,
   "https://www.sciencedaily.com/rss/space_time.xml": 6,
-  "https://phys.org/rss-feed/space-news/": 20,
-  "https://www.technologyreview.com/feed/": 10
+  "https://phys.org/rss-feed/space-news/": 19,
+  "https://www.technologyreview.com/feed/": "failed: ParseError"
  },
- "errors": []
+ "errors": [
+  "MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245",
+  "model write: Expecting ',' delimiter: line 2 column 80 (char 139)"
+ ]
 }
