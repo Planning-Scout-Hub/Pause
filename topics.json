@@ -1052,6 +1052,16 @@
      "url": "https://en.wikipedia.org/wiki/Olivia_Book"
     },
     "from": "Wikipedia's 'Did you know' (2026-06)"
+   },
+   "food": {
+    "id": "593945334a9c",
+    "text": "Ana Roš, head chef at the first Slovenian restaurant to earn three Michelin stars, has no formal culinary training.",
+    "more": "Hiša Franko is a three-Michelin star restaurant in Kobarid, western Slovenia. Its kitchen is led by chef Ana Roš. It has appeared regularly in The World's 50 Best Restaurants list since 2017.",
+    "link": {
+     "name": "Hiša Franko",
+     "url": "https://en.wikipedia.org/wiki/Hi%C5%A1a_Franko"
+    },
+    "from": "Wikipedia's 'Did you know' (2025-10)"
    }
   },
   "2027-01-02": {
@@ -1177,6 +1187,7 @@
   "520ef453b3a7",
   "54c367e7f4bc",
   "583eacdcc6c6",
+  "593945334a9c",
   "5b7f41dbfa0c",
   "601a4ef89909",
   "605aef6de286",
@@ -1250,6 +1261,6 @@
   "fcdf14f31306",
   "fd04044319c6"
  ],
- "updated": "2027-01-01T22:04+01:00",
+ "updated": "2027-01-01T22:28+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
