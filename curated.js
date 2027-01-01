@@ -165,6 +165,15 @@ export const CURATED = {
     "name": "The National Archives (UK): Window tax",
     "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/"
    }
+  },
+  {
+   "text": "Over 3,200 years ago, Egyptian tomb builders had a register of why they missed work, including 'drinking with Khonsu'.",
+   "more": "On a flake of limestone found at Deir el-Medina, the village of the craftsmen who built Egypt's royal tombs, a scribe listed forty workmen and their absences over 280 days in Year 40 of Ramesses II's reign. The reasons include illness (often eye trouble), a relative's death, 'building his house', 'his festival' and 'drinking with Khonsu', and one man was often away because he worked as the others' doctor. Only about 70 of those days seem to have been full working days.",
+   "why": "Sick days, family troubles and the odd creative excuse are as old as work itself. The people behind the pharaohs' tombs were colleagues with lives much like ours.",
+   "source": {
+    "name": "British Museum (Google Arts & Culture): Limestone ostrakon with a register of workmen's absences",
+    "url": "https://artsandculture.google.com/asset/limestone-ostrakon-with-a-register-of-workmen-s-absences/NQH9qIBqeBg6Pg"
+   }
   }
  ],
  "countries": [
@@ -328,6 +337,15 @@ export const CURATED = {
    "source": {
     "name": "CBC News (2019): Manitoba town learns to coexist with polar bears, thanks to radar and unlocked car doors",
     "url": "https://www.cbc.ca/amp/1.5019273"
+   }
+  },
+  {
+   "text": "In La Paz, Bolivia, thousands of people ride to work by cable car, gliding high above the rooftops.",
+   "more": "La Paz sits in a steep mountain valley at about 3,600 metres, with the city of El Alto on the plateau above it at about 4,000 metres, and the roads between them were badly jammed. So a cable car network was built as everyday public transport: the first line opened in 2014, and by 2019 there were ten lines covering over 30 km, carrying about 100,000 passengers a day and cutting journey times by about 22% on average.",
+   "why": "We think of cable cars as something for ski trips, but here they're the daily bus. The best solution to a problem often depends on the shape of the land.",
+   "source": {
+    "name": "deutschland.de (2019): Umbilical cord for millions of people",
+    "url": "https://www.deutschland.de/en/topic/life/la-paz-transports-commuters-through-the-city-by-cable-car"
    }
   }
  ],
@@ -493,6 +511,15 @@ export const CURATED = {
     "name": "NASA Jet Propulsion Laboratory: Japan Quake May Have Shortened Earth Days, Moved Axis",
     "url": "https://www.jpl.nasa.gov/news/japan-quake-may-have-shortened-earth-days-moved-axis/"
    }
+  },
+  {
+   "text": "In 1883 a volcano exploded so loudly that people heard it about 3,000 miles (4,800 km) away.",
+   "more": "On 27 August 1883, the volcanic island of Krakatoa in Indonesia blew apart. On the island of Rodrigues, near Mauritius in the Indian Ocean, about 3,000 miles away, people thought they were hearing 'the distant roar of heavy guns'. The blast's pressure wave, a huge push of air, was picked up by barometers (instruments that measure air pressure) all over the world as it circled the globe three to four times in each direction.",
+   "why": "Sound is just air being pushed, and with enough force that push can travel around the whole planet. It's a reminder of how much energy the Earth can release in a single moment.",
+   "source": {
+    "name": "Nautilus: The Sound So Loud That It Circled the Earth Four Times",
+    "url": "https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235101/"
+   }
   }
  ],
  "body": [
@@ -656,6 +683,15 @@ export const CURATED = {
    "source": {
     "name": "Science (Ulrich, 1984)",
     "url": "https://doi.org/10.1126/science.6143402"
+   }
+  },
+  {
+   "text": "Writing words by hand lit up far more connections across the brain than typing them, in a 2024 brain-scan study.",
+   "more": "Researchers at the Norwegian University of Science and Technology fitted university students with caps of 256 sensors that record the brain's electrical activity (EEG). The students either wrote words in joined-up handwriting with a digital pen or typed them on a keyboard. Handwriting produced much more widespread connectivity, especially in the middle and upper-back (parietal) regions of the brain; it was a small study of 36 students, so it shows what happens in the brain rather than proving better learning.",
+   "why": "The slower, more physical act of shaping letters seems to get more of the brain talking. It might be worth picking up a pen when you really want to think something through.",
+   "source": {
+    "name": "Frontiers in Psychology (Van der Weel & Van der Meer, 2024)",
+    "url": "https://doi.org/10.3389/fpsyg.2023.1219945"
    }
   }
  ],
@@ -821,6 +857,15 @@ export const CURATED = {
     "name": "National Geographic: France's strangest epidemic wasn't the bubonic plague. It was a dance.",
     "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
    }
+  },
+  {
+   "text": "About 11,000 years ago, people who hadn't invented farming or pottery carved giant stone pillars, then buried them.",
+   "more": "Göbekli Tepe, on a hilltop in southeastern Turkey, has rings of carved limestone pillars up to about 16 feet (5 metres) tall, some weighing seven to ten tons, carved with animals including vultures and predators. It is around 6,000 years older than Stonehenge and was built by hunter-gatherers with no metal tools, who later covered the rings over with earth. No writing survives to explain it, and experts still debate what it was for: a holy place, a site for honouring the dead, or something else.",
+   "why": "We usually imagine people settled down and farmed first, then built grand monuments. Göbekli Tepe hints it may sometimes have been the other way round.",
+   "source": {
+    "name": "Smithsonian Magazine: Göbekli Tepe: The World's First Temple?",
+    "url": "https://www.smithsonianmag.com/history/gobekli-tepe-the-worlds-first-temple-83613665/"
+   }
   }
  ],
  "myths": [
@@ -984,6 +1029,15 @@ export const CURATED = {
    "source": {
     "name": "Norse Mythology for Smart People: The Tale of Utgarda-Loki",
     "url": "https://norse-mythology.org/tale-utgarda-loki/"
+   }
+  },
+  {
+   "text": "In Norse myth, a squirrel spends its days running up and down the world tree, passing on insults.",
+   "more": "The Vikings pictured the universe held together by a giant ash tree called Yggdrasil. An eagle lives at the top and a serpent, Níðhöggr, gnaws at the roots, and a squirrel called Ratatoskr races between them carrying their spiteful messages. His name is usually translated as 'Drill-tooth', and the old Icelandic writer Snorri Sturluson says the words he carries are envious ones.",
+   "why": "Even the Vikings' grand picture of the cosmos had room for a gossip who stirs up trouble. Every group seems to have one, and now we know it could be a squirrel.",
+   "source": {
+    "name": "Encyclopedia Mythica: Ratatoskr",
+    "url": "https://pantheon.org/articles/r/ratatoskr.html"
    }
   }
  ],
@@ -1149,6 +1203,15 @@ export const CURATED = {
     "name": "Science History Institute (Distillations): The Pursuit of Sweet",
     "url": "https://sciencehistory.org/distillations/the-pursuit-of-sweet"
    }
+  },
+  {
+   "text": "An early American alarm clock could ring at only one time: 4 a.m.",
+   "more": "In 1787, Levi Hutchins of New Hampshire built himself an alarm that woke him at 4 a.m. every day, because he had a firm rule of getting up before sunrise, even though his work didn't require it. He never patented it, so it stayed a personal gadget. Long before, around the 4th century BCE, the Greek philosopher Plato is said to have used a water clock to wake himself for dawn lectures.",
+   "why": "The alarm that wakes you was first built for one man's stubborn habit. Many everyday gadgets began as someone solving their own small problem.",
+   "source": {
+    "name": "Atlas Obscura: A 2,000-Year History of Alarm Clocks",
+    "url": "https://www.atlasobscura.com/articles/a-2000year-history-of-alarm-clocks"
+   }
   }
  ],
  "music": [
@@ -1312,6 +1375,15 @@ export const CURATED = {
    "source": {
     "name": "NPR: Funk Band Behind 'Amen Break' Drum Riff Receives Long Overdue Notoriety",
     "url": "https://www.npr.org/transcripts/542087087"
+   }
+  },
+  {
+   "text": "The world's first keyboard instrument, built over 2,200 years ago, ran on water.",
+   "more": "In the 3rd century BC, the engineer Ctesibius of Alexandria, in Egypt, invented the hydraulis, or water organ. Air was pumped into a chamber sitting in a tank of water, and the water pressing back kept a steady stream of air flowing to the pipes, so the notes didn't wobble. It spread across the Roman Empire to arenas, theatres and royal courts, and later versions swapped the water for bellows, becoming the ancestor of today's church pipe organs.",
+   "why": "The huge organ in a cathedral began as a clever trick with water. Musicians have always borrowed from engineers to find new sounds.",
+   "source": {
+    "name": "Greek Reporter: The Ancient Greek Water-Organ: World's Oldest Keyboard Instrument",
+    "url": "https://greekreporter.com/2026/11/01/ancient-greek-water-organ-sounds-again-at-acropolis-museum/"
    }
   }
  ],
@@ -1603,6 +1675,22 @@ export const CURATED = {
     "genre": "Historical mystery (translated fiction)",
     "forWho": "Anyone who loves a clever whodunit, history and a big, rich book to sink into"
    }
+  },
+  {
+   "text": "The Devil visits 1930s Moscow with a huge talking cat, and the city's stuffy writers get what's coming.",
+   "more": "Satan turns up in Moscow disguised as a foreign professor called Woland, with a strange band of helpers including Behemoth, a giant black cat who walks on two legs and loves chess, vodka and sarcasm. They cause chaos among the city's officials and literary bigwigs. Woven through it is a second story, set in ancient Jerusalem, about Pontius Pilate, and a love story: when the Master, a writer, vanishes, Margarita strikes a bargain with the Devil to save him.",
+   "why": "Mikhail Bulgakov worked on it from 1928 until his death in 1940, and it was only published, censored, in 1966 to 1967, more than 25 years later. Many critics rank it among the best novels of the 20th century, it made Le Monde's '100 Books of the Century', and it inspired Mick Jagger's 'Sympathy for the Devil'.",
+   "source": {
+    "name": "Wikipedia: The Master and Margarita",
+    "url": "https://en.wikipedia.org/wiki/The_Master_and_Margarita"
+   },
+   "book": {
+    "title": "The Master and Margarita",
+    "author": "Mikhail Bulgakov",
+    "year": 1967,
+    "genre": "Fantasy satire (translated classic)",
+    "forWho": "Anyone who enjoys wild, funny, magical stories with a serious heart"
+   }
   }
  ],
  "games": [
@@ -1766,6 +1854,15 @@ export const CURATED = {
    "source": {
     "name": "British Library: Lizzie Magie and the history of Monopoly",
     "url": "https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly"
+   }
+  },
+  {
+   "text": "In the year of GTA VI, PC Gamer's Game of the Year is a gentle co-op walk where talking is often the hard part.",
+   "more": "PC Gamer named Big Walk, from the small studio House House, its Game of the Year 2026 in mid-December. Friends explore an island together solving puzzles, but you can only hear each other when close by, or through walkie-talkies, so groups invent their own gestures, shorthand and descriptions to get through. PC Gamer's review scored it 90 out of 100 and called it 'a joyous jaunt through a gentle world'.",
+   "why": "Big budgets don't always win hearts: a game about walking and understanding each other stood out in a year of blockbusters. Its real puzzle is just talking to your friends.",
+   "source": {
+    "name": "PC Gamer: PC Gamer's Game of the Year Awards 2026",
+    "url": "https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/"
    }
   }
  ]
