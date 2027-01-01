@@ -1063,6 +1063,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-09)"
    }
+  },
+  "2027-01-02": {
+   "history": {
+    "id": "c5cceb630a0b",
+    "text": "Ishenbai Kadyrbekov served as the president of Kyrgyzstan for a few hours.",
+    "more": "Ishenbai Duyshonbiyevich Kadyrbekov is a Kyrgyz politician who served as the speaker of the Legislative Assembly of Kyrgyzstan from 2000 to 2005, and as the interim president of Kyrgyzstan for a few hours on 24 March 2005, before Kurmanbek Bakiyev took over.",
+    "link": {
+     "name": "Ishenbai Kadyrbekov",
+     "url": "https://en.wikipedia.org/wiki/Ishenbai_Kadyrbekov"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-12)"
+   },
+   "animals": {
+    "id": "a234c704acc3",
+    "text": "The greater bamboo lemur can consume up to 48 times the lethal dose of cyanide in mammals of comparable sizes.",
+    "more": "The greater bamboo lemur, also known as the broad-nosed bamboo lemur and the broad-nosed gentle lemur, is a species of lemur endemic to bamboo forests in eastern Madagascar.",
+    "link": {
+     "name": "Greater bamboo lemur",
+     "url": "https://en.wikipedia.org/wiki/Greater_bamboo_lemur"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-12)"
+   },
+   "movies": {
+    "id": "b51687a1eaf1",
+    "text": "Sufjan Stevens dressed up as a unicorn when performing his song \"Christmas Unicorn\" live.",
+    "more": "\"Christmas Unicorn\" is a song by the American singer-songwriter Sufjan Stevens. His record label Asthmatic Kitty released it on October 2, 2012, as the lead single from his box set, Silver & Gold (2012).",
+    "link": {
+     "name": "Christmas Unicorn",
+     "url": "https://en.wikipedia.org/wiki/Christmas_Unicorn"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-12)"
+   },
+   "art": {
+    "id": "b0b9bf2bca9c",
+    "text": "Lincoln in the Bardo, the first opera composed by a woman to be premiered by the Metropolitan Opera, opens with the chorus playing kazoos.",
+    "more": "Lincoln in the Bardo is an English-language opera in two acts, with music by Missy Mazzoli and libretto by Royce Vavrek. It is based on the novel of the same name by George Saunders. The Metropolitan Opera commissioned the work, and it premiered there in New York City on October 19, 2026, running through November 14.",
+    "link": {
+     "name": "Lincoln in the Bardo (opera)",
+     "url": "https://en.wikipedia.org/wiki/Lincoln_in_the_Bardo_(opera)"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-12)"
+   },
+   "food": {
+    "id": "a5a69c23a952",
+    "text": "At Turra, Darfur's elite were annually obliged to eat the putrefied entrails of a wether slaughtered by the sultan.",
+    "more": "Turra is a historical region in Darfur, Sudan, and is the ancestral heartland of the Fur. It comprises several peaks in the northern Jebel Marra and hosts many ruins and archaeological sites that are associated with Keira sultans of Darfur between the 16th and 17th centuries. It was the burial place of almost all Darfurian sultans, and hosted the state's national festival.",
+    "link": {
+     "name": "Turra",
+     "url": "https://en.wikipedia.org/wiki/Turra"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-12)"
+   },
+   "words": {
+    "id": "6ba75dc2b8a2",
+    "text": "A food-delivery driver won one of China's top literary prizes in 2026.",
+    "more": "Wang Jibing, also known by his pen name Shi Huang, is a Chinese poet and food delivery driver. Widely known as the \"delivery rider poet\", he won the Lu Xun Literary Prize in 2026.",
+    "link": {
+     "name": "Wang Jibing",
+     "url": "https://en.wikipedia.org/wiki/Wang_Jibing"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-12)"
+   },
+   "sport": {
+    "id": "9be29ac5e146",
+    "text": "Marble racing has become a competitive phenomenon since 2020, with organized leagues, official teams, and a massive global fanbase.",
+    "more": "Marble racing is a hands-off game involving marbles, which are placed onto inclined ramps, race tracks or runs, where gravity causes the marbles to run downwards, sometimes encountering split paths, obstacles or mazes, until they reach a finish line. Spectators predict which marble will cross the line first, tracked by marble colour.",
+    "link": {
+     "name": "Marble racing",
+     "url": "https://en.wikipedia.org/wiki/Marble_racing"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-12)"
+   }
   }
  },
  "used": [
@@ -1119,6 +1191,7 @@
   "69d3176b39f1",
   "6b237a0d0aef",
   "6b498fff8866",
+  "6ba75dc2b8a2",
   "6bf8b7d45151",
   "71f6d981848a",
   "774c258d66d1",
@@ -1140,10 +1213,15 @@
   "94c98c4dc02e",
   "992ce5e6f76c",
   "9a52d2964363",
+  "9be29ac5e146",
   "9e46d33ea8fd",
+  "a234c704acc3",
+  "a5a69c23a952",
   "a64a6ff9cfcd",
   "a971d70ed6ea",
+  "b0b9bf2bca9c",
   "b17e9941cdef",
+  "b51687a1eaf1",
   "b696000c8ab8",
   "b8f8106c8b61",
   "b97b8a761e4c",
@@ -1152,6 +1230,7 @@
   "c1a43f569f4a",
   "c1cff4a703fa",
   "c4be4b21fcb5",
+  "c5cceb630a0b",
   "ca6c87f20957",
   "cbfcf7793c9f",
   "ccef2f62c5f7",
@@ -1174,6 +1253,6 @@
   "fcdf14f31306",
   "fd04044319c6"
  ],
- "updated": "2026-12-31T22:03+01:00",
+ "updated": "2027-01-01T02:21+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
