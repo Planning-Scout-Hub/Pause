@@ -210,6 +210,36 @@
    "hook": "4 of the longest clocks on Earth (and beyond)",
    "cta": "comment your score out of 4 + save",
    "status": "prepared, NOT posted (no browser tools in this run)"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "carousel (food for thought: science mysteries)",
+   "topic": "4 strange things about time: arrow of time (Eddington 1927), time in danger (Stetson, Fiesta & Eagleman, PLoS ONE 2007), Keynes 15-hour week (1930), Hayflick limit (1961)",
+   "files": "ig/time-2026-12-29-*.jpg",
+   "caption": "ig/specs/time-2026-12-29.caption.txt",
+   "hook": "4 strange things about time",
+   "cta": "see caption",
+   "status": "prepared, NOT posted (entry added on 2027-01-01; was missing from log)"
+  },
+  {
+   "date": "2026-12-31",
+   "format": "carousel (word of the week)",
+   "topic": "Liminal (Latin limen, threshold) for New Year's Eve",
+   "files": "ig/word-liminal-2026-12-31-*.jpg",
+   "caption": "ig/specs/word-liminal-2026-12-31.caption.txt",
+   "hook": "Liminal",
+   "cta": "see caption",
+   "status": "prepared, NOT posted (entry added on 2027-01-01; was missing from log)"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "carousel (good news)",
+   "topic": "Good news 22-28 Dec: peat reefs under the sea (Good News Network), literacy nearly 9 in 10 over-15s (Good Good Good), 20 min open-monitoring meditation and error-detection brain activity (ScienceDaily), JWST infrared detection of carbon-based molecules in a planetary nebula (Phys.org) - all from news.json",
+   "files": "ig/goodnews-2027-01-01-*.jpg",
+   "caption": "ig/specs/goodnews-2027-01-01.caption.txt",
+   "hook": "4 good things to start 2027",
+   "cta": "comment the number 1-4 + save",
+   "status": "prepared, NOT posted (no browser tools in this run)"
   }
  ]
 }
