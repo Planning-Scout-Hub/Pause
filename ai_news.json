@@ -1,6 +1,34 @@
 {
- "updated": "2027-01-01T21:04+00:00",
+ "updated": "2027-01-02T03:41+00:00",
  "stories": [
+  {
+   "at": "2027-01-02T03:41+00:00",
+   "date": "2027-01-02",
+   "headline": "China proposes AI safety law",
+   "story": "China has proposed a new law to govern AI systems that get out of control. The law would give Beijing the power to shut down these systems. This move is hoped to encourage the US and China to work together on AI safety. The proposed law includes measures to prevent AI models from causing harm.",
+   "why": "This could mean safer AI systems for people, but it's not clear if the law will be enough to prevent all risks. The law does not require independent safety testing before AI systems are released.",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "orig_title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "written_by": "ai",
+   "also": [
+    {
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+     "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources"
+    },
+    {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+   ]
+  },
   {
    "at": "2027-01-01T21:04+00:00",
    "date": "2027-01-01",
@@ -32,21 +60,15 @@
  ],
  "feeds": {
   "MIT Technology Review": 0,
-  "The Verge": 3,
+  "The Verge": 4,
   "Ars Technica": 1,
-  "The Guardian": 0,
+  "The Guardian": 18,
   "TechCrunch": 3,
   "Wired": 1,
   "BBC News": 0,
-  "Reuters": 0,
-  "Google DeepMind": 0,
   "Google": 0,
   "OpenAI": 0
  },
- "errors": [
-  "The Guardian: HTTP Error 404: Not Found",
-  "Reuters: HTTP Error 404: Not Found",
-  "Google DeepMind: not well-formed (invalid token): line 1, column 0"
- ],
+ "errors": [],
  "about": "One important AI story every few hours from trusted outlets, retold simply using only facts from the source."
 }
