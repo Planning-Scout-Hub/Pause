@@ -1135,6 +1135,78 @@
     },
     "from": "Wikipedia's 'Did you know' (2026-04)"
    }
+  },
+  "2027-01-03": {
+   "history": {
+    "id": "d0ad5f30b9ba",
+    "text": "Sofia Spångberg traced her lifelong pacifism to age seven, when a weeping soldier picked up her infant brother and said \"I have one like this at home\".",
+    "more": "Sofia Elisabet Spångberg was a Swedish peace activist and humanitarian known for her assistance to the Norwegian resistance during World War II. She aided victims of the Nazi occupation of Norway by sheltering refugees and assisting couriers crossing the border, for which she was awarded King Haakon VII's Freedom Cross.",
+    "link": {
+     "name": "Sofia Spångberg",
+     "url": "https://en.wikipedia.org/wiki/Sofia_Sp%C3%A5ngberg"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-04)"
+   },
+   "animals": {
+    "id": "56ece7102983",
+    "text": "Goo from a ship might contain a previously undescribed life form.",
+    "more": "ShipGoo001 is a mixture of apparently newly-discovered forms of microbial life found upon a ship in the Great Lakes. It was discovered in 2024 as a slimy tar-like material on the research vessel Blue Heron. Preliminary studies indicate that there are two completely new species, one each of archaea and bacteria.",
+    "link": {
+     "name": "ShipGoo001",
+     "url": "https://en.wikipedia.org/wiki/ShipGoo001"
+    },
+    "from": "Wikipedia's 'Did you know' (2025-08)"
+   },
+   "movies": {
+    "id": "2a8b141bc62a",
+    "text": "The audience at the premiere of the film Viet Flakes unknowingly controlled the projection equipment through their physical responses to images of the Vietnam War.",
+    "more": "Viet Flakes is a 1967 American experimental short film by Carolee Schneemann. It is a collage of images of atrocities during the Vietnam War and was produced in protest against the war. Schneemann integrated the film into some of her performance-based works.",
+    "link": {
+     "name": "Viet Flakes",
+     "url": "https://en.wikipedia.org/wiki/Viet_Flakes"
+    },
+    "from": "Wikipedia's 'Did you know' (2025-07)"
+   },
+   "art": {
+    "id": "90e26b8e662e",
+    "text": "Mikael Genberg has sent a house to the Moon.",
+    "more": "Mikael Genberg is a Swedish artist who makes traditional red Swedish cottages with white corners. In 1999, he sent a small cardstock version of the house into space on board the STS-128 mission of the Space Shuttle Discovery. In 2025, he sent a house the size of a \"big hand\" to the Moon on Hakuto-R Mission 2, but it crash landed.",
+    "link": {
+     "name": "Mikael Genberg",
+     "url": "https://en.wikipedia.org/wiki/Mikael_Genberg"
+    },
+    "from": "Wikipedia's 'Did you know' (2025-10)"
+   },
+   "food": {
+    "id": "b8787e397c22",
+    "text": "Competitive eater Zermatt Neo specializes in street food and offers publicity to struggling hawkers.",
+    "more": "Zermatt Neo is a Singaporean competitive eater and content creator.",
+    "link": {
+     "name": "Zermatt Neo",
+     "url": "https://en.wikipedia.org/wiki/Zermatt_Neo"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-08)"
+   },
+   "words": {
+    "id": "b6c7b413be55",
+    "text": "Sylvain Bromberger described a state in which all actual answers to a question are known to be false, even though the question has a correct answer.",
+    "more": "Sylvain Bromberger was a Belgian-born American philosopher of science and language. After fleeing the German occupation of Belgium, he became a philosophy professor in the United States.",
+    "link": {
+     "name": "Sylvain Bromberger",
+     "url": "https://en.wikipedia.org/wiki/Sylvain_Bromberger"
+    },
+    "from": "Wikipedia's 'Did you know' (2026-06)"
+   },
+   "sport": {
+    "id": "fdbee4b633dd",
+    "text": "Reggae musician James Mange formed a soccer-themed political party to compete in South Africa's first democratic election.",
+    "more": "Mncedisi James Daniel Doyen Mange is a South African former anti-apartheid activist, political prisoner and reggae musician.",
+    "link": {
+     "name": "James Mange",
+     "url": "https://en.wikipedia.org/wiki/James_Mange"
+    },
+    "from": "Wikipedia's 'Did you know' (2025-12)"
+   }
   }
  },
  "used": [
@@ -1164,6 +1236,7 @@
   "22d3ad9ab6f5",
   "289da62a83cd",
   "28beb25826c0",
+  "2a8b141bc62a",
   "2ad12c25668c",
   "2c297b73fa83",
   "2dfa9dedc721",
@@ -1186,6 +1259,7 @@
   "51fd4434d0c1",
   "520ef453b3a7",
   "54c367e7f4bc",
+  "56ece7102983",
   "583eacdcc6c6",
   "593945334a9c",
   "5b7f41dbfa0c",
@@ -1214,6 +1288,7 @@
   "8bea8c43d22a",
   "8ce74bc2d3f5",
   "8d16046b56d4",
+  "90e26b8e662e",
   "91b591c986a1",
   "9478708bc72a",
   "94c98c4dc02e",
@@ -1230,6 +1305,8 @@
   "b17e9941cdef",
   "b51687a1eaf1",
   "b696000c8ab8",
+  "b6c7b413be55",
+  "b8787e397c22",
   "b8f8106c8b61",
   "b97b8a761e4c",
   "bbc4a9f1ca07",
@@ -1244,6 +1321,7 @@
   "cf1672ef1b41",
   "cfc01522cece",
   "d01f139d4e9a",
+  "d0ad5f30b9ba",
   "d54ad4880fc5",
   "dbfe0dbf4a90",
   "dd81eabfb847",
@@ -1259,8 +1337,9 @@
   "f9aeb30956ac",
   "fb4241f73203",
   "fcdf14f31306",
-  "fd04044319c6"
+  "fd04044319c6",
+  "fdbee4b633dd"
  ],
- "updated": "2027-01-01T22:28+01:00",
+ "updated": "2027-01-02T02:11+01:00",
  "about": "Daily curiosity facts from Wikipedia's 'Did you know' (each checked by Wikipedia editors against a cited source before appearing on Wikipedia's main page). Text is the hook itself; 'more' is the opening of the linked article."
 }
