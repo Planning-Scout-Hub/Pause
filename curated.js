@@ -77,6 +77,15 @@ export const CURATED = {
     "name": "History.com",
     "url": "https://www.history.com/articles/what-was-the-dancing-plague-of-1518"
    }
+  },
+  {
+   "text": "In 1918, Philadelphia went ahead with a huge parade in the middle of a flu pandemic. Within 72 hours its hospitals were full.",
+   "more": "On 28 September 1918, about 200,000 people packed Broad Street for a parade to sell war bonds, even though the flu was already spreading and some medical experts were worried. The city's health director let it go ahead. Within 72 hours every bed in Philadelphia's 31 hospitals was full, and more than 12,000 people in the city died within weeks.",
+   "why": "One official's decision to carry on as normal shaped thousands of lives. How do we weigh a city's wish for normality against a warning that feels unlikely until it comes true?",
+   "source": {
+    "name": "Smithsonian Magazine: Philadelphia Threw a WWI Parade That Gave Thousands of Onlookers the Flu",
+    "url": "https://www.smithsonianmag.com/history/philadelphia-threw-wwi-parade-gave-thousands-onlookers-flu-180970372/"
+   }
   }
  ],
  "past": [
@@ -249,6 +258,15 @@ export const CURATED = {
    "source": {
     "name": "British Museum (Google Arts & Culture): Limestone ostrakon with a register of workmen's absences",
     "url": "https://artsandculture.google.com/asset/limestone-ostrakon-with-a-register-of-workmen-s-absences/NQH9qIBqeBg6Pg"
+   }
+  },
+  {
+   "text": "In Elizabethan England, the law decided who was allowed to wear purple silk: only the royal family.",
+   "more": "England's 'sumptuary laws' set out which fabrics, furs and colours each rank of society could wear. Under the 1574 rules, only the monarch and close royal family could wear silk of the colour purple, cloth of gold tissue or sable fur, and the punishment could be a fine of £10 a day and three months in prison. The laws were hard to enforce and were finally scrapped in 1604.",
+   "why": "The laws had two aims: to stop people overspending on clothes and to make everyone's rank visible at a glance. We don't need laws for that any more, but do logos and labels still quietly do the same job?",
+   "source": {
+    "name": "Shakespeare's Globe: Elizabethan sumptuary laws, fashion policing in Shakespeare's England",
+    "url": "https://www.shakespearesglobe.com/discover/blogs-and-features/2022/08/29/elizabethan-sumptuary-laws-fashion-policing-in-shakespeares-england"
    }
   }
  ],
@@ -423,6 +441,15 @@ export const CURATED = {
     "name": "deutschland.de (2019): Umbilical cord for millions of people",
     "url": "https://www.deutschland.de/en/topic/life/la-paz-transports-commuters-through-the-city-by-cable-car"
    }
+  },
+  {
+   "text": "Dubai sits next to a desert, yet the sand for the world's tallest building was shipped in from Australia.",
+   "more": "Desert sand is the wrong kind for concrete: its grains are too smooth and rounded, and beach sand holds too much salt. So the sand in the concrete for Dubai's 829-metre Burj Khalifa was imported from Australia, and desert countries may still need to import building sand. Worldwide, people use about 50 billion tonnes of sand a year, more than any resource except water.",
+   "why": "Something as ordinary as sand is quietly running short where it matters. Could the cities we build one day be limited by something we think of as endless?",
+   "source": {
+    "name": "AGBI (Arabian Gulf Business Insight): Gulf construction may face imminent sand shortage",
+    "url": "https://www.agbi.com/analysis/construction/2022/07/gulf-construction-may-face-imminent-sand-shortage/"
+   }
   }
  ],
  "science": [
@@ -595,6 +622,15 @@ export const CURATED = {
    "source": {
     "name": "Nautilus: The Sound So Loud That It Circled the Earth Four Times",
     "url": "https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235101/"
+   }
+  },
+  {
+   "text": "The Moon is drifting away from Earth by about 3.8 cm a year.",
+   "more": "Apollo astronauts left small mirrors on the Moon. Observatories on Earth still fire lasers at them and time how long the light takes to bounce back, measuring the distance to within about 2 cm. The results show the Moon moving away about 3.8 cm (1.5 inches) a year, because of the tides it raises in Earth's oceans.",
+   "why": "The night sky looks fixed, but it is slowly changing. Does it feel different to know the Moon your great-great-grandchildren see will be a tiny bit further away?",
+   "source": {
+    "name": "NASA Jet Propulsion Laboratory: Apollo 11 Experiment Continues to Return Valuable Data",
+    "url": "https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/"
    }
   }
  ],
@@ -769,6 +805,15 @@ export const CURATED = {
     "name": "Frontiers in Psychology (Van der Weel & Van der Meer, 2024)",
     "url": "https://doi.org/10.3389/fpsyg.2023.1219945"
    }
+  },
+  {
+   "text": "In a study of nearly 87,000 people wearing light sensors, more light at night was linked to more depression.",
+   "more": "Researchers in the UK Biobank study measured the light that 86,772 adults were actually exposed to, using a sensor worn on the body. People who got more light at night had a higher risk of depression and anxiety, while those who got more daylight had a lower risk of depression. It was an observational study, so it shows a link, not proof that light causes the difference.",
+   "why": "Bright screens and lamps late at night are now normal, and many of us spend our days indoors. What would change if we treated daylight and darkness as things our minds need?",
+   "source": {
+    "name": "Nature Mental Health (Burns et al., 2023)",
+    "url": "https://doi.org/10.1038/s44220-023-00135-8"
+   }
   }
  ],
  "mysteries": [
@@ -941,6 +986,15 @@ export const CURATED = {
    "source": {
     "name": "Smithsonian Magazine: Göbekli Tepe: The World's First Temple?",
     "url": "https://www.smithsonianmag.com/history/gobekli-tepe-the-worlds-first-temple-83613665/"
+   }
+  },
+  {
+   "text": "Around 1200 BCE, mysterious 'Sea Peoples' swept across the Mediterranean, and we still don't know who they were.",
+   "more": "Egyptian inscriptions describe groups of raiders arriving by sea at a time when great powers were falling apart: the Hittite state was destroyed and cities such as Ugarit were wiped out. Pharaoh Ramesses III recorded defeating them in 1178 BCE. Historians have suggested origins from Italy, the Aegean or Crete, but these are guesses, and the name 'Sea Peoples' was only invented in the 1800s.",
+   "why": "Whole civilisations collapsed, and the people blamed left almost no trace of their own. How much of what we 'know' about the past depends on who got to carve the story in stone?",
+   "source": {
+    "name": "World History Encyclopedia: Sea Peoples",
+    "url": "https://www.worldhistory.org/Sea_Peoples/"
    }
   }
  ],
@@ -1115,6 +1169,15 @@ export const CURATED = {
     "name": "Encyclopedia Mythica: Ratatoskr",
     "url": "https://pantheon.org/articles/r/ratatoskr.html"
    }
+  },
+  {
+   "text": "In Welsh tradition, a horse skull on a sheet knocks at your door in winter, and you must out-rhyme it to keep it out.",
+   "more": "The Mari Lwyd ('Grey Mare') is a decorated horse's skull with glass-bottle eyes and a snapping jaw, draped in a long white cloth and carried from house to house with singers between Christmas and Old New Year. At each door the Mari party and the household swap cheeky improvised verses, sometimes for up to an hour. The household rarely 'won', because letting the Mari in was thought to bring good luck.",
+   "why": "A spooky skull turns into a game of wit and welcome. Would your street be more fun with a rap battle at the front door every January?",
+   "source": {
+    "name": "Amgueddfa Cymru – Museum Wales: Winter Folklore and Tradition, The Mari Lwyd",
+    "url": "https://museum.wales/blog/1187/Christmas-Traditions-The-Mari-Lwyd/"
+   }
   }
  ],
  "inventions": [
@@ -1288,6 +1351,15 @@ export const CURATED = {
     "name": "Atlas Obscura: A 2,000-Year History of Alarm Clocks",
     "url": "https://www.atlasobscura.com/articles/a-2000year-history-of-alarm-clocks"
    }
+  },
+  {
+   "text": "Safety glass was invented because a French chemist dropped a flask that broke but refused to shatter.",
+   "more": "In 1903, Édouard Bénédictus dropped a glass flask that had held a plastic solution; a thin film had dried on the inside and held the broken pieces together. After reading about a girl cut by glass in one of the first car accidents, he developed layered 'safety glass' and applied for a patent in 1909. It was first used in gas-mask face shields in the First World War, and by the 1920s it was standard in American cars.",
+   "why": "A clumsy moment only mattered because someone noticed it and connected it to a real problem. How many useful 'accidents' do we sweep up without a second look?",
+   "source": {
+    "name": "McGill University Office for Science and Society: The Right Chemistry, safety glass",
+    "url": "https://www.mcgill.ca/oss/node/8774"
+   }
   }
  ],
  "music": [
@@ -1460,6 +1532,15 @@ export const CURATED = {
    "source": {
     "name": "Greek Reporter: The Ancient Greek Water-Organ: World's Oldest Keyboard Instrument",
     "url": "https://greekreporter.com/2026/11/01/ancient-greek-water-organ-sounds-again-at-acropolis-museum/"
+   }
+  },
+  {
+   "text": "In 2025, a rock band with over a million monthly Spotify listeners admitted it wasn't real: it was made with AI.",
+   "more": "The Velvet Sundown released rock songs that quickly picked up more than a million monthly listeners on Spotify. After days of speculation about whether the group existed, it admitted in July 2025 that it was an AI-generated music project. The case sparked a debate over whether AI-made music should be clearly labelled for listeners.",
+   "why": "Plenty of people enjoyed the songs before they knew. Does it matter to you whether a real person made the music you love, and should you have the right to know?",
+   "source": {
+    "name": "CTV News (AFP, 2025): 'We're AI,' popular indie rock band admits",
+    "url": "https://www.ctvnews.ca/entertainment/article/were-ai-popular-indie-rock-band-admits/"
    }
   }
  ],
@@ -1767,6 +1848,22 @@ export const CURATED = {
     "genre": "Fantasy satire (translated classic)",
     "forWho": "Anyone who enjoys wild, funny, magical stories with a serious heart"
    }
+  },
+  {
+   "text": "After a pandemic ends the modern world, a troupe of actors travels the ruins performing Shakespeare.",
+   "more": "Twenty years after a flu pandemic has killed most of the world's people, Kirsten travels with the Travelling Symphony, a small company of musicians and actors who perform for scattered settlements around the Great Lakes. The story moves back and forth in time, linking a famous actor's last night on stage before the collapse with the lives of those who survive it. Along the way the troupe runs into a dangerous self-styled prophet.",
+   "why": "It won the Arthur C. Clarke Award and was a finalist for the National Book Award and the PEN/Faulkner Award, and it has been translated into 27 languages. Readers love that it's less about disaster than about what's worth keeping: art, memory and friendship.",
+   "source": {
+    "name": "National Endowment for the Arts (NEA Big Read): Station Eleven",
+    "url": "https://arts.gov/initiatives/nea-big-read/station-eleven"
+   },
+   "book": {
+    "title": "Station Eleven",
+    "author": "Emily St. John Mandel",
+    "year": 2014,
+    "genre": "Literary fiction / post-apocalyptic",
+    "forWho": "Readers who like hopeful, beautifully written stories about art and survival, even if they don't usually read science fiction"
+   }
   }
  ],
  "games": [
@@ -1939,6 +2036,15 @@ export const CURATED = {
    "source": {
     "name": "PC Gamer: PC Gamer's Game of the Year Awards 2026",
     "url": "https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/"
+   }
+  },
+  {
+   "text": "The Oregon Trail began in 1971 as a student teacher's class project, played on a machine with no screen.",
+   "more": "Three student teachers in Minneapolis, Don Rawitsch, Bill Heinemann and Paul Dillenberger, turned Rawitsch's history lesson on westward migration into a computer game. Schools then had only a teletype machine, a typewriter-like terminal that printed everything on paper, so students took turns in groups. The game was shut down after the term, revived in the mid-1970s, and by 2017 more than 65 million copies had been sold.",
+   "why": "One of the best-known educational games came from teachers trying to make a lesson stick, not from a games company. What's the best thing you learned from a game rather than a book?",
+   "source": {
+    "name": "MNopedia (Minnesota Historical Society): Oregon Trail (computer game)",
+    "url": "https://www.mnhs.org/mnopedia/search/index/thing/oregon-trail-computer-game"
    }
   }
  ]
